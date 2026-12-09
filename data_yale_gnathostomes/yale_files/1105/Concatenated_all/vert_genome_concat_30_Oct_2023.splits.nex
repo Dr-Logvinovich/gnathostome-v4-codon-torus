@@ -1,0 +1,1754 @@
+#nexus
+
+BEGIN Taxa;
+DIMENSIONS ntax=542;
+TAXLABELS
+[1] 'Acipenseriformes_Acipenser_ruthenus'
+[2] 'Acipenseriformes_Acipenser_sinensis'
+[3] 'Amphibians_Ambystoma_mexicanum'
+[4] 'Amphibians_Geotrypetes_seraphini'
+[5] 'Amphibians_Microcaecilia_unicolor'
+[6] 'Amphibians_Nanorana_parkeri'
+[7] 'Amphibians_Rana_catesbeiana'
+[8] 'Amphibians_Rhinella_marina'
+[9] 'Amphibians_Xenopus_tropicalis'
+[10] 'Birds_Acanthisitta_chloris'
+[11] 'Birds_Anas_platyrhynchos'
+[12] 'Birds_Antrostomus_carolinensis'
+[13] 'Birds_Apaloderma_vittatum'
+[14] 'Birds_Aptenodytes_forsteri'
+[15] 'Birds_Aquila_chrysaetos'
+[16] 'Birds_Balearica_regulorum_gibbericeps'
+[17] 'Birds_Buceros_rhinoceros'
+[18] 'Birds_Calypte_anna'
+[19] 'Birds_Cariama_cristata'
+[20] 'Birds_Cathartes_aura'
+[21] 'Birds_Chaetura_pelagica'
+[22] 'Birds_Charadrius_vociferus'
+[23] 'Birds_Chlamydotis_macqueenii'
+[24] 'Birds_Colius_striatus'
+[25] 'Birds_Columba_livia'
+[26] 'Birds_Corvus_brachyrhynchos'
+[27] 'Birds_Cuculus_canorus'
+[28] 'Birds_Egretta_garzetta'
+[29] 'Birds_Eurypyga_helias'
+[30] 'Birds_Falco_cherrug'
+[31] 'Birds_Falco_peregrinus'
+[32] 'Birds_Ficedula_albicollis'
+[33] 'Birds_Fulmarus_glacialis'
+[34] 'Birds_Gallus_gallus'
+[35] 'Birds_Gavia_stellata'
+[36] 'Birds_Geospiza_fortis'
+[37] 'Birds_Haliaeetus_albicilla'
+[38] 'Birds_Haliaeetus_leucocephalus'
+[39] 'Birds_Himantopus_himantopus'
+[40] 'Birds_Leptosomus_discolor'
+[41] 'Birds_Manacus_vitellinus'
+[42] 'Birds_Meleagris_gallopavo'
+[43] 'Birds_Melopsittacus_undulatus'
+[44] 'Birds_Merops_nubicus'
+[45] 'Birds_Mesitornis_unicolor'
+[46] 'Birds_Nestor_notabilis'
+[47] 'Birds_Nipponia_nippon'
+[48] 'Birds_Opisthocomus_hoazin'
+[49] 'Birds_Pavo_cristatus'
+[50] 'Birds_Pelecanus_crispus'
+[51] 'Birds_Phaethon_lepturus'
+[52] 'Birds_Phalacrocorax_auritus'
+[53] 'Birds_Phalacrocorax_brasilianus'
+[54] 'Birds_Phalacrocorax_carbo'
+[55] 'Birds_Phalacrocorax_harrisi'
+[56] 'Birds_Phalacrocorax_pelagicus'
+[57] 'Birds_Phoenicopterus_ruber'
+[58] 'Birds_Picoides_pubescens'
+[59] 'Birds_Podiceps_cristatus'
+[60] 'Birds_Pterocles_gutturalis'
+[61] 'Birds_Pygoscelis_adeliae'
+[62] 'Birds_Recurvirostra_avosetta'
+[63] 'Birds_Strix_occidentalis_caurina'
+[64] 'Birds_Struthio_camelus_australis'
+[65] 'Birds_Taeniopygia_guttata'
+[66] 'Birds_Tauraco_erythrolophus'
+[67] 'Birds_Tetrao_tetrix'
+[68] 'Birds_Tinamus_guttatus'
+[69] 'Birds_Tyto_alba'
+[70] 'Crocodylians_Alligator_mississippiensis'
+[71] 'Crocodylians_Alligator_sinensis'
+[72] 'Crocodylians_Crocodylus_porosus'
+[73] 'Crocodylians_Gavialis_gangeticus'
+[74] 'Holostei_Atractosteus_spatula'
+[75] 'Holostei_Atractosteus_tistoechus'
+[76] 'Holostei_Atractosteus_tropicus'
+[77] 'Holostei_Lepisosteus_oculatus'
+[78] 'Holostei_Lepisosteus_osseus'
+[79] 'Holostei_Lepisosteus_platostomus'
+[80] 'Holostei_Lepisosteus_platyrhincus'
+[81] 'Lepidosaurs_Anolis_carolinensis'
+[82] 'Lepidosaurs_Aspidoscelis_marmoratus'
+[83] 'Lepidosaurs_Crotalus_horridus'
+[84] 'Lepidosaurs_Crotalus_tigris'
+[85] 'Lepidosaurs_Crotalus_viridis'
+[86] 'Lepidosaurs_Dopasia_gracilis'
+[87] 'Lepidosaurs_Gekko_japonicus'
+[88] 'Lepidosaurs_Hydrophis_cyanocinctus'
+[89] 'Lepidosaurs_Hydrophis_melanocephalus'
+[90] 'Lepidosaurs_Lacerta_agilis'
+[91] 'Lepidosaurs_Lacerta_bilineata'
+[92] 'Lepidosaurs_Lacerta_viridis'
+[93] 'Lepidosaurs_Laticauda_colubrina'
+[94] 'Lepidosaurs_Laticauda_laticaudata'
+[95] 'Lepidosaurs_Naja_naja'
+[96] 'Lepidosaurs_Notechis_scutatus'
+[97] 'Lepidosaurs_Ophiophagus_hannah'
+[98] 'Lepidosaurs_Pantherophis_guttatus'
+[99] 'Lepidosaurs_Pantherophis_obsoletus'
+[100] 'Lepidosaurs_Paroedura_picta'
+[101] 'Lepidosaurs_Podarcis_muralis'
+[102] 'Lepidosaurs_Pogona_vitticeps'
+[103] 'Lepidosaurs_Protobothrops_flavoviridis'
+[104] 'Lepidosaurs_Protobothrops_mucrosquamatus'
+[105] 'Lepidosaurs_Pseudonaja_textilis'
+[106] 'Lepidosaurs_Ptyas_mucosa'
+[107] 'Lepidosaurs_Python_molurus_bivittatus'
+[108] 'Lepidosaurs_Salvator_merianae'
+[109] 'Lepidosaurs_Shinisaurus_crocodilurus'
+[110] 'Lepidosaurs_Sphenodon_punctatus'
+[111] 'Lepidosaurs_Thamnophis_elegans'
+[112] 'Lepidosaurs_Thamnophis_sirtalis'
+[113] 'Lepidosaurs_Thermophis_baileyi'
+[114] 'Lepidosaurs_Varanus_komodoensis'
+[115] 'Lepidosaurs_Vipera_berus'
+[116] 'Lepidosaurs_Zootoca_vivipara'
+[117] 'Marsupials_Macropus_eugenii'
+[118] 'Marsupials_Monodelphis_domestica'
+[119] 'Marsupials_Phascolarctos_cinereus'
+[120] 'Marsupials_Sarcophilus_harrisii'
+[121] 'Monotremes_Ornithorhynchus_anatinus'
+[122] 'Monotremes_Tachyglossus_aculeatus'
+[123] 'Placentals_Ailuropoda_melanoleuca'
+[124] 'Placentals_Balaenoptera_acutorostrata'
+[125] 'Placentals_Balaenoptera_bonaerensis'
+[126] 'Placentals_Bos_indicus'
+[127] 'Placentals_Bos_mutus'
+[128] 'Placentals_Bos_taurus'
+[129] 'Placentals_Canis_lupus_familiaris'
+[130] 'Placentals_Delphinapterus_leucas'
+[131] 'Placentals_Eidolon_helvum'
+[132] 'Placentals_Equus_asinus'
+[133] 'Placentals_Equus_caballus'
+[134] 'Placentals_Equus_przewalskii'
+[135] 'Placentals_Erinaceus_europaeus'
+[136] 'Placentals_Felis_catus'
+[137] 'Placentals_Gorilla_gorilla'
+[138] 'Placentals_Homo_sapiens'
+[139] 'Placentals_Loxodonta_africana'
+[140] 'Placentals_Megaderma_lyra'
+[141] 'Placentals_Mus_musculus'
+[142] 'Placentals_Mustela_putorius_furo'
+[143] 'Placentals_Myotis_lucifugus'
+[144] 'Placentals_Neophocaena_asiaeorientalis'
+[145] 'Placentals_Odobenus_rosmarus'
+[146] 'Placentals_Orcinus_orca'
+[147] 'Placentals_Oryctolagus_cuniculus'
+[148] 'Placentals_Pan_paniscus'
+[149] 'Placentals_Pan_troglodytes'
+[150] 'Placentals_Panthera_onca'
+[151] 'Placentals_Panthera_pardus'
+[152] 'Placentals_Panthera_tigris_altaica'
+[153] 'Placentals_Pongo_abelii'
+[154] 'Placentals_Pteronotus_parnellii'
+[155] 'Placentals_Pteropus_vampyrus'
+[156] 'Placentals_Rattus_norvegicus'
+[157] 'Placentals_Sus_scrofa'
+[158] 'Placentals_Trichechus_manatus'
+[159] 'Placentals_Tursiops_truncatus'
+[160] 'Polypteridae_Erpetoichthys_calabaricus'
+[161] 'Polypteridae_Polypterus_bichir'
+[162] 'Sarcopterygii_Latimeria_chalumnae'
+[163] 'Sarcopterygii_Neoceratodus_forsteri'
+[164] 'Sarcopterygii_Protopterus_annectens'
+[165] 'Sharks_Amblyraja_radiata'
+[166] 'Sharks_Callorhinchus_milii'
+[167] 'Sharks_Potamotrygon_leopoldi'
+[168] 'Sharks_Pristis_pectinata'
+[169] 'Teleostei_Acanthochaenus_luetkenii'
+[170] 'Teleostei_Acanthopagrus_schlegelii'
+[171] 'Teleostei_Alosa_alosa'
+[172] 'Teleostei_Amphilophus_citrinellus'
+[173] 'Teleostei_Anabas_testudineus'
+[174] 'Teleostei_Anguilla_anguilla'
+[175] 'Teleostei_Anguilla_japonica'
+[176] 'Teleostei_Anguilla_rostrata'
+[177] 'Teleostei_Anoplopoma_fimbria'
+[178] 'Teleostei_Antennarius_striatus'
+[179] 'Teleostei_Aplocheilus_lineatus'
+[180] 'Teleostei_Apteronotus_albifrons'
+[181] 'Teleostei_Arctogadus_glacialis'
+[182] 'Teleostei_Astyanax_mexicanus'
+[183] 'Teleostei_Austrofundulus_limnaeus'
+[184] 'Teleostei_Bathygadus_melanobranchus'
+[185] 'Teleostei_Benthosema_glaciale'
+[186] 'Teleostei_Beryx_splendens'
+[187] 'Teleostei_Boleophthalmus_pectinirostris'
+[188] 'Teleostei_Boreogadus_saida'
+[189] 'Teleostei_Borostomias_antarcticus'
+[190] 'Teleostei_Bregmaceros_cantori'
+[191] 'Teleostei_Brosme_brosme'
+[192] 'Teleostei_Brotula_barbata'
+[193] 'Teleostei_Carapus_acus'
+[194] 'Teleostei_Chaenocephalus_aceratus'
+[195] 'Teleostei_Channa_argus'
+[196] 'Teleostei_Channa_gachua'
+[197] 'Teleostei_Chatrabus_melanurus'
+[198] 'Teleostei_Chrionema_squamentum'
+[199] 'Teleostei_Chromis_chromis'
+[200] 'Teleostei_Clupea_harengus'
+[201] 'Teleostei_Coryphaena_hippurus'
+[202] 'Teleostei_Coryphopterus_lipernes'
+[203] 'Teleostei_Cottus_rhenanus'
+[204] 'Teleostei_Cyclopterus_lumpus'
+[205] 'Teleostei_Cynoglossus_semilaevis'
+[206] 'Teleostei_Cyprinodon_variegatus'
+[207] 'Teleostei_Cyttopsis_rosea'
+[208] 'Teleostei_Danio_rerio'
+[209] 'Teleostei_Dicentrarchus_labrax'
+[210] 'Teleostei_Electrophorus_electricus'
+[211] 'Teleostei_Engraulis_encrasicolus'
+[212] 'Teleostei_Esox_lucius'
+[213] 'Teleostei_Exyrias_puntang'
+[214] 'Teleostei_Foetorepus_agassizii'
+[215] 'Teleostei_Fundulus_heteroclitus'
+[216] 'Teleostei_Gadiculus_argenteus'
+[217] 'Teleostei_Gadus_morhua'
+[218] 'Teleostei_Galaxias_maculatus'
+[219] 'Teleostei_Galaxiella_nigrostriata'
+[220] 'Teleostei_Gasterosteus_aculeatus'
+[221] 'Teleostei_Glossogobius_aureus'
+[222] 'Teleostei_Gnathonemus_petersii'
+[223] 'Teleostei_Guentherus_altivela'
+[224] 'Teleostei_Gymnodraco_acuticeps'
+[225] 'Teleostei_Haplochromis_burtoni'
+[226] 'Teleostei_Helostoma_temminckii'
+[227] 'Teleostei_Hemibagrus_guttatus'
+[228] 'Teleostei_Hippocampus_erectus'
+[229] 'Teleostei_Hippoglossus_hippoglossus'
+[230] 'Teleostei_Holocentrus_rufus'
+[231] 'Teleostei_Hyporhamphus_intermedius'
+[232] 'Teleostei_Ictalurus_punctatus'
+[233] 'Teleostei_Istigobius_decoratus'
+[234] 'Teleostei_Kaupichthys_hyporoides'
+[235] 'Teleostei_Kryptolebias_marmoratus'
+[236] 'Teleostei_Labrus_bergylta'
+[237] 'Teleostei_Laemonema_laureysi'
+[238] 'Teleostei_Lampris_guttatus'
+[239] 'Teleostei_Lamprogrammus_exutus'
+[240] 'Teleostei_Lateolabrax_maculatus'
+[241] 'Teleostei_Lates_calcarifer'
+[242] 'Teleostei_Lepidogalaxias_salamandroides'
+[243] 'Teleostei_Lepidonotothen_nudifrons'
+[244] 'Teleostei_Lesueurigobius_cf'
+[245] 'Teleostei_Leuciscus_waleckii'
+[246] 'Teleostei_Lota_lota'
+[247] 'Teleostei_Lutjanus_sebae'
+[248] 'Teleostei_Macrourus_berglax'
+[249] 'Teleostei_Malacocephalus_occidentalis'
+[250] 'Teleostei_Mastacembelus_armatus'
+[251] 'Teleostei_Maylandia_zebra'
+[252] 'Teleostei_Melanogrammus_aeglefinus'
+[253] 'Teleostei_Melanorus_zugmayeri'
+[254] 'Teleostei_Menidia_menidia'
+[255] 'Teleostei_Merlangius_merlangus'
+[256] 'Teleostei_Merluccius_capensis'
+[257] 'Teleostei_Merluccius_merluccius'
+[258] 'Teleostei_Merluccius_polli'
+[259] 'Teleostei_Micropterus_floridanus'
+[260] 'Teleostei_Miichthys_miiuy'
+[261] 'Teleostei_Mola_mola'
+[262] 'Teleostei_Molva_molva'
+[263] 'Teleostei_Monocentris_japonica'
+[264] 'Teleostei_Monopterus_albus'
+[265] 'Teleostei_Mora_moro'
+[266] 'Teleostei_Mormyrus_tapirus'
+[267] 'Teleostei_Morone_saxatilis'
+[268] 'Teleostei_Muraenolepis_marmoratus'
+[269] 'Teleostei_Myoxocephalus_scorpius'
+[270] 'Teleostei_Myripristis_jacobus'
+[271] 'Teleostei_Neolamprologus_brichardi'
+[272] 'Teleostei_Neoniphon_sammara'
+[273] 'Teleostei_Nothobranchius_furzeri'
+[274] 'Teleostei_Notothenia_coriiceps'
+[275] 'Teleostei_Odontesthes_bonariensis'
+[276] 'Teleostei_Oreochromis_niloticus'
+[277] 'Teleostei_Oryzias_latipes'
+[278] 'Teleostei_Oryzias_mekongensis'
+[279] 'Teleostei_Osmerus_eperlanus'
+[280] 'Teleostei_Osteoglossum_bicirrhosum'
+[281] 'Teleostei_Pampus_argenteus'
+[282] 'Teleostei_Pangasianodon_hypophthalamus'
+[283] 'Teleostei_Pantodon_buchholzi'
+[284] 'Teleostei_Parablennius_parvicornis'
+[285] 'Teleostei_Paralichthys_olivaceus'
+[286] 'Teleostei_Parambassis_pulcinella'
+[287] 'Teleostei_Parasudis_fraserbrunneri'
+[288] 'Teleostei_Perca_fluviatilis'
+[289] 'Teleostei_Percopsis_transmontana'
+[290] 'Teleostei_Periophthalmodon_schlosseri'
+[291] 'Teleostei_Periophthalmus_magnuspinnatus'
+[292] 'Teleostei_Phycis_blennoides'
+[293] 'Teleostei_Phycis_phycis'
+[294] 'Teleostei_Pimephales_promelas'
+[295] 'Teleostei_Plecoglossus_altivelis'
+[296] 'Teleostei_Poecilia_formosa'
+[297] 'Teleostei_Poecilia_reticulata'
+[298] 'Teleostei_Poeciliopsis_prolifica'
+[299] 'Teleostei_Pollachius_virens'
+[300] 'Teleostei_Polymixia_japonica'
+[301] 'Teleostei_Pomacanthus_paru'
+[302] 'Teleostei_Protosalanx_hyalocranius'
+[303] 'Teleostei_Pseudochromis_fuscus'
+[304] 'Teleostei_Pseudomugil_paskai'
+[305] 'Teleostei_Pseudopleuronectes_yokohamae'
+[306] 'Teleostei_Pundamilia_nyererei'
+[307] 'Teleostei_Pygocentrus_nattereri'
+[308] 'Teleostei_Regalecus_glesne'
+[309] 'Teleostei_Rondeletia_loricata'
+[310] 'Teleostei_Salmo_salar'
+[311] 'Teleostei_Salvelinus_fontinalis'
+[312] 'Teleostei_Scartelaos_histophorus'
+[313] 'Teleostei_Scleropages_formosus'
+[314] 'Teleostei_Sebastes_nigrocinctus'
+[315] 'Teleostei_Sebastes_norvegicus'
+[316] 'Teleostei_Sebastes_rubrivinctus'
+[317] 'Teleostei_Selene_dorsalis'
+[318] 'Teleostei_Seriola_lalandi'
+[319] 'Teleostei_Sinocyclocheilus_anshuiensis'
+[320] 'Teleostei_Sinocyclocheilus_grahami'
+[321] 'Teleostei_Sinocyclocheilus_rhinocerous'
+[322] 'Teleostei_Spondyliosoma_cantharus'
+[323] 'Teleostei_Stegastes_partitus'
+[324] 'Teleostei_Stylephorus_chordatus'
+[325] 'Teleostei_Symphodus_melops'
+[326] 'Teleostei_Syngnathus_scovelli'
+[327] 'Teleostei_Takifugu_flavidus'
+[328] 'Teleostei_Takifugu_rubripes'
+[329] 'Teleostei_Tetraodon_nigroviridis'
+[330] 'Teleostei_Theragra_chalcogramma'
+[331] 'Teleostei_Thunnus_albacares'
+[332] 'Teleostei_Thunnus_orientalis'
+[333] 'Teleostei_Thymallus_thymallus'
+[334] 'Teleostei_Trachyrincus_murrayi'
+[335] 'Teleostei_Trachyrincus_scabrus'
+[336] 'Teleostei_Trisopterus_minutus'
+[337] 'Teleostei_Typhlichthys_subterraneus'
+[338] 'Teleostei_Umbra_pygmae'
+[339] 'Teleostei_Xiphophorus_couchianus'
+[340] 'Teleostei_Xiphophorus_maculatus'
+[341] 'Teleostei_Zeus_faber'
+[342] 'Teleostei_nevadensis_pectoralis'
+[343] 'Turtles_Actinemys_marmorata'
+[344] 'Turtles_Apalone_spinifera'
+[345] 'Turtles_Carettochelys_insculpta'
+[346] 'Turtles_Chelonia_mydas'
+[347] 'Turtles_Chelonoidis_abingdonii'
+[348] 'Turtles_Chelydra_serpentina'
+[349] 'Turtles_Chrysemys_picta'
+[350] 'Turtles_Cuora_amboinensis'
+[351] 'Turtles_Cuora_mccordi'
+[352] 'Turtles_Dermatemys_mawii'
+[353] 'Turtles_Dermochelys_coriacea'
+[354] 'Turtles_Emydura_subglobosa'
+[355] 'Turtles_Gopherus_agassizii'
+[356] 'Turtles_Gopherus_evgoodei'
+[357] 'Turtles_Mauremys_reevesii'
+[358] 'Turtles_Pelodiscus_sinensis'
+[359] 'Turtles_Pelusios_castaneus'
+[360] 'Turtles_Platysternon_megacephalum'
+[361] 'Turtles_Podocnemis_expansa'
+[362] 'Turtles_Terrapene_carolina'
+[363] 'Turtles_Trachemys_scripta'
+[364] 'Ailurus_styani'
+[365] 'Albula_goreensis'
+[366] 'Aldrovandia_affinis'
+[367] 'Arapaima_gigas'
+[368] 'Bradypus_variegatus'
+[369] 'Chaetophractus_vellerosus'
+[370] 'Choloepus_didactylus'
+[371] 'Choloepus_hoffmanni'
+[372] 'Conger_conger'
+[373] 'Danionella_dracula'
+[374] 'Dasypus_novemcinctus'
+[375] 'Dasyurus_viverrinus'
+[376] 'Desmognathus_wrighti'
+[377] 'Dicerorhinus_sumatrensis'
+[378] 'Diceros_bicornis'
+[379] 'Galeopterus_variegatus'
+[380] 'Giraffa_camelopardalis'
+[381] 'Gracilinanus_agilis'
+[382] 'Gymnothorax_javanicus'
+[383] 'Heloderma_charlesbogerti'
+[384] 'Hemicordylus_capensis'
+[385] 'Hippocampus_zosterae'
+[386] 'Hyaena_hyaena'
+[387] 'Hydrolagus_affinis'
+[388] 'Lampris_megalopsis'
+[389] 'Leucoraja_erinacea'
+[390] 'Lophius_piscatorius'
+[391] 'Manis_pentadactyla'
+[392] 'Meda_fulgida'
+[393] 'Megalops_atlanticus'
+[394] 'Nesogale_talazaci'
+[395] 'Okapia_johnstoni'
+[396] 'Orycteropus_afer'
+[397] 'Paramormyrops_kingsleyae'
+[398] 'Phrynosoma_platyrhinos'
+[399] 'Phyllopteryx_taeniolatus'
+[400] 'Pristis_pectinata'
+[401] 'Solenodon_paradoxus'
+[402] 'Synaphobranchus_kaupii'
+[403] 'Tiaroga_cobitis'
+[404] 'Ursus_arctos'
+[405] 'Vombatus_ursinus'
+[406] 'Acipenseriformes_Polyodon_spathula'
+[407] 'Holostei_Amia_calva'
+[408] 'Placentals_Callithrix_jacchus'
+[409] 'Placentals_Hydrochoerus_hydrochaeris'
+[410] 'Placentals_Macaca_fascicularis'
+[411] 'Placentals_Otolemur_garnettii'
+[412] 'Placentals_Rhinolophus_ferrumequinum'
+[413] 'Polypteridae_Polypterus_endlicheri'
+[414] 'Sharks_Carcharodon_carcharias'
+[415] 'Sharks_Chiloscyllium_punctatum'
+[416] 'Sharks_Rhincodon_typus'
+[417] 'Sharks_Scyliorhinus_torazame'
+[418] 'Teleostei_Acanthemblemaria_spinosa'
+[419] 'Teleostei_Acanthopagrus_latus'
+[420] 'Teleostei_Acyrtus_rubiginosus'
+[421] 'Teleostei_Amblycirrhitus_pinos'
+[422] 'Teleostei_Amblygaster_clupeoides'
+[423] 'Teleostei_Ameca_splendens'
+[424] 'Teleostei_Antigonia_capros'
+[425] 'Teleostei_Apogonichthyoides_cathetogramma'
+[426] 'Teleostei_Argentina_sp'
+[427] 'Teleostei_Aulostomus_maculatus'
+[428] 'Teleostei_Aulostomus_maculatus2'
+[429] 'Teleostei_Basilichthys_microlepidotus'
+[430] 'Teleostei_Caranx_ignobilis'
+[431] 'Teleostei_Centropomus_undecimalis'
+[432] 'Teleostei_Chaetodipterus_faber'
+[433] 'Teleostei_Chaetodon_auriga'
+[434] 'Teleostei_Channa_micropeltes'
+[435] 'Teleostei_Chaunax_pictus'
+[436] 'Teleostei_Chlorophthalmus_agassizi'
+[437] 'Teleostei_Coilia_nasus'
+[438] 'Teleostei_Coregonus_clupeaformis'
+[439] 'Teleostei_Corydoras_julii'
+[440] 'Teleostei_Cyprinus_carpio'
+[441] 'Teleostei_Cyttopsis_rosea2'
+[442] 'Teleostei_Dascyllus_trimaculatus'
+[443] 'Teleostei_Datnioides_microlepis'
+[444] 'Teleostei_Dendrochirus_zebra'
+[445] 'Teleostei_Diodon_holocanthus'
+[446] 'Teleostei_Distichodus_sexfasciatus'
+[447] 'Teleostei_Drepane_punctata'
+[448] 'Teleostei_Enneanectes_sp'
+[449] 'Teleostei_Epigonus_sp'
+[450] 'Teleostei_Equetus_punctatus'
+[451] 'Teleostei_Erythrinus_erythrinus'
+[452] 'Teleostei_Eucinostomus_jonesi'
+[453] 'Teleostei_Evynnis_cardinalis'
+[454] 'Teleostei_Gasteropelecus_sp'
+[455] 'Teleostei_Gerres_filamentosus'
+[456] 'Teleostei_Glossolepis_incisus'
+[457] 'Teleostei_Glyptothorax_sinensis'
+[458] 'Teleostei_Gyrinocheilus_aymonieri'
+[459] 'Teleostei_Haemulon_chrysargyreum'
+[460] 'Teleostei_Haemulon_flavolineatum'
+[461] 'Teleostei_Hemigrammus_bleheri'
+[462] 'Teleostei_Hepsetus_odoe'
+[463] 'Teleostei_Lactoria_cornuta'
+[464] 'Teleostei_Larimichthys_crocea'
+[465] 'Teleostei_Liobagrus_styani'
+[466] 'Teleostei_Lipogramma_evides'
+[467] 'Teleostei_Liza_haematocheila'
+[468] 'Teleostei_Lutjanus_fulviflamma'
+[469] 'Teleostei_Macrognathus_aculeatus'
+[470] 'Teleostei_Megalops_cyprinoides'
+[471] 'Teleostei_Melanotaenia_praecox'
+[472] 'Teleostei_Mugil_cephalus'
+[473] 'Teleostei_Myripristis_berndti'
+[474] 'Teleostei_Neoniphon_vexillarium'
+[475] 'Teleostei_Nomeus_gronovii'
+[476] 'Teleostei_Opistognathus_aurifrons'
+[477] 'Teleostei_Oplegnathus_punctatus'
+[478] 'Teleostei_Ostracion_rhinorhynchos'
+[479] 'Teleostei_Papyrocranus_afer'
+[480] 'Teleostei_Parachromis_managuensis'
+[481] 'Teleostei_Parapercis_xanthozona'
+[482] 'Teleostei_Parupeneus_indicus'
+[483] 'Teleostei_Peristedion_brevirostris'
+[484] 'Teleostei_Phaeoptyx_conklini'
+[485] 'Teleostei_Photopectoralis_bindus'
+[486] 'Teleostei_Plotosus_lineatus'
+[487] 'Teleostei_Polynemus_dubius'
+[488] 'Teleostei_Pontinus_castor'
+[489] 'Teleostei_Priacanthus_tayenus'
+[490] 'Teleostei_Pronotogrammus_martinicensis'
+[491] 'Teleostei_Pseudobalistes_fuscus'
+[492] 'Teleostei_Pterygoplichthys_pardalis'
+[493] 'Teleostei_Rhamphichthys_rostratus'
+[494] 'Teleostei_Sargocentron_rubrum'
+[495] 'Teleostei_Scarus_ghobban'
+[496] 'Teleostei_Scarus_iseri'
+[497] 'Teleostei_Scophthalmus_maximus'
+[498] 'Teleostei_Scorpaenopsis_cirrosa'
+[499] 'Teleostei_Siganus_guttatus'
+[500] 'Teleostei_Siniperca_scherzeri'
+[501] 'Teleostei_Synanceia_verrucosa'
+[502] 'Teleostei_Syngnathoides_biaculeatus'
+[503] 'Teleostei_Synodus_intermedius'
+[504] 'Teleostei_Terapon_jarbua'
+[505] 'Teleostei_Thalassoma_bifasciatum'
+[506] 'Teleostei_Thayeria_boehlkei'
+[507] 'Teleostei_Tinca_tinca'
+[508] 'Teleostei_Tomicodon_sp'
+[509] 'Teleostei_Toxotes_jaculatrix'
+[510] 'Teleostei_Trachinotus_ovatus'
+[511] 'Teleostei_Xiphophorus_hellerii'
+[512] 'Teleostei_affinis_whole'
+[513] 'Turtles_Malaclemys_terrapin'
+[514] 'Isurus_oxyrinchus'
+[515] 'Myrmecophaga_tridactyla'
+[516] 'Sphyrna_mokarran'
+[517] 'Teleostei_Acanthurus_tractus'
+[518] 'Teleostei_Conger_cinereus'
+[519] 'Teleostei_Gymnothorax_reevesii'
+[520] 'Teleostei_Homatula_potanini'
+[521] 'Teleostei_Misgurnus_anguillicaudatus'
+[522] 'Teleostei_Oncorhynchus_mykiss'
+[523] 'Teleostei_Percopsis_omiscomaycus'
+[524] 'Teleostei_Scomberomorus_regalis'
+[525] 'Teleostei_Sinibotia_superciliaris'
+[526] 'Teleostei_Solea_ovata'
+[527] 'Teleostei_Mchenga_conophoros'
+[528] 'Teleostei_Chanos_chanos'
+[529] 'Teleostei_Pachypanchax_sakaramyi'
+[530] 'Teleostei_Osphronemus_goramy'
+[531] 'Desmognathus_conanti'
+[532] 'Teleostei_Coreoperca_whiteheadi'
+[533] 'Teleostei_Silurus_asotus'
+[534] 'Desmognathus_aeneus'
+[535] 'Desmognathus_apalachicolae'
+[536] 'Teleostei_Melanochromis_auratus'
+[537] 'Teleostei_Amphiprion_melanopus'
+[538] 'Teleostei_Labeotropheus_fuelleborni'
+[539] 'Teleostei_Batrachomoeus_trispinosus'
+[540] 'Teleostei_Porichthys_notatus'
+[541] 'Teleostei_Rhamphochromis_esox'
+[542] 'Teleostei_Scomber_scombrus'
+;
+END; [Taxa]
+
+BEGIN Splits;
+DIMENSIONS ntax=542 nsplits=1197;
+FORMAT labels=no weights=yes confidences=no intervals=no;
+MATRIX
+	100	 2,
+	100	 3,
+	100	 376,
+	100	 531,
+	100	 535,
+	98	 531 535,
+	100	 534,
+	100	 531 534 535,
+	100	 376 531 534 535,
+	100	 3 376 531 534 535,
+	100	 6,
+	100	 7,
+	100	 6 7,
+	100	 8,
+	100	 6 7 8,
+	100	 9,
+	100	 6 7 8 9,
+	100	 3 6 7 8 9 376 531 534 535,
+	100	 4,
+	100	 5,
+	100	 4 5,
+	100	 3 4 5 6 7 8 9 376 531 534 535,
+	100	 10,
+	100	 26,
+	100	 32,
+	100	 36,
+	100	 65,
+	100	 36 65,
+	100	 32 36 65,
+	100	 26 32 36 65,
+	100	 41,
+	100	 26 32 36 41 65,
+	100	 10 26 32 36 41 65,
+	100	 44,
+	100	 58,
+	100	 44 58,
+	99	 10 26 32 36 41 44 58 65,
+	100	 18,
+	100	 21,
+	100	 18 21,
+	99	 10 18 21 26 32 36 41 44 58 65,
+	100	 24,
+	100	 10 18 21 24 26 32 36 41 44 58 65,
+	100	 43,
+	100	 46,
+	100	 43 46,
+	100	 10 18 21 24 26 32 36 41 43 44 46 58 65,
+	100	 13,
+	100	 17,
+	100	 13 17,
+	100	 40,
+	100	 13 17 40,
+	100	 10 13 17 18 21 24 26 32 36 40 41 43 44 46 58 65,
+	100	 25,
+	100	 45,
+	100	 25 45,
+	90	 10 13 17 18 21 24 25 26 32 36 40 41 43 44 45 46 58 65,
+	100	 12,
+	100	 66,
+	100	 12 66,
+	100	 14,
+	100	 61,
+	100	 14 61,
+	100	 28,
+	100	 52,
+	100	 53,
+	100	 52 53,
+	100	 55,
+	100	 52 53 55,
+	100	 56,
+	100	 52 53 55 56,
+	100	 54,
+	100	 52 53 54 55 56,
+	92	 28 52 53 54 55 56,
+	100	 47,
+	86	 28 47 52 53 54 55 56,
+	85	 14 28 47 52 53 54 55 56 61,
+	100	 33,
+	100	 50,
+	85	 33 50,
+	100	 14 28 33 47 50 52 53 54 55 56 61,
+	100	 35,
+	86	 14 28 33 35 47 50 52 53 54 55 56 61,
+	100	 29,
+	100	 48,
+	100	 29 48,
+	100	 51,
+	92	 29 48 51,
+	84	 14 28 29 33 35 47 48 50 51 52 53 54 55 56 61,
+	100	 23,
+	100	 60,
+	100	 23 60,
+	100	 57,
+	100	 59,
+	100	 57 59,
+	92	 23 57 59 60,
+	100	 14 23 28 29 33 35 47 48 50 51 52 53 54 55 56 57 59 60 61,
+	100	 15,
+	100	 37,
+	100	 38,
+	100	 37 38,
+	100	 15 37 38,
+	100	 20,
+	93	 15 20 37 38,
+	100	 63,
+	100	 69,
+	100	 63 69,
+	92	 15 20 37 38 63 69,
+	100	 19,
+	100	 30,
+	100	 31,
+	100	 30 31,
+	96	 19 30 31,
+	100	 15 19 20 30 31 37 38 63 69,
+	100	 14 15 19 20 23 28 29 30 31 33 35 37 38 47 48 50 51 52 53 54 55 56 57 59 60 61 63 69,
+	100	 16,
+	100	 22,
+	100	 39,
+	100	 62,
+	100	 39 62,
+	100	 22 39 62,
+	100	 16 22 39 62,
+	100	 14 15 16 19 20 22 23 28 29 30 31 33 35 37 38 39 47 48 50 51 52 53 54 55 56 57 59 60 61 62 63 69,
+	100	 12 14 15 16 19 20 22 23 28 29 30 31 33 35 37 38 39 47 48 50 51 52 53 54 55 56 57 59 60 61 62 63 66 69,
+	90	 10 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 28 29 30 31 32 33 35 36 37 38 39 40 41 43 44 45 46 47 48 50 51 52 53 54 55 56 57 58 59 60 61 62 63 65 66 69,
+	100	 27,
+	100	 10 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 35 36 37 38 39 40 41 43 44 45 46 47 48 50 51 52 53 54 55 56 57 58 59 60 61 62 63 65 66 69,
+	100	 11,
+	100	 34,
+	100	 49,
+	100	 34 49,
+	100	 42,
+	100	 67,
+	100	 42 67,
+	100	 34 42 49 67,
+	100	 11 34 42 49 67,
+	100	 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 65 66 67 69,
+	100	 64,
+	100	 68,
+	100	 64 68,
+	100	 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69,
+	100	 70,
+	100	 71,
+	100	 70 71,
+	100	 72,
+	100	 73,
+	100	 72 73,
+	100	 70 71 72 73,
+	100	 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73,
+	100	 343,
+	100	 362,
+	100	 343 362,
+	100	 349,
+	100	 363,
+	100	 513,
+	100	 363 513,
+	100	 349 363 513,
+	100	 343 349 362 363 513,
+	100	 360,
+	100	 343 349 360 362 363 513,
+	100	 347,
+	100	 355,
+	100	 356,
+	100	 355 356,
+	100	 347 355 356,
+	100	 350,
+	100	 351,
+	100	 350 351,
+	100	 357,
+	100	 350 351 357,
+	100	 347 350 351 355 356 357,
+	100	 343 347 349 350 351 355 356 357 360 362 363 513,
+	100	 346,
+	100	 353,
+	100	 346 353,
+	100	 348,
+	100	 352,
+	100	 348 352,
+	100	 346 348 352 353,
+	100	 343 346 347 348 349 350 351 352 353 355 356 357 360 362 363 513,
+	100	 344,
+	100	 358,
+	100	 344 358,
+	100	 345,
+	100	 344 345 358,
+	100	 343 344 345 346 347 348 349 350 351 352 353 355 356 357 358 360 362 363 513,
+	100	 354,
+	100	 359,
+	100	 361,
+	100	 359 361,
+	100	 354 359 361,
+	100	 343 344 345 346 347 348 349 350 351 352 353 354 355 356 357 358 359 360 361 362 363 513,
+	100	 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 343 344 345 346 347 348 349 350 351 352 353 354 355 356 357 358 359 360 361 362 363 513,
+	100	 81,
+	100	 398,
+	100	 81 398,
+	100	 102,
+	100	 81 102 398,
+	100	 83,
+	100	 84,
+	100	 85,
+	100	 84 85,
+	100	 83 84 85,
+	100	 103,
+	100	 104,
+	100	 103 104,
+	100	 83 84 85 103 104,
+	100	 115,
+	100	 83 84 85 103 104 115,
+	100	 88,
+	100	 89,
+	100	 88 89,
+	100	 96,
+	100	 88 89 96,
+	100	 105,
+	100	 88 89 96 105,
+	100	 93,
+	100	 94,
+	100	 93 94,
+	100	 88 89 93 94 96 105,
+	100	 95,
+	100	 97,
+	100	 95 97,
+	100	 88 89 93 94 95 96 97 105,
+	100	 98,
+	100	 99,
+	100	 98 99,
+	100	 106,
+	100	 98 99 106,
+	100	 113,
+	100	 98 99 106 113,
+	100	 111,
+	100	 112,
+	100	 111 112,
+	100	 98 99 106 111 112 113,
+	100	 88 89 93 94 95 96 97 98 99 105 106 111 112 113,
+	100	 83 84 85 88 89 93 94 95 96 97 98 99 103 104 105 106 111 112 113 115,
+	100	 107,
+	100	 83 84 85 88 89 93 94 95 96 97 98 99 103 104 105 106 107 111 112 113 115,
+	100	 81 83 84 85 88 89 93 94 95 96 97 98 99 102 103 104 105 106 107 111 112 113 115 398,
+	100	 86,
+	100	 383,
+	100	 86 383,
+	100	 109,
+	100	 114,
+	99	 109 114,
+	100	 86 109 114 383,
+	100	 81 83 84 85 86 88 89 93 94 95 96 97 98 99 102 103 104 105 106 107 109 111 112 113 114 115 383 398,
+	100	 82,
+	100	 108,
+	100	 82 108,
+	100	 90,
+	100	 91,
+	100	 92,
+	100	 91 92,
+	100	 90 91 92,
+	100	 116,
+	100	 90 91 92 116,
+	100	 101,
+	100	 90 91 92 101 116,
+	100	 82 90 91 92 101 108 116,
+	100	 81 82 83 84 85 86 88 89 90 91 92 93 94 95 96 97 98 99 101 102 103 104 105 106 107 108 109 111 112 113 114 115 116 383 398,
+	100	 384,
+	100	 81 82 83 84 85 86 88 89 90 91 92 93 94 95 96 97 98 99 101 102 103 104 105 106 107 108 109 111 112 113 114 115 116 383 384 398,
+	100	 87,
+	100	 100,
+	100	 87 100,
+	100	 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 101 102 103 104 105 106 107 108 109 111 112 113 114 115 116 383 384 398,
+	100	 110,
+	100	 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 101 102 103 104 105 106 107 108 109 110 111 112 113 114 115 116 383 384 398,
+	100	 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 101 102 103 104 105 106 107 108 109 110 111 112 113 114 115 116 343 344 345 346 347 348 349 350 351 352 353 354 355 356 357 358 359 360 361 362 363 383 384 398 513,
+	100	 117,
+	100	 119,
+	100	 405,
+	100	 119 405,
+	100	 117 119 405,
+	100	 120,
+	100	 375,
+	100	 120 375,
+	100	 117 119 120 375 405,
+	100	 118,
+	100	 381,
+	100	 118 381,
+	100	 117 118 119 120 375 381 405,
+	100	 123,
+	100	 404,
+	100	 123 404,
+	100	 142,
+	100	 364,
+	100	 142 364,
+	100	 145,
+	100	 142 145 364,
+	100	 123 142 145 364 404,
+	100	 129,
+	100	 123 129 142 145 364 404,
+	100	 136,
+	100	 150,
+	100	 151,
+	100	 150 151,
+	100	 152,
+	100	 150 151 152,
+	100	 136 150 151 152,
+	100	 386,
+	100	 136 150 151 152 386,
+	100	 123 129 136 142 145 150 151 152 364 386 404,
+	100	 391,
+	100	 123 129 136 142 145 150 151 152 364 386 391 404,
+	100	 132,
+	100	 133,
+	100	 134,
+	100	 133 134,
+	100	 132 133 134,
+	100	 377,
+	100	 378,
+	100	 377 378,
+	100	 132 133 134 377 378,
+	89	 123 129 132 133 134 136 142 145 150 151 152 364 377 378 386 391 404,
+	100	 124,
+	100	 125,
+	100	 124 125,
+	100	 130,
+	100	 144,
+	100	 130 144,
+	100	 146,
+	100	 159,
+	100	 146 159,
+	100	 130 144 146 159,
+	100	 124 125 130 144 146 159,
+	100	 126,
+	100	 128,
+	100	 126 128,
+	100	 127,
+	100	 126 127 128,
+	100	 380,
+	100	 395,
+	100	 380 395,
+	100	 126 127 128 380 395,
+	100	 124 125 126 127 128 130 144 146 159 380 395,
+	100	 157,
+	100	 124 125 126 127 128 130 144 146 157 159 380 395,
+	100	 131,
+	100	 155,
+	100	 131 155,
+	100	 140,
+	100	 412,
+	100	 140 412,
+	100	 131 140 155 412,
+	100	 143,
+	100	 154,
+	100	 143 154,
+	100	 131 140 143 154 155 412,
+	88	 124 125 126 127 128 130 131 140 143 144 146 154 155 157 159 380 395 412,
+	89	 123 124 125 126 127 128 129 130 131 132 133 134 136 140 142 143 144 145 146 150 151 152 154 155 157 159 364 377 378 380 386 391 395 404 412,
+	100	 135,
+	100	 401,
+	100	 135 401,
+	100	 123 124 125 126 127 128 129 130 131 132 133 134 135 136 140 142 143 144 145 146 150 151 152 154 155 157 159 364 377 378 380 386 391 395 401 404 412,
+	100	 137,
+	100	 138,
+	100	 148,
+	100	 149,
+	100	 148 149,
+	100	 138 148 149,
+	100	 137 138 148 149,
+	100	 153,
+	100	 137 138 148 149 153,
+	100	 410,
+	100	 137 138 148 149 153 410,
+	100	 408,
+	100	 137 138 148 149 153 408 410,
+	100	 411,
+	100	 137 138 148 149 153 408 410 411,
+	100	 379,
+	100	 137 138 148 149 153 379 408 410 411,
+	100	 141,
+	100	 156,
+	100	 141 156,
+	100	 409,
+	100	 141 156 409,
+	100	 147,
+	100	 141 147 156 409,
+	100	 137 138 141 147 148 149 153 156 379 408 409 410 411,
+	100	 123 124 125 126 127 128 129 130 131 132 133 134 135 136 137 138 140 141 142 143 144 145 146 147 148 149 150 151 152 153 154 155 156 157 159 364 377 378 379 380 386 391 395 401 404 408 409 410 411 412,
+	100	 139,
+	100	 158,
+	100	 139 158,
+	100	 394,
+	100	 396,
+	98	 394 396,
+	100	 139 158 394 396,
+	59	 123 124 125 126 127 128 129 130 131 132 133 134 135 136 137 138 139 140 141 142 143 144 145 146 147 148 149 150 151 152 153 154 155 156 157 158 159 364 377 378 379 380 386 391 394 395 396 401 404 408 409 410 411 412,
+	100	 368,
+	100	 370,
+	100	 371,
+	100	 370 371,
+	100	 368 370 371,
+	100	 515,
+	100	 368 370 371 515,
+	100	 369,
+	100	 374,
+	100	 369 374,
+	100	 368 369 370 371 374 515,
+	100	 123 124 125 126 127 128 129 130 131 132 133 134 135 136 137 138 139 140 141 142 143 144 145 146 147 148 149 150 151 152 153 154 155 156 157 158 159 364 368 369 370 371 374 377 378 379 380 386 391 394 395 396 401 404 408 409 410 411 412 515,
+	100	 117 118 119 120 123 124 125 126 127 128 129 130 131 132 133 134 135 136 137 138 139 140 141 142 143 144 145 146 147 148 149 150 151 152 153 154 155 156 157 158 159 364 368 369 370 371 374 375 377 378 379 380 381 386 391 394 395 396 401 404 405 408 409 410 411 412 515,
+	100	 121,
+	100	 122,
+	100	 121 122,
+	100	 117 118 119 120 121 122 123 124 125 126 127 128 129 130 131 132 133 134 135 136 137 138 139 140 141 142 143 144 145 146 147 148 149 150 151 152 153 154 155 156 157 158 159 364 368 369 370 371 374 375 377 378 379 380 381 386 391 394 395 396 401 404 405 408 409 410 411 412 515,
+	100	 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 101 102 103 104 105 106 107 108 109 110 111 112 113 114 115 116 117 118 119 120 121 122 123 124 125 126 127 128 129 130 131 132 133 134 135 136 137 138 139 140 141 142 143 144 145 146 147 148 149 150 151 152 153 154 155 156 157 158 159 343 344 345 346 347 348 349 350 351 352 353 354 355 356 357 358 359 360 361 362 363 364 368 369 370 371 374 375 377 378 379 380 381 383 384 386 391 394 395 396 398 401 404 405 408 409 410 411 412 513 515,
+	100	 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 101 102 103 104 105 106 107 108 109 110 111 112 113 114 115 116 117 118 119 120 121 122 123 124 125 126 127 128 129 130 131 132 133 134 135 136 137 138 139 140 141 142 143 144 145 146 147 148 149 150 151 152 153 154 155 156 157 158 159 343 344 345 346 347 348 349 350 351 352 353 354 355 356 357 358 359 360 361 362 363 364 368 369 370 371 374 375 376 377 378 379 380 381 383 384 386 391 394 395 396 398 401 404 405 408 409 410 411 412 513 515 531 534 535,
+	100	 162,
+	100	 163,
+	100	 164,
+	100	 163 164,
+	100	 162 163 164,
+	100	 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 101 102 103 104 105 106 107 108 109 110 111 112 113 114 115 116 117 118 119 120 121 122 123 124 125 126 127 128 129 130 131 132 133 134 135 136 137 138 139 140 141 142 143 144 145 146 147 148 149 150 151 152 153 154 155 156 157 158 159 162 163 164 343 344 345 346 347 348 349 350 351 352 353 354 355 356 357 358 359 360 361 362 363 364 368 369 370 371 374 375 376 377 378 379 380 381 383 384 386 391 394 395 396 398 401 404 405 408 409 410 411 412 513 515 531 534 535,
+	100	 165,
+	100	 389,
+	100	 165 389,
+	100	 167,
+	100	 168,
+	100	 400,
+	100	 168 400,
+	100	 167 168 400,
+	100	 165 167 168 389 400,
+	100	 414,
+	100	 514,
+	100	 414 514,
+	100	 417,
+	100	 516,
+	100	 417 516,
+	100	 414 417 514 516,
+	100	 415,
+	100	 416,
+	100	 415 416,
+	100	 414 415 416 417 514 516,
+	100	 165 167 168 389 400 414 415 416 417 514 516,
+	100	 166,
+	100	 387,
+	100	 166 387,
+	100	 165 166 167 168 387 389 400 414 415 416 417 514 516,
+	100	 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 101 102 103 104 105 106 107 108 109 110 111 112 113 114 115 116 117 118 119 120 121 122 123 124 125 126 127 128 129 130 131 132 133 134 135 136 137 138 139 140 141 142 143 144 145 146 147 148 149 150 151 152 153 154 155 156 157 158 159 162 163 164 165 166 167 168 343 344 345 346 347 348 349 350 351 352 353 354 355 356 357 358 359 360 361 362 363 364 368 369 370 371 374 375 376 377 378 379 380 381 383 384 386 387 389 391 394 395 396 398 400 401 404 405 408 409 410 411 412 414 415 416 417 513 514 515 516 531 534 535,
+	100	 160,
+	100	 161,
+	100	 413,
+	100	 161 413,
+	100	 160 161 413,
+	100	 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 101 102 103 104 105 106 107 108 109 110 111 112 113 114 115 116 117 118 119 120 121 122 123 124 125 126 127 128 129 130 131 132 133 134 135 136 137 138 139 140 141 142 143 144 145 146 147 148 149 150 151 152 153 154 155 156 157 158 159 160 161 162 163 164 165 166 167 168 343 344 345 346 347 348 349 350 351 352 353 354 355 356 357 358 359 360 361 362 363 364 368 369 370 371 374 375 376 377 378 379 380 381 383 384 386 387 389 391 394 395 396 398 400 401 404 405 408 409 410 411 412 413 414 415 416 417 513 514 515 516 531 534 535,
+	100	 74,
+	100	 75,
+	100	 74 75,
+	100	 76,
+	100	 74 75 76,
+	100	 78,
+	100	 79,
+	100	 78 79,
+	99	 74 75 76 78 79,
+	100	 80,
+	99	 74 75 76 78 79 80,
+	100	 77,
+	100	 74 75 76 77 78 79 80,
+	100	 407,
+	100	 74 75 76 77 78 79 80 407,
+	100	 169,
+	100	 309,
+	100	 169 309,
+	100	 186,
+	100	 169 186 309,
+	100	 230,
+	100	 272,
+	100	 474,
+	100	 272 474,
+	100	 230 272 474,
+	100	 494,
+	100	 230 272 474 494,
+	100	 270,
+	100	 473,
+	100	 270 473,
+	100	 230 270 272 473 474 494,
+	100	 169 186 230 270 272 309 473 474 494,
+	100	 170,
+	100	 419,
+	100	 170 419,
+	100	 322,
+	100	 170 322 419,
+	100	 453,
+	100	 170 322 419 453,
+	100	 499,
+	99	 170 322 419 453 499,
+	100	 178,
+	100	 435,
+	100	 178 435,
+	100	 390,
+	100	 178 390 435,
+	100	 261,
+	100	 327,
+	100	 328,
+	100	 327 328,
+	100	 329,
+	100	 327 328 329,
+	100	 445,
+	100	 327 328 329 445,
+	100	 261 327 328 329 445,
+	100	 491,
+	100	 261 327 328 329 445 491,
+	100	 463,
+	100	 478,
+	100	 463 478,
+	100	 261 327 328 329 445 463 478 491,
+	98	 178 261 327 328 329 390 435 445 463 478 491,
+	100	 424,
+	99	 178 261 327 328 329 390 424 435 445 463 478 491,
+	100	 489,
+	99	 178 261 327 328 329 390 424 435 445 463 478 489 491,
+	100	 170 178 261 322 327 328 329 390 419 424 435 445 453 463 478 489 491 499,
+	100	 301,
+	100	 433,
+	100	 301 433,
+	100	 517,
+	24	 301 433 517,
+	24	 170 178 261 301 322 327 328 329 390 419 424 433 435 445 453 463 478 489 491 499 517,
+	100	 247,
+	100	 468,
+	100	 247 468,
+	100	 459,
+	100	 460,
+	100	 459 460,
+	100	 485,
+	100	 459 460 485,
+	100	 247 459 460 468 485,
+	100	 260,
+	100	 464,
+	100	 260 464,
+	100	 450,
+	100	 260 450 464,
+	100	 247 260 450 459 460 464 468 485,
+	100	 443,
+	24	 247 260 443 450 459 460 464 468 485,
+	100	 170 178 247 260 261 301 322 327 328 329 390 419 424 433 435 443 445 450 453 459 460 463 464 468 478 485 489 491 499 517,
+	100	 432,
+	100	 447,
+	100	 432 447,
+	100	 170 178 247 260 261 301 322 327 328 329 390 419 424 432 433 435 443 445 447 450 453 459 460 463 464 468 478 485 489 491 499 517,
+	100	 209,
+	100	 267,
+	100	 209 267,
+	100	 170 178 209 247 260 261 267 301 322 327 328 329 390 419 424 432 433 435 443 445 447 450 453 459 460 463 464 468 478 485 489 491 499 517,
+	100	 240,
+	100	 449,
+	100	 240 449,
+	100	 259,
+	100	 500,
+	100	 532,
+	100	 500 532,
+	100	 259 500 532,
+	100	 421,
+	100	 259 421 500 532,
+	100	 477,
+	100	 504,
+	100	 477 504,
+	100	 259 421 477 500 504 532,
+	100	 240 259 421 449 477 500 504 532,
+	100	 170 178 209 240 247 259 260 261 267 301 322 327 328 329 390 419 421 424 432 433 435 443 445 447 449 450 453 459 460 463 464 468 477 478 485 489 491 499 500 504 517 532,
+	100	 236,
+	100	 325,
+	100	 236 325,
+	100	 495,
+	100	 496,
+	100	 495 496,
+	100	 236 325 495 496,
+	100	 505,
+	100	 236 325 495 496 505,
+	100	 481,
+	100	 236 325 481 495 496 505,
+	100	 452,
+	100	 455,
+	100	 452 455,
+	100	 236 325 452 455 481 495 496 505,
+	100	 170 178 209 236 240 247 259 260 261 267 301 322 325 327 328 329 390 419 421 424 432 433 435 443 445 447 449 450 452 453 455 459 460 463 464 468 477 478 481 485 489 491 495 496 499 500 504 505 517 532,
+	100	 177,
+	100	 203,
+	100	 269,
+	100	 203 269,
+	100	 204,
+	100	 203 204 269,
+	100	 220,
+	100	 203 204 220 269,
+	100	 177 203 204 220 269,
+	100	 483,
+	100	 177 203 204 220 269 483,
+	100	 314,
+	100	 316,
+	100	 314 316,
+	100	 315,
+	100	 314 315 316,
+	100	 488,
+	100	 314 315 316 488,
+	100	 444,
+	100	 314 315 316 444 488,
+	100	 501,
+	100	 314 315 316 444 488 501,
+	100	 498,
+	100	 314 315 316 444 488 498 501,
+	100	 177 203 204 220 269 314 315 316 444 483 488 498 501,
+	100	 194,
+	100	 224,
+	100	 194 224,
+	100	 274,
+	100	 194 224 274,
+	100	 243,
+	100	 194 224 243 274,
+	100	 198,
+	100	 490,
+	100	 198 490,
+	100	 194 198 224 243 274 490,
+	100	 177 194 198 203 204 220 224 243 269 274 314 315 316 444 483 488 490 498 501,
+	100	 288,
+	100	 177 194 198 203 204 220 224 243 269 274 288 314 315 316 444 483 488 490 498 501,
+	100	 170 177 178 194 198 203 204 209 220 224 236 240 243 247 259 260 261 267 269 274 288 301 314 315 316 322 325 327 328 329 390 419 421 424 432 433 435 443 444 445 447 449 450 452 453 455 459 460 463 464 468 477 478 481 483 485 488 489 490 491 495 496 498 499 500 501 504 505 517 532,
+	100	 172,
+	100	 480,
+	100	 172 480,
+	100	 225,
+	100	 251,
+	100	 527,
+	100	 538,
+	100	 527 538,
+	100	 536,
+	100	 541,
+	99	 536 541,
+	100	 527 536 538 541,
+	100	 251 527 536 538 541,
+	100	 306,
+	100	 251 306 527 536 538 541,
+	100	 225 251 306 527 536 538 541,
+	100	 271,
+	100	 225 251 271 306 527 536 538 541,
+	100	 276,
+	100	 225 251 271 276 306 527 536 538 541,
+	100	 172 225 251 271 276 306 480 527 536 538 541,
+	100	 179,
+	100	 183,
+	100	 235,
+	100	 183 235,
+	100	 179 183 235,
+	100	 273,
+	100	 529,
+	100	 273 529,
+	100	 179 183 235 273 529,
+	100	 206,
+	100	 342,
+	100	 206 342,
+	100	 423,
+	100	 206 342 423,
+	100	 215,
+	100	 296,
+	100	 297,
+	100	 296 297,
+	100	 298,
+	100	 339,
+	100	 340,
+	100	 339 340,
+	100	 511,
+	100	 339 340 511,
+	100	 512,
+	100	 339 340 511 512,
+	100	 298 339 340 511 512,
+	100	 296 297 298 339 340 511 512,
+	100	 215 296 297 298 339 340 511 512,
+	100	 206 215 296 297 298 339 340 342 423 511 512,
+	100	 179 183 206 215 235 273 296 297 298 339 340 342 423 511 512 529,
+	100	 231,
+	100	 277,
+	100	 278,
+	100	 277 278,
+	100	 231 277 278,
+	97	 179 183 206 215 231 235 273 277 278 296 297 298 339 340 342 423 511 512 529,
+	100	 254,
+	100	 275,
+	100	 429,
+	100	 275 429,
+	100	 254 275 429,
+	100	 304,
+	100	 456,
+	100	 471,
+	100	 456 471,
+	100	 304 456 471,
+	100	 254 275 304 429 456 471,
+	100	 179 183 206 215 231 235 254 273 275 277 278 296 297 298 304 339 340 342 423 429 456 471 511 512 529,
+	100	 172 179 183 206 215 225 231 235 251 254 271 273 275 276 277 278 296 297 298 304 306 339 340 342 423 429 456 471 480 511 512 527 529 536 538 541,
+	100	 199,
+	100	 442,
+	100	 199 442,
+	100	 537,
+	100	 199 442 537,
+	100	 323,
+	100	 199 323 442 537,
+	100	 303,
+	100	 199 303 323 442 537,
+	100	 284,
+	100	 418,
+	100	 284 418,
+	100	 448,
+	100	 284 418 448,
+	100	 420,
+	100	 508,
+	100	 420 508,
+	100	 284 418 420 448 508,
+	100	 476,
+	100	 284 418 420 448 476 508,
+	100	 466,
+	100	 284 418 420 448 466 476 508,
+	100	 199 284 303 323 418 420 442 448 466 476 508 537,
+	100	 286,
+	100	 467,
+	100	 472,
+	100	 467 472,
+	100	 286 467 472,
+	100	 199 284 286 303 323 418 420 442 448 466 467 472 476 508 537,
+	100	 172 179 183 199 206 215 225 231 235 251 254 271 273 275 276 277 278 284 286 296 297 298 303 304 306 323 339 340 342 418 420 423 429 442 448 456 466 467 471 472 476 480 508 511 512 527 529 536 537 538 541,
+	100	 173,
+	100	 226,
+	100	 173 226,
+	100	 530,
+	100	 173 226 530,
+	100	 195,
+	100	 196,
+	100	 195 196,
+	100	 434,
+	100	 195 196 434,
+	100	 173 195 196 226 434 530,
+	100	 250,
+	100	 469,
+	100	 250 469,
+	100	 264,
+	100	 250 264 469,
+	100	 173 195 196 226 250 264 434 469 530,
+	100	 201,
+	100	 510,
+	100	 201 510,
+	100	 317,
+	100	 430,
+	100	 317 430,
+	100	 318,
+	100	 317 318 430,
+	100	 201 317 318 430 510,
+	100	 205,
+	100	 526,
+	100	 205 526,
+	100	 229,
+	100	 305,
+	100	 229 305,
+	100	 285,
+	100	 229 285 305,
+	100	 497,
+	100	 229 285 305 497,
+	100	 205 229 285 305 497 526,
+	100	 487,
+	100	 205 229 285 305 487 497 526,
+	95	 201 205 229 285 305 317 318 430 487 497 510 526,
+	100	 241,
+	100	 431,
+	99	 241 431,
+	100	 509,
+	95	 241 431 509,
+	100	 201 205 229 241 285 305 317 318 430 431 487 497 509 510 526,
+	100	 173 195 196 201 205 226 229 241 250 264 285 305 317 318 430 431 434 469 487 497 509 510 526 530,
+	100	 172 173 179 183 195 196 199 201 205 206 215 225 226 229 231 235 241 250 251 254 264 271 273 275 276 277 278 284 285 286 296 297 298 303 304 305 306 317 318 323 339 340 342 418 420 423 429 430 431 434 442 448 456 466 467 469 471 472 476 480 487 497 508 509 510 511 512 526 527 529 530 536 537 538 541,
+	100	 170 172 173 177 178 179 183 194 195 196 198 199 201 203 204 205 206 209 215 220 224 225 226 229 231 235 236 240 241 243 247 250 251 254 259 260 261 264 267 269 271 273 274 275 276 277 278 284 285 286 288 296 297 298 301 303 304 305 306 314 315 316 317 318 322 323 325 327 328 329 339 340 342 390 418 419 420 421 423 424 429 430 431 432 433 434 435 442 443 444 445 447 448 449 450 452 453 455 456 459 460 463 464 466 467 468 469 471 472 476 477 478 480 481 483 485 487 488 489 490 491 495 496 497 498 499 500 501 504 505 508 509 510 511 512 517 526 527 529 530 532 536 537 538 541,
+	100	 214,
+	100	 228,
+	100	 385,
+	100	 228 385,
+	100	 326,
+	100	 228 326 385,
+	100	 399,
+	100	 502,
+	100	 399 502,
+	100	 228 326 385 399 502,
+	100	 482,
+	100	 228 326 385 399 482 502,
+	100	 214 228 326 385 399 482 502,
+	100	 427,
+	100	 428,
+	100	 427 428,
+	100	 214 228 326 385 399 427 428 482 502,
+	100	 281,
+	100	 475,
+	100	 281 475,
+	100	 331,
+	100	 332,
+	100	 331 332,
+	100	 524,
+	90	 331 332 524,
+	100	 542,
+	99	 331 332 524 542,
+	100	 281 331 332 475 524 542,
+	100	 214 228 281 326 331 332 385 399 427 428 475 482 502 524 542,
+	100	 170 172 173 177 178 179 183 194 195 196 198 199 201 203 204 205 206 209 214 215 220 224 225 226 228 229 231 235 236 240 241 243 247 250 251 254 259 260 261 264 267 269 271 273 274 275 276 277 278 281 284 285 286 288 296 297 298 301 303 304 305 306 314 315 316 317 318 322 323 325 326 327 328 329 331 332 339 340 342 385 390 399 418 419 420 421 423 424 427 428 429 430 431 432 433 434 435 442 443 444 445 447 448 449 450 452 453 455 456 459 460 463 464 466 467 468 469 471 472 475 476 477 478 480 481 482 483 485 487 488 489 490 491 495 496 497 498 499 500 501 502 504 505 508 509 510 511 512 517 524 526 527 529 530 532 536 537 538 541 542,
+	100	 187,
+	100	 312,
+	100	 187 312,
+	100	 290,
+	100	 291,
+	100	 290 291,
+	100	 187 290 291 312,
+	100	 202,
+	100	 244,
+	100	 202 244,
+	100	 213,
+	100	 233,
+	100	 213 233,
+	100	 221,
+	100	 213 221 233,
+	100	 202 213 221 233 244,
+	100	 187 202 213 221 233 244 290 291 312,
+	100	 425,
+	100	 484,
+	100	 425 484,
+	100	 187 202 213 221 233 244 290 291 312 425 484,
+	100	 170 172 173 177 178 179 183 187 194 195 196 198 199 201 202 203 204 205 206 209 213 214 215 220 221 224 225 226 228 229 231 233 235 236 240 241 243 244 247 250 251 254 259 260 261 264 267 269 271 273 274 275 276 277 278 281 284 285 286 288 290 291 296 297 298 301 303 304 305 306 312 314 315 316 317 318 322 323 325 326 327 328 329 331 332 339 340 342 385 390 399 418 419 420 421 423 424 425 427 428 429 430 431 432 433 434 435 442 443 444 445 447 448 449 450 452 453 455 456 459 460 463 464 466 467 468 469 471 472 475 476 477 478 480 481 482 483 484 485 487 488 489 490 491 495 496 497 498 499 500 501 502 504 505 508 509 510 511 512 517 524 526 527 529 530 532 536 537 538 541 542,
+	100	 197,
+	100	 539,
+	99	 197 539,
+	100	 540,
+	100	 197 539 540,
+	100	 170 172 173 177 178 179 183 187 194 195 196 197 198 199 201 202 203 204 205 206 209 213 214 215 220 221 224 225 226 228 229 231 233 235 236 240 241 243 244 247 250 251 254 259 260 261 264 267 269 271 273 274 275 276 277 278 281 284 285 286 288 290 291 296 297 298 301 303 304 305 306 312 314 315 316 317 318 322 323 325 326 327 328 329 331 332 339 340 342 385 390 399 418 419 420 421 423 424 425 427 428 429 430 431 432 433 434 435 442 443 444 445 447 448 449 450 452 453 455 456 459 460 463 464 466 467 468 469 471 472 475 476 477 478 480 481 482 483 484 485 487 488 489 490 491 495 496 497 498 499 500 501 502 504 505 508 509 510 511 512 517 524 526 527 529 530 532 536 537 538 539 540 541 542,
+	100	 192,
+	100	 193,
+	100	 239,
+	100	 193 239,
+	100	 192 193 239,
+	100	 170 172 173 177 178 179 183 187 192 193 194 195 196 197 198 199 201 202 203 204 205 206 209 213 214 215 220 221 224 225 226 228 229 231 233 235 236 239 240 241 243 244 247 250 251 254 259 260 261 264 267 269 271 273 274 275 276 277 278 281 284 285 286 288 290 291 296 297 298 301 303 304 305 306 312 314 315 316 317 318 322 323 325 326 327 328 329 331 332 339 340 342 385 390 399 418 419 420 421 423 424 425 427 428 429 430 431 432 433 434 435 442 443 444 445 447 448 449 450 452 453 455 456 459 460 463 464 466 467 468 469 471 472 475 476 477 478 480 481 482 483 484 485 487 488 489 490 491 495 496 497 498 499 500 501 502 504 505 508 509 510 511 512 517 524 526 527 529 530 532 536 537 538 539 540 541 542,
+	100	 169 170 172 173 177 178 179 183 186 187 192 193 194 195 196 197 198 199 201 202 203 204 205 206 209 213 214 215 220 221 224 225 226 228 229 230 231 233 235 236 239 240 241 243 244 247 250 251 254 259 260 261 264 267 269 270 271 272 273 274 275 276 277 278 281 284 285 286 288 290 291 296 297 298 301 303 304 305 306 309 312 314 315 316 317 318 322 323 325 326 327 328 329 331 332 339 340 342 385 390 399 418 419 420 421 423 424 425 427 428 429 430 431 432 433 434 435 442 443 444 445 447 448 449 450 452 453 455 456 459 460 463 464 466 467 468 469 471 472 473 474 475 476 477 478 480 481 482 483 484 485 487 488 489 490 491 494 495 496 497 498 499 500 501 502 504 505 508 509 510 511 512 517 524 526 527 529 530 532 536 537 538 539 540 541 542,
+	100	 263,
+	100	 169 170 172 173 177 178 179 183 186 187 192 193 194 195 196 197 198 199 201 202 203 204 205 206 209 213 214 215 220 221 224 225 226 228 229 230 231 233 235 236 239 240 241 243 244 247 250 251 254 259 260 261 263 264 267 269 270 271 272 273 274 275 276 277 278 281 284 285 286 288 290 291 296 297 298 301 303 304 305 306 309 312 314 315 316 317 318 322 323 325 326 327 328 329 331 332 339 340 342 385 390 399 418 419 420 421 423 424 425 427 428 429 430 431 432 433 434 435 442 443 444 445 447 448 449 450 452 453 455 456 459 460 463 464 466 467 468 469 471 472 473 474 475 476 477 478 480 481 482 483 484 485 487 488 489 490 491 494 495 496 497 498 499 500 501 502 504 505 508 509 510 511 512 517 524 526 527 529 530 532 536 537 538 539 540 541 542,
+	100	 238,
+	100	 388,
+	100	 238 388,
+	100	 308,
+	100	 238 308 388,
+	100	 169 170 172 173 177 178 179 183 186 187 192 193 194 195 196 197 198 199 201 202 203 204 205 206 209 213 214 215 220 221 224 225 226 228 229 230 231 233 235 236 238 239 240 241 243 244 247 250 251 254 259 260 261 263 264 267 269 270 271 272 273 274 275 276 277 278 281 284 285 286 288 290 291 296 297 298 301 303 304 305 306 308 309 312 314 315 316 317 318 322 323 325 326 327 328 329 331 332 339 340 342 385 388 390 399 418 419 420 421 423 424 425 427 428 429 430 431 432 433 434 435 442 443 444 445 447 448 449 450 452 453 455 456 459 460 463 464 466 467 468 469 471 472 473 474 475 476 477 478 480 481 482 483 484 485 487 488 489 490 491 494 495 496 497 498 499 500 501 502 504 505 508 509 510 511 512 517 524 526 527 529 530 532 536 537 538 539 540 541 542,
+	100	 181,
+	100	 188,
+	100	 181 188,
+	100	 217,
+	100	 330,
+	100	 217 330,
+	100	 181 188 217 330,
+	100	 252,
+	100	 255,
+	100	 252 255,
+	100	 181 188 217 252 255 330,
+	100	 299,
+	100	 181 188 217 252 255 299 330,
+	100	 216,
+	100	 336,
+	100	 216 336,
+	100	 181 188 216 217 252 255 299 330 336,
+	100	 191,
+	96	 181 188 191 216 217 252 255 299 330 336,
+	100	 262,
+	96	 181 188 191 216 217 252 255 262 299 330 336,
+	100	 246,
+	100	 181 188 191 216 217 246 252 255 262 299 330 336,
+	100	 292,
+	100	 293,
+	100	 292 293,
+	100	 181 188 191 216 217 246 252 255 262 292 293 299 330 336,
+	100	 184,
+	100	 248,
+	100	 249,
+	100	 248 249,
+	100	 184 248 249,
+	100	 237,
+	100	 265,
+	100	 237 265,
+	100	 184 237 248 249 265,
+	100	 253,
+	100	 256,
+	100	 257,
+	100	 256 257,
+	100	 258,
+	100	 256 257 258,
+	100	 268,
+	99	 256 257 258 268,
+	99	 253 256 257 258 268,
+	100	 334,
+	100	 335,
+	100	 334 335,
+	99	 253 256 257 258 268 334 335,
+	99	 184 237 248 249 253 256 257 258 265 268 334 335,
+	100	 181 184 188 191 216 217 237 246 248 249 252 253 255 256 257 258 262 265 268 292 293 299 330 334 335 336,
+	100	 190,
+	100	 181 184 188 190 191 216 217 237 246 248 249 252 253 255 256 257 258 262 265 268 292 293 299 330 334 335 336,
+	100	 324,
+	100	 181 184 188 190 191 216 217 237 246 248 249 252 253 255 256 257 258 262 265 268 292 293 299 324 330 334 335 336,
+	100	 207,
+	100	 441,
+	100	 207 441,
+	100	 341,
+	100	 207 341 441,
+	100	 181 184 188 190 191 207 216 217 237 246 248 249 252 253 255 256 257 258 262 265 268 292 293 299 324 330 334 335 336 341 441,
+	100	 289,
+	100	 523,
+	100	 289 523,
+	100	 337,
+	100	 289 337 523,
+	100	 181 184 188 190 191 207 216 217 237 246 248 249 252 253 255 256 257 258 262 265 268 289 292 293 299 324 330 334 335 336 337 341 441 523,
+	100	 300,
+	28	 181 184 188 190 191 207 216 217 237 246 248 249 252 253 255 256 257 258 262 265 268 289 292 293 299 300 324 330 334 335 336 337 341 441 523,
+	100	 169 170 172 173 177 178 179 181 183 184 186 187 188 190 191 192 193 194 195 196 197 198 199 201 202 203 204 205 206 207 209 213 214 215 216 217 220 221 224 225 226 228 229 230 231 233 235 236 237 238 239 240 241 243 244 246 247 248 249 250 251 252 253 254 255 256 257 258 259 260 261 262 263 264 265 267 268 269 270 271 272 273 274 275 276 277 278 281 284 285 286 288 289 290 291 292 293 296 297 298 299 300 301 303 304 305 306 308 309 312 314 315 316 317 318 322 323 324 325 326 327 328 329 330 331 332 334 335 336 337 339 340 341 342 385 388 390 399 418 419 420 421 423 424 425 427 428 429 430 431 432 433 434 435 441 442 443 444 445 447 448 449 450 452 453 455 456 459 460 463 464 466 467 468 469 471 472 473 474 475 476 477 478 480 481 482 483 484 485 487 488 489 490 491 494 495 496 497 498 499 500 501 502 504 505 508 509 510 511 512 517 523 524 526 527 529 530 532 536 537 538 539 540 541 542,
+	100	 185,
+	100	 169 170 172 173 177 178 179 181 183 184 185 186 187 188 190 191 192 193 194 195 196 197 198 199 201 202 203 204 205 206 207 209 213 214 215 216 217 220 221 224 225 226 228 229 230 231 233 235 236 237 238 239 240 241 243 244 246 247 248 249 250 251 252 253 254 255 256 257 258 259 260 261 262 263 264 265 267 268 269 270 271 272 273 274 275 276 277 278 281 284 285 286 288 289 290 291 292 293 296 297 298 299 300 301 303 304 305 306 308 309 312 314 315 316 317 318 322 323 324 325 326 327 328 329 330 331 332 334 335 336 337 339 340 341 342 385 388 390 399 418 419 420 421 423 424 425 427 428 429 430 431 432 433 434 435 441 442 443 444 445 447 448 449 450 452 453 455 456 459 460 463 464 466 467 468 469 471 472 473 474 475 476 477 478 480 481 482 483 484 485 487 488 489 490 491 494 495 496 497 498 499 500 501 502 504 505 508 509 510 511 512 517 523 524 526 527 529 530 532 536 537 538 539 540 541 542,
+	100	 223,
+	100	 169 170 172 173 177 178 179 181 183 184 185 186 187 188 190 191 192 193 194 195 196 197 198 199 201 202 203 204 205 206 207 209 213 214 215 216 217 220 221 223 224 225 226 228 229 230 231 233 235 236 237 238 239 240 241 243 244 246 247 248 249 250 251 252 253 254 255 256 257 258 259 260 261 262 263 264 265 267 268 269 270 271 272 273 274 275 276 277 278 281 284 285 286 288 289 290 291 292 293 296 297 298 299 300 301 303 304 305 306 308 309 312 314 315 316 317 318 322 323 324 325 326 327 328 329 330 331 332 334 335 336 337 339 340 341 342 385 388 390 399 418 419 420 421 423 424 425 427 428 429 430 431 432 433 434 435 441 442 443 444 445 447 448 449 450 452 453 455 456 459 460 463 464 466 467 468 469 471 472 473 474 475 476 477 478 480 481 482 483 484 485 487 488 489 490 491 494 495 496 497 498 499 500 501 502 504 505 508 509 510 511 512 517 523 524 526 527 529 530 532 536 537 538 539 540 541 542,
+	100	 287,
+	100	 436,
+	100	 287 436,
+	100	 503,
+	100	 287 436 503,
+	100	 169 170 172 173 177 178 179 181 183 184 185 186 187 188 190 191 192 193 194 195 196 197 198 199 201 202 203 204 205 206 207 209 213 214 215 216 217 220 221 223 224 225 226 228 229 230 231 233 235 236 237 238 239 240 241 243 244 246 247 248 249 250 251 252 253 254 255 256 257 258 259 260 261 262 263 264 265 267 268 269 270 271 272 273 274 275 276 277 278 281 284 285 286 287 288 289 290 291 292 293 296 297 298 299 300 301 303 304 305 306 308 309 312 314 315 316 317 318 322 323 324 325 326 327 328 329 330 331 332 334 335 336 337 339 340 341 342 385 388 390 399 418 419 420 421 423 424 425 427 428 429 430 431 432 433 434 435 436 441 442 443 444 445 447 448 449 450 452 453 455 456 459 460 463 464 466 467 468 469 471 472 473 474 475 476 477 478 480 481 482 483 484 485 487 488 489 490 491 494 495 496 497 498 499 500 501 502 503 504 505 508 509 510 511 512 517 523 524 526 527 529 530 532 536 537 538 539 540 541 542,
+	100	 218,
+	100	 219,
+	100	 218 219,
+	100	 169 170 172 173 177 178 179 181 183 184 185 186 187 188 190 191 192 193 194 195 196 197 198 199 201 202 203 204 205 206 207 209 213 214 215 216 217 218 219 220 221 223 224 225 226 228 229 230 231 233 235 236 237 238 239 240 241 243 244 246 247 248 249 250 251 252 253 254 255 256 257 258 259 260 261 262 263 264 265 267 268 269 270 271 272 273 274 275 276 277 278 281 284 285 286 287 288 289 290 291 292 293 296 297 298 299 300 301 303 304 305 306 308 309 312 314 315 316 317 318 322 323 324 325 326 327 328 329 330 331 332 334 335 336 337 339 340 341 342 385 388 390 399 418 419 420 421 423 424 425 427 428 429 430 431 432 433 434 435 436 441 442 443 444 445 447 448 449 450 452 453 455 456 459 460 463 464 466 467 468 469 471 472 473 474 475 476 477 478 480 481 482 483 484 485 487 488 489 490 491 494 495 496 497 498 499 500 501 502 503 504 505 508 509 510 511 512 517 523 524 526 527 529 530 532 536 537 538 539 540 541 542,
+	100	 189,
+	100	 279,
+	100	 295,
+	100	 302,
+	100	 295 302,
+	100	 279 295 302,
+	100	 189 279 295 302,
+	100	 169 170 172 173 177 178 179 181 183 184 185 186 187 188 189 190 191 192 193 194 195 196 197 198 199 201 202 203 204 205 206 207 209 213 214 215 216 217 218 219 220 221 223 224 225 226 228 229 230 231 233 235 236 237 238 239 240 241 243 244 246 247 248 249 250 251 252 253 254 255 256 257 258 259 260 261 262 263 264 265 267 268 269 270 271 272 273 274 275 276 277 278 279 281 284 285 286 287 288 289 290 291 292 293 295 296 297 298 299 300 301 302 303 304 305 306 308 309 312 314 315 316 317 318 322 323 324 325 326 327 328 329 330 331 332 334 335 336 337 339 340 341 342 385 388 390 399 418 419 420 421 423 424 425 427 428 429 430 431 432 433 434 435 436 441 442 443 444 445 447 448 449 450 452 453 455 456 459 460 463 464 466 467 468 469 471 472 473 474 475 476 477 478 480 481 482 483 484 485 487 488 489 490 491 494 495 496 497 498 499 500 501 502 503 504 505 508 509 510 511 512 517 523 524 526 527 529 530 532 536 537 538 539 540 541 542,
+	100	 212,
+	100	 338,
+	100	 212 338,
+	100	 310,
+	100	 311,
+	100	 522,
+	100	 311 522,
+	100	 310 311 522,
+	100	 333,
+	100	 438,
+	100	 333 438,
+	100	 310 311 333 438 522,
+	100	 212 310 311 333 338 438 522,
+	100	 426,
+	99	 212 310 311 333 338 426 438 522,
+	100	 169 170 172 173 177 178 179 181 183 184 185 186 187 188 189 190 191 192 193 194 195 196 197 198 199 201 202 203 204 205 206 207 209 212 213 214 215 216 217 218 219 220 221 223 224 225 226 228 229 230 231 233 235 236 237 238 239 240 241 243 244 246 247 248 249 250 251 252 253 254 255 256 257 258 259 260 261 262 263 264 265 267 268 269 270 271 272 273 274 275 276 277 278 279 281 284 285 286 287 288 289 290 291 292 293 295 296 297 298 299 300 301 302 303 304 305 306 308 309 310 311 312 314 315 316 317 318 322 323 324 325 326 327 328 329 330 331 332 333 334 335 336 337 338 339 340 341 342 385 388 390 399 418 419 420 421 423 424 425 426 427 428 429 430 431 432 433 434 435 436 438 441 442 443 444 445 447 448 449 450 452 453 455 456 459 460 463 464 466 467 468 469 471 472 473 474 475 476 477 478 480 481 482 483 484 485 487 488 489 490 491 494 495 496 497 498 499 500 501 502 503 504 505 508 509 510 511 512 517 522 523 524 526 527 529 530 532 536 537 538 539 540 541 542,
+	100	 242,
+	100	 169 170 172 173 177 178 179 181 183 184 185 186 187 188 189 190 191 192 193 194 195 196 197 198 199 201 202 203 204 205 206 207 209 212 213 214 215 216 217 218 219 220 221 223 224 225 226 228 229 230 231 233 235 236 237 238 239 240 241 242 243 244 246 247 248 249 250 251 252 253 254 255 256 257 258 259 260 261 262 263 264 265 267 268 269 270 271 272 273 274 275 276 277 278 279 281 284 285 286 287 288 289 290 291 292 293 295 296 297 298 299 300 301 302 303 304 305 306 308 309 310 311 312 314 315 316 317 318 322 323 324 325 326 327 328 329 330 331 332 333 334 335 336 337 338 339 340 341 342 385 388 390 399 418 419 420 421 423 424 425 426 427 428 429 430 431 432 433 434 435 436 438 441 442 443 444 445 447 448 449 450 452 453 455 456 459 460 463 464 466 467 468 469 471 472 473 474 475 476 477 478 480 481 482 483 484 485 487 488 489 490 491 494 495 496 497 498 499 500 501 502 503 504 505 508 509 510 511 512 517 522 523 524 526 527 529 530 532 536 537 538 539 540 541 542,
+	100	 171,
+	100	 422,
+	100	 171 422,
+	100	 200,
+	100	 171 200 422,
+	100	 211,
+	100	 437,
+	100	 211 437,
+	100	 171 200 211 422 437,
+	100	 180,
+	100	 210,
+	100	 493,
+	100	 210 493,
+	100	 180 210 493,
+	100	 182,
+	100	 506,
+	100	 182 506,
+	100	 461,
+	100	 182 461 506,
+	100	 454,
+	100	 182 454 461 506,
+	100	 307,
+	100	 451,
+	100	 462,
+	100	 451 462,
+	100	 307 451 462,
+	100	 182 307 451 454 461 462 506,
+	100	 227,
+	100	 457,
+	100	 465,
+	100	 457 465,
+	100	 227 457 465,
+	100	 232,
+	100	 282,
+	96	 232 282,
+	100	 486,
+	100	 533,
+	81	 486 533,
+	86	 232 282 486 533,
+	100	 227 232 282 457 465 486 533,
+	100	 439,
+	100	 492,
+	100	 439 492,
+	100	 227 232 282 439 457 465 486 492 533,
+	100	 182 227 232 282 307 439 451 454 457 461 462 465 486 492 506 533,
+	100	 180 182 210 227 232 282 307 439 451 454 457 461 462 465 486 492 493 506 533,
+	100	 446,
+	100	 180 182 210 227 232 282 307 439 446 451 454 457 461 462 465 486 492 493 506 533,
+	100	 208,
+	100	 373,
+	100	 208 373,
+	100	 245,
+	100	 294,
+	100	 403,
+	100	 294 403,
+	100	 392,
+	100	 294 392 403,
+	100	 245 294 392 403,
+	100	 507,
+	100	 245 294 392 403 507,
+	100	 319,
+	100	 320,
+	100	 319 320,
+	100	 321,
+	100	 319 320 321,
+	100	 440,
+	100	 319 320 321 440,
+	100	 245 294 319 320 321 392 403 440 507,
+	100	 208 245 294 319 320 321 373 392 403 440 507,
+	100	 520,
+	100	 521,
+	100	 520 521,
+	100	 525,
+	100	 520 521 525,
+	100	 208 245 294 319 320 321 373 392 403 440 507 520 521 525,
+	100	 458,
+	100	 208 245 294 319 320 321 373 392 403 440 458 507 520 521 525,
+	100	 180 182 208 210 227 232 245 282 294 307 319 320 321 373 392 403 439 440 446 451 454 457 458 461 462 465 486 492 493 506 507 520 521 525 533,
+	100	 528,
+	100	 180 182 208 210 227 232 245 282 294 307 319 320 321 373 392 403 439 440 446 451 454 457 458 461 462 465 486 492 493 506 507 520 521 525 528 533,
+	100	 171 180 182 200 208 210 211 227 232 245 282 294 307 319 320 321 373 392 403 422 437 439 440 446 451 454 457 458 461 462 465 486 492 493 506 507 520 521 525 528 533,
+	100	 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 101 102 103 104 105 106 107 108 109 110 111 112 113 114 115 116 117 118 119 120 121 122 123 124 125 126 127 128 129 130 131 132 133 134 135 136 137 138 139 140 141 142 143 144 145 146 147 148 149 150 151 152 153 154 155 156 157 158 159 160 161 162 163 164 165 166 167 168 174 175 176 222 234 266 280 283 313 343 344 345 346 347 348 349 350 351 352 353 354 355 356 357 358 359 360 361 362 363 364 365 366 367 368 369 370 371 372 374 375 376 377 378 379 380 381 382 383 384 386 387 389 391 393 394 395 396 397 398 400 401 402 404 405 406 407 408 409 410 411 412 413 414 415 416 417 470 479 513 514 515 516 518 519 531 534 535,
+	100	 174,
+	100	 176,
+	100	 174 176,
+	100	 175,
+	100	 174 175 176,
+	100	 234,
+	39	 174 175 176 234,
+	100	 372,
+	100	 518,
+	100	 372 518,
+	100	 382,
+	100	 519,
+	100	 382 519,
+	80	 372 382 518 519,
+	100	 174 175 176 234 372 382 518 519,
+	100	 402,
+	100	 174 175 176 234 372 382 402 518 519,
+	100	 366,
+	100	 174 175 176 234 366 372 382 402 518 519,
+	100	 365,
+	100	 174 175 176 234 365 366 372 382 402 518 519,
+	100	 393,
+	100	 470,
+	100	 393 470,
+	100	 174 175 176 234 365 366 372 382 393 402 470 518 519,
+	100	 222,
+	100	 397,
+	100	 222 397,
+	100	 266,
+	100	 222 266 397,
+	100	 479,
+	100	 222 266 397 479,
+	100	 280,
+	100	 313,
+	100	 280 313,
+	100	 367,
+	100	 280 313 367,
+	100	 222 266 280 313 367 397 479,
+	100	 283,
+	100	 222 266 280 283 313 367 397 479,
+	100	 174 175 176 222 234 266 280 283 313 365 366 367 372 382 393 397 402 470 479 518 519,
+	100	 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 101 102 103 104 105 106 107 108 109 110 111 112 113 114 115 116 117 118 119 120 121 122 123 124 125 126 127 128 129 130 131 132 133 134 135 136 137 138 139 140 141 142 143 144 145 146 147 148 149 150 151 152 153 154 155 156 157 158 159 160 161 162 163 164 165 166 167 168 343 344 345 346 347 348 349 350 351 352 353 354 355 356 357 358 359 360 361 362 363 364 368 369 370 371 374 375 376 377 378 379 380 381 383 384 386 387 389 391 394 395 396 398 400 401 404 405 406 407 408 409 410 411 412 413 414 415 416 417 513 514 515 516 531 534 535,
+	100	 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 101 102 103 104 105 106 107 108 109 110 111 112 113 114 115 116 117 118 119 120 121 122 123 124 125 126 127 128 129 130 131 132 133 134 135 136 137 138 139 140 141 142 143 144 145 146 147 148 149 150 151 152 153 154 155 156 157 158 159 160 161 162 163 164 165 166 167 168 343 344 345 346 347 348 349 350 351 352 353 354 355 356 357 358 359 360 361 362 363 364 368 369 370 371 374 375 376 377 378 379 380 381 383 384 386 387 389 391 394 395 396 398 400 401 404 405 406 408 409 410 411 412 413 414 415 416 417 513 514 515 516 531 534 535,
+	100	 1 2 406,
+	100	 406,
+	100	 1 2,
+	100	 1,
+	0	 14 16 22 23 28 29 33 35 39 47 48 50 51 52 53 54 55 56 57 59 60 61 62,
+	41	 139 158 368 369 370 371 374 394 396 515,
+	72	 169 170 172 173 177 178 179 183 186 187 192 193 194 195 196 197 198 199 201 202 203 204 205 206 209 213 214 215 220 221 224 225 226 228 229 230 231 233 235 236 238 239 240 241 243 244 247 250 251 254 259 260 261 263 264 267 269 270 271 272 273 274 275 276 277 278 281 284 285 286 288 290 291 296 297 298 300 301 303 304 305 306 308 309 312 314 315 316 317 318 322 323 325 326 327 328 329 331 332 339 340 342 385 388 390 399 418 419 420 421 423 424 425 427 428 429 430 431 432 433 434 435 442 443 444 445 447 448 449 450 452 453 455 456 459 460 463 464 466 467 468 469 471 472 473 474 475 476 477 478 480 481 482 483 484 485 487 488 489 490 491 494 495 496 497 498 499 500 501 502 504 505 508 509 510 511 512 517 524 526 527 529 530 532 536 537 538 539 540 541 542,
+	61	 234 372 382 518 519,
+	39	 170 178 261 301 322 327 328 329 390 419 424 433 435 445 453 463 478 489 491 499,
+	76	 443 517,
+	40	 247 260 443 450 459 460 464 468 485 517,
+	16	 234 372 518,
+	36	 301 433 443 517,
+	36	 170 178 261 301 322 327 328 329 390 419 424 433 435 443 445 453 463 478 489 491 499 517,
+	15	 14 33 61,
+	8	 28 50,
+	8	 47 52 53 54 55 56,
+	15	 28 47 50 52 53 54 55 56,
+	8	 23 29 48 51 57 59 60,
+	14	 23 29 35 48 51 57 59 60,
+	10	 331 332 542,
+	12	 227 457 465 486,
+	12	 227 232 282 457 465 486,
+	7	 47 50,
+	8	 23 29 48 60,
+	8	 23 29 48 57 59 60,
+	6	 35 51,
+	1	 424 489,
+	4	 201 317 318 430 509 510,
+	4	 201 241 317 318 430 431 509 510,
+	3	 231 254 275 277 278 304 429 456 471,
+	0	 251 527 538,
+	4	 191 262,
+	4	 191 246 262,
+	2	 86 109 383,
+	4	 15 30 31 37 38,
+	4	 19 63 69,
+	4	 15 19 30 31 37 38 63 69,
+	11	 131 132 133 134 140 143 154 155 377 378 412,
+	10	 123 129 131 132 133 134 136 140 142 143 145 150 151 152 154 155 364 377 378 386 391 404 412,
+	11	 124 125 126 127 128 130 135 144 146 157 159 380 395 401,
+	0	 174 175 176 372 382 518 519,
+	2	 14 28 33 35 47 50 51 52 53 54 55 56 61,
+	1	 123 124 125 126 127 128 129 130 136 142 144 145 146 150 151 152 157 159 364 380 386 391 395 404,
+	1	 253 268,
+	1	 253 268 334 335,
+	1	 184 237 248 249 253 265 268 334 335,
+	1	 181 184 188 191 216 217 237 246 248 249 252 253 255 262 265 268 292 293 299 330 334 335 336,
+	10	 25 27 45,
+	10	 10 13 17 18 21 24 25 26 27 32 36 40 41 43 44 45 46 58 65,
+	1	 10 18 21 26 32 36 41 65,
+	1	 24 44 58,
+	4	 234 382 519,
+	2	 139 158 396,
+	1	 205 229 285 305 431 487 497 526,
+	1	 201 205 229 285 305 317 318 430 431 487 497 510 526,
+	1	 241 509,
+	2	 531 534,
+	1	 281 475 542,
+	4	 232 533,
+	4	 232 282 533,
+	2	 15 19 30 31 37 38,
+	2	 20 63 69,
+	1	 169 170 172 173 177 178 179 181 183 184 185 186 187 188 189 190 191 192 193 194 195 196 197 198 199 201 202 203 204 205 206 207 209 213 214 215 216 217 218 219 220 221 223 224 225 226 228 229 230 231 233 235 236 237 238 239 240 241 243 244 246 247 248 249 250 251 252 253 254 255 256 257 258 259 260 261 262 263 264 265 267 268 269 270 271 272 273 274 275 276 277 278 279 281 284 285 286 287 288 289 290 291 292 293 295 296 297 298 299 300 301 302 303 304 305 306 308 309 312 314 315 316 317 318 322 323 324 325 326 327 328 329 330 331 332 334 335 336 337 339 340 341 342 385 388 390 399 418 419 420 421 423 424 425 426 427 428 429 430 431 432 433 434 435 436 441 442 443 444 445 447 448 449 450 452 453 455 456 459 460 463 464 466 467 468 469 471 472 473 474 475 476 477 478 480 481 482 483 484 485 487 488 489 490 491 494 495 496 497 498 499 500 501 502 503 504 505 508 509 510 511 512 517 523 524 526 527 529 530 532 536 537 538 539 540 541 542,
+	0	 524 542,
+	1	 539 540,
+	1	 463 478 491,
+	2	 170 178 247 260 261 322 327 328 329 390 419 424 435 443 445 450 453 459 460 463 464 468 478 485 489 491 499 517,
+	2	 124 125 126 127 128 130 131 135 140 143 144 146 154 155 157 159 380 395 401 412,
+	1	 77 80,
+	1	 77 78 79 80,
+	1	 527 536 541,
+	0	 23 35 57 59 60,
+	1	 489 499,
+	1	 178 261 327 328 329 390 424 435 445 463 478 489 491 499,
+	0	 284 418 420 448 466 467 472 476 508,
+	0	 199 284 303 323 418 420 442 448 466 467 472 476 508 537,
+	0	 172 179 183 199 206 215 225 231 235 251 254 271 273 275 276 277 278 284 296 297 298 303 304 306 323 339 340 342 418 420 423 429 442 448 456 466 467 471 472 476 480 508 511 512 527 529 536 537 538 541,
+	1	 178 390 424 435,
+	1	 19 30 31 63 69,
+	0	 24 43 46,
+	1	 261 327 328 329 424 445 463 478 491,
+	2	 227 457 465 533,
+	2	 227 232 282 457 465 533,
+	0	 28 47,
+	0	 50 52 53 54 55 56,
+	0	 172 179 183 199 206 215 225 231 235 251 254 271 273 275 276 277 278 284 296 297 298 303 304 306 323 339 340 342 418 420 423 429 442 448 456 466 471 476 480 508 511 512 527 529 536 537 538 541,
+	0	 14 15 16 19 20 22 23 28 29 30 31 33 35 37 38 39 47 48 50 51 52 53 54 55 56 57 59 60 61 62 63 66 69,
+	0	 10 13 14 15 16 17 18 19 20 21 22 23 24 25 26 28 29 30 31 32 33 35 36 37 38 39 40 41 43 44 45 46 47 48 50 51 52 53 54 55 56 57 58 59 60 61 62 63 65 66 69,
+	0	 12 27,
+	0	 197 540,
+	0	 527 536,
+	0	 170 178 209 247 259 260 261 267 301 322 327 328 329 390 419 421 424 432 433 435 443 445 447 450 453 459 460 463 464 468 477 478 485 489 491 499 500 504 517 532,
+	0	 527 536 538,
+	0	 281 331 332 475 524,
+	0	 376 531 535,
+	0	 534 535,
+	0	 170 178 209 240 247 260 261 267 301 322 327 328 329 390 419 424 432 433 435 443 445 447 449 450 453 459 460 463 464 468 478 485 489 491 499 517,
+	0	 15 19 20 30 31 37 38,
+	0	 170 178 247 260 261 322 327 328 329 390 419 424 435 445 450 453 459 460 463 464 468 478 485 489 491 499,
+	0	 123 124 125 126 127 128 129 130 131 136 140 142 143 144 145 146 150 151 152 154 155 157 159 364 380 386 391 395 404 412,
+	0	 251 536 541,
+	0	 10 17 18 21 24 26 32 36 41 43 44 46 58 65,
+	0	 13 40,
+	0	 201 205 229 285 305 317 318 430 431 487 497 509 510 526,
+	0	 10 24 26 32 36 41 44 58 65,
+	0	 179 183 206 215 235 254 273 275 296 297 298 304 339 340 342 423 429 456 471 511 512 529,
+	0	 527 538 541,
+	0	 174 175 176 234 372 518,
+	0	 232 282 486,
+	0	 173 530,
+	0	 10 18 21 24 25 26 32 36 41 43 44 45 46 58 65,
+	0	 10 13 17 18 21 24 25 26 32 36 41 43 44 45 46 58 65,
+	0	 10 13 17 18 21 24 25 26 32 36 40 41 43 44 45 46 58 63 65 69,
+	0	 10 13 17 18 19 21 24 25 26 30 31 32 36 40 41 43 44 45 46 58 63 65 69,
+	0	 10 13 15 17 18 19 20 21 24 25 26 30 31 32 36 37 38 40 41 43 44 45 46 58 63 65 69,
+	0	 10 13 14 15 17 18 19 20 21 23 24 25 26 28 29 30 31 32 33 35 36 37 38 40 41 43 44 45 46 47 48 50 51 52 53 54 55 56 57 58 59 60 61 63 65 69,
+	0	 10 13 14 15 16 17 18 19 20 21 22 23 24 25 26 28 29 30 31 32 33 35 36 37 38 39 40 41 43 44 45 46 47 48 50 51 52 53 54 55 56 57 58 59 60 61 62 63 65 69,
+	0	 172 225 251 271 276 286 306 480 527 536 538 541,
+	0	 172 179 183 206 215 225 231 235 251 254 271 273 275 276 277 278 286 296 297 298 304 306 339 340 342 423 429 456 471 480 511 512 527 529 536 538 541,
+;
+END; [Splits]
+
