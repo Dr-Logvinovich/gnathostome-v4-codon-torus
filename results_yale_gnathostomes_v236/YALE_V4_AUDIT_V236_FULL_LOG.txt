@@ -1,0 +1,175 @@
+======================================================================================================================
+YALE GNATHOSTOME V4 UNIFIED ENGINE v2.3.6 — ZERO-RNG, ZERO-NMF, p = 0
+Target Study  : Brownstein, Yang, Dornburg & Near (2026), MBE 43(11): msag259 (doi:10.60600/YU/YL2LSZ)
+Cross-Program : keto-amino-codon-diode | longevity-codon-torus (https://github.com/Dr-Logvinovich/longevity-codon-torus)
+Timestamp UTC : 2026-12-09T12:30:12Z | Script SHA256: 89a2609d99a2a92a
+======================================================================================================================
+  [Discovery] Exon FASTAs=1,105 | .iqtree=1 | .cf.stat=2 | .cf.tree=2 | .cf.branch=2
+
+======================================================================================================================
+[TRACKS Y1, Y2, Y5, Y7, Y8, Y9, Y10, Y11] UNIFIED V4 + 64x64 CODON TORUS + LONGEVITY + ENDOTHERMY (1,105 LOCI)
+======================================================================================================================
+
+  [Y1] WOBBLE-LOCKED: 835/1105 (756 fwd, 79 rev) | 541 unique species | SW=97.35% | SW3/KM2=210.6x
+  [Y2] CLINVAR BRIDGE: All r=-0.8403 (p=6.21e-04) | Fwd-only r=-0.8802 (p=1.58e-04) | Paired=581/785 (p=1.94e-35)
+  [Y8] SARCOPTERYGII OUTLIER CHECK: Drop top-20 exons -> AA20=247:162 (p=3.08e-05) | Drop top-50 -> AA20=167:150 (p=3.69e-01)
+
+  [Y9] YALE x ATLAS-100 LONGEVITY BRIDGE [source: github.com/Dr-Logvinovich/longevity-codon-torus] (n=53, 49 derived):
+    rel_d_AA           | LQ rho=-0.4208 (p=2.90e-03) | Full10(Mass+AllClades+SW3+nt) rho=-0.3366 (p=3.61e-02), r=-0.4537 (p=3.72e-03)
+    rel_d_RYKM12       | LQ rho=-0.4496 (p=1.35e-03) | Full10(Mass+AllClades+SW3+nt) rho=-0.3774 (p=1.78e-02), r=-0.4833 (p=1.83e-03)
+    rel_d_raw          | LQ rho=-0.4281 (p=2.40e-03) | Full10(Mass+AllClades+SW3+nt) rho=-0.3599 (p=2.44e-02), r=-0.4244 (p=7.09e-03)
+    d_AA               | LQ rho=-0.4484 (p=1.39e-03) | Full10(Mass+AllClades+SW3+nt) rho=-0.3304 (p=3.99e-02), r=-0.4237 (p=7.18e-03)
+    d_RYKM12           | LQ rho=-0.4483 (p=1.39e-03) | Full10(Mass+AllClades+SW3+nt) rho=-0.3635 (p=2.29e-02), r=-0.4576 (p=3.40e-03)
+    d_raw              | LQ rho=-0.4450 (p=1.53e-03) | Full10(Mass+AllClades+SW3+nt) rho=-0.3935 (p=1.32e-02), r=-0.4505 (p=4.00e-03)
+    d_KM2              | LQ rho=-0.4255 (p=2.57e-03) | Full10(Mass+AllClades+SW3+nt) rho=-0.2993 (p=6.42e-02), r=-0.3886 (p=1.45e-02)
+    d_SW3              | LQ rho=-0.3627 (p=1.13e-02) | Full10(Mass+AllClades+SW3+nt) rho=-0.2383 (p=1.44e-01), r=-0.2130 (p=1.93e-01)
+    SW_p3              | LQ rho=-0.1783 (p=2.25e-01) | Full10(Mass+AllClades+SW3+nt) rho=+0.0615 (p=7.10e-01), r=+0.0036 (p=9.83e-01)
+    cpg_oe_coding      | LQ rho=-0.1175 (p=4.26e-01) | Full10(Mass+AllClades+SW3+nt) rho=+0.2284 (p=1.62e-01), r=+0.1800 (p=2.73e-01)
+    cpg_oe_c3g1_junc   | LQ rho=-0.1002 (p=4.98e-01) | Full10(Mass+AllClades+SW3+nt) rho=+0.2111 (p=1.97e-01), r=+0.1648 (p=3.16e-01)
+    tcw_oe_coding      | LQ rho=-0.3097 (p=3.22e-02) | Full10(Mass+AllClades+SW3+nt) rho=-0.3400 (p=3.42e-02), r=-0.3609 (p=2.40e-02)
+    dicodon_3600D_unb  | LQ rho=-0.1195 (p=4.19e-01) | Full10(Mass+AllClades+SW3+nt) rho=+0.3146 (p=5.11e-02), r=+0.2248 (p=1.69e-01)
+    dicodon_pal_share  | LQ rho=+0.1978 (p=1.78e-01) | Full10(Mass+AllClades+SW3+nt) rho=+0.1970 (p=2.29e-01), r=+0.2591 (p=1.11e-01)
+    dicodon_deltaE_pp  | LQ rho=-0.0284 (p=8.48e-01) | Full10(Mass+AllClades+SW3+nt) rho=+0.0958 (p=5.62e-01), r=+0.1701 (p=3.01e-01)
+    [Y9 FIREWALL LOO-Full10] rel_d_AA worst p=1.14e-01 | rel_d_RYKM12 worst p=5.64e-02 | tcw_oe worst p=1.01e-01
+
+  [Y10] 541-SPECIES CONVERGENT ENDOTHERMY AUDIT (129 Endotherms vs 65 Reptiles vs 412 Ectotherms):
+    Amphibia           (n= 11) | CpG_OE=0.500 | C3G1_OE=0.445 | TCW_OE=1.228 | 3600D= 16.6%
+    Aves               (n= 60) | CpG_OE=0.482 | C3G1_OE=0.450 | TCW_OE=1.279 | 3600D= 18.9%
+    Chondrichthyes     (n= 12) | CpG_OE=0.525 | C3G1_OE=0.466 | TCW_OE=1.225 | 3600D= 13.9%
+    Crocodylia         (n=  4) | CpG_OE=0.479 | C3G1_OE=0.420 | TCW_OE=1.238 | 3600D= 17.6%
+    Lepidosauria       (n= 39) | CpG_OE=0.553 | C3G1_OE=0.505 | TCW_OE=1.247 | 3600D= 15.6%
+    LivingFossil_Fish  (n= 17) | CpG_OE=0.525 | C3G1_OE=0.518 | TCW_OE=1.309 | 3600D= 27.2%
+    Mammalia           (n= 69) | CpG_OE=0.566 | C3G1_OE=0.530 | TCW_OE=1.246 | 3600D= 21.8%
+    Teleostei          (n=307) | CpG_OE=0.575 | C3G1_OE=0.559 | TCW_OE=1.408 | 3600D= 29.2%
+    Testudines         (n= 22) | CpG_OE=0.474 | C3G1_OE=0.424 | TCW_OE=1.263 | 3600D= 15.6%
+    >>> cpg_oe_coding      | Endo vs Rep: r_rb=+0.090 (p=3.06e-01) | Mam vs Rep: r_rb=+0.461 (p=4.25e-06) | Aves vs Rep: r_rb=-0.336 (p=1.22e-03)
+    >>> cpg_oe_c3g1_junc   | Endo vs Rep: r_rb=+0.175 (p=4.65e-02) | Mam vs Rep: r_rb=+0.498 (p=6.75e-07) | Aves vs Rep: r_rb=-0.195 (p=6.01e-02)
+    >>> tcw_oe_coding      | Endo vs Rep: r_rb=+0.273 (p=1.91e-03) | Mam vs Rep: r_rb=-0.216 (p=3.08e-02) | Aves vs Rep: r_rb=+0.837 (p=7.49e-16)
+    >>> dicodon_3600D_unb  | Endo vs Rep: r_rb=+0.844 (p=9.52e-22) | Mam vs Rep: r_rb=+0.872 (p=3.22e-18) | Aves vs Rep: r_rb=+0.811 (p=5.49e-15)
+    [Y10 FIREWALL OLS ctrl(SW_p3+CpG+log_nt)] Aves vs Rep beta=+0.667 (p=1.63e-10) | Mam vs Rep beta=+0.059 (p=4.27e-01)
+
+  [Y11] ALIGNMENT-FREE 64x64 DICODON KLEIN V_4 TORUS (17 VERTEBRATE SUBCLADES):
+    Chondrichthyes     | N=   784,088 | PR2-ok= 82.95% | 3600D= 22.5% | Pal= 1.39% | dE=+54.11 pp
+    Polypteridae       | N=   163,492 | PR2-ok= 82.33% | 3600D= 26.7% | Pal= 1.44% | dE=+55.27 pp
+    Acipenseriformes   | N=   212,115 | PR2-ok= 82.17% | 3600D= 31.8% | Pal= 3.26% | dE=+63.03 pp
+    Holostei           | N=   608,271 | PR2-ok= 77.90% | 3600D= 37.4% | Pal= 4.21% | dE=+98.81 pp
+    Teleostei          | N=19,106,071 | PR2-ok= 79.72% | 3600D= 31.8% | Pal= 4.44% | dE=+102.86 pp
+    Sarcopterygii      | N=   193,822 | PR2-ok= 88.14% | 3600D= 15.5% | Pal= 2.17% | dE=+51.03 pp
+    Amphibia           | N=   435,615 | PR2-ok= 87.37% | 3600D= 19.4% | Pal= 1.57% | dE=+48.60 pp
+    Caudata            | N=    53,098 | PR2-ok= 81.08% | 3600D= 28.4% | Pal= 1.94% | dE=+37.27 pp
+    Lepidosauria       | N= 2,365,456 | PR2-ok= 82.34% | 3600D= 24.8% | Pal= 2.27% | dE=+46.53 pp
+    Testudines         | N= 1,424,988 | PR2-ok= 80.12% | 3600D= 27.5% | Pal= 2.61% | dE=+46.62 pp
+    Crocodylia         | N=   236,150 | PR2-ok= 80.01% | 3600D= 29.2% | Pal= 2.23% | dE=+44.61 pp
+    Aves               | N= 3,261,104 | PR2-ok= 80.24% | 3600D= 30.1% | Pal= 3.13% | dE=+39.50 pp
+    Monotremes         | N=   112,407 | PR2-ok= 78.12% | 3600D= 47.4% | Pal= 2.34% | dE=+99.40 pp
+    Marsupials         | N=   405,875 | PR2-ok= 81.13% | 3600D= 26.7% | Pal= 1.79% | dE=+44.12 pp
+    Afrotheria         | N=   117,895 | PR2-ok= 85.51% | 3600D= 28.6% | Pal= 1.68% | dE=+46.21 pp
+    Xenarthra          | N=   327,653 | PR2-ok= 79.34% | 3600D= 31.6% | Pal= 2.02% | dE=+51.71 pp
+    Placentals         | N= 3,028,712 | PR2-ok= 80.26% | 3600D= 31.3% | Pal= 1.91% | dE=+48.80 pp
+  >>> ALIGNMENT-FREE BEYOND-M2 DICODON CRYSTAL CHECK:
+      cos(Holostei, Acipenseriformes) = +0.8415 vs cos(Holostei, Polypteridae) = +0.4833
+      cos(Aves, Crocodylia) = +0.8672 | cos(Aves, Testudines) = +0.8925 | cos(Aves, Placentals) = +0.8226
+  [Y11 FIREWALL] cos(Beyond-M2) vs |delta SW_p3| across 136 pairs: rho=-0.8023 (p=8.12e-32)
+      GC3-convergence proof: cos(Monotremes, Holostei)=+0.8133 > cos(Monotremes, Marsupials)=+0.6714!
+  [Y11B THERIA CRYSTAL | all_subclades] Linear R2=70.4% | Within-Theria (n=6) med=+0.0847 vs Other (130) med=+0.0137 | AUC=0.9705 (p=1.03e-04)
+  [Y11B MAMMALIA CRYSTAL (ctrl dSW3+1/N) | all_subclades] R2=87.9% | ALL Mammalia (n=10) AUC=0.9659 (p=1.01e-06, min=+0.0350) | Sauropsida neg-ctrl AUC=0.3000 (p=9.94e-02)
+  [Y11B THERIA CRYSTAL | well_sampled_ge100k] Linear R2=83.9% | Within-Theria (n=6) med=+0.0651 vs Other (114) med=+0.0045 | AUC=0.9635 (p=1.38e-04)
+  [Y11B MAMMALIA CRYSTAL (ctrl dSW3+1/N) | well_sampled_ge100k] R2=86.7% | ALL Mammalia (n=10) AUC=0.9555 (p=2.01e-06, min=+0.0326) | Sauropsida neg-ctrl AUC=0.3129 (p=1.25e-01)
+
+  [Y12A] BIOPHYSICAL SPILLOVER SHIELD LAW ACROSS ALL 541 UNIQUE SPECIES:
+    SW_p3 -> SW_p1              | slope=+0.3606 | r=+0.9599 (R2= 92.1%, p=8.04e-300) | rho=+0.9616
+    SW_p3 -> SW_p2              | slope=+0.2598 | r=+0.8891 (R2= 79.1%, p=4.04e-185) | rho=+0.8959
+    SW_p3 -> KM_p2              | slope=-0.0079 | r=-0.1150 (R2=  1.3%, p=7.43e-03) | rho=-0.1315
+    SW_p3 -> RY_p2              | slope=+0.0026 | r=+0.0519 (R2=  0.3%, p=2.28e-01) | rho=-0.0383
+    SW_p3 -> KM_p3              | slope=-0.0851 | r=-0.8237 (R2= 67.9%, p=6.21e-135) | rho=-0.8295
+    SW_p3 -> cpg_oe_coding      | slope=+0.4140 | r=+0.7215 (R2= 52.1%, p=4.14e-88) | rho=+0.6660
+    SW_p3 -> cpg_oe_c3g1_junc   | slope=+0.5287 | r=+0.7874 (R2= 62.0%, p=2.39e-115) | rho=+0.7552
+    SW_p3 -> dicodon_3600D_unb  | slope=+0.5953 | r=+0.8951 (R2= 80.1%, p=3.03e-191) | rho=+0.9004
+    SW_p3 -> dicodon_PR2_ok_unb | slope=-0.3445 | r=-0.8302 (R2= 68.9%, p=6.40e-139) | rho=-0.8508
+    SW_p3 -> dicodon_pal_share  | slope=+0.0678 | r=+0.6563 (R2= 43.1%, p=5.86e-68) | rho=+0.6829
+    SW_p3 -> dicodon_deltaE_pp  | slope=+261.8947 | r=+0.8776 (R2= 77.0%, p=2.90e-174) | rho=+0.9004
+    >>> POS-2 ORTHOGONAL SHIELD RATIO: |slope(SW_p2)|/|slope(KM_p2)| = 32.8x | |slope(SW_p2)|/|slope(RY_p2)| = 99.5x
+    >>> CLADE-DEMEANED POS-2 SHIELD: SW2 slope=+0.2348 (R2=67.6%) vs KM2=+0.0203 (11.5x) & RY2=+0.0050 (47.3x)
+    >>> SYMMETRIC-gBGC COUNTER-CHECK: Pos-3 C/G slopes (+0.2695 vs +0.2305, KM_p3=-0.0851) vs Pos-2 locked C/G (+0.0663 vs +0.0636, 10.7x tighter)
+
+  [Y12B] ENDOTHERMY BIFURCATION (Mammalia n=69 vs Reptilia n=65 vs Aves n=60):
+    SW_p3              | Mam=+0.1988 Rep=+0.1010 Aves=+0.0965 | Aves-vs-Mam AUC=0.0693 (p=3.87e-17) -> ONE_SIDED
+    RY_p1              | Mam=+0.0780 Rep=+0.0906 Aves=+0.1065 | Aves-vs-Mam AUC=1.0000 (p=1.48e-22) -> DIVERGENT_OPPOSITE
+    RY_p2              | Mam=-0.0163 Rep=-0.0064 Aves=-0.0009 | Aves-vs-Mam AUC=1.0000 (p=1.48e-22) -> DIVERGENT_OPPOSITE
+    RY_p3              | Mam=-0.0394 Rep=-0.0322 Aves=-0.0254 | Aves-vs-Mam AUC=1.0000 (p=1.48e-22) -> DIVERGENT_OPPOSITE
+    KM_p1              | Mam=-0.0276 Rep=-0.0275 Aves=-0.0316 | Aves-vs-Mam AUC=0.0787 (p=1.83e-16) -> ONE_SIDED
+    KM_p2              | Mam=-0.0519 Rep=-0.0577 Aves=-0.0616 | Aves-vs-Mam AUC=0.0109 (p=1.18e-21) -> DIVERGENT_OPPOSITE
+    KM_p3              | Mam=+0.0061 Rep=+0.0103 Aves=+0.0139 | Aves-vs-Mam AUC=0.8256 (p=1.98e-10) -> DIVERGENT_OPPOSITE
+    cpg_oe_coding      | Mam=+0.5663 Rep=+0.5237 Aves=+0.4823 | Aves-vs-Mam AUC=0.1481 (p=6.09e-12) -> DIVERGENT_OPPOSITE
+    tcw_oe_coding      | Mam=+1.2462 Rep=+1.2596 Aves=+1.2786 | Aves-vs-Mam AUC=0.9580 (p=3.54e-19) -> ONE_SIDED
+    dicodon_3600D_unb  | Mam=+0.2179 Rep=+0.1577 Aves=+0.1886 | Aves-vs-Mam AUC=0.2705 (p=7.34e-06) -> CONVERGENT
+    dicodon_pal_share  | Mam=+0.0205 Rep=+0.0241 Aves=+0.0313 | Aves-vs-Mam AUC=0.9882 (p=1.42e-21) -> DIVERGENT_OPPOSITE
+    dicodon_deltaE_pp  | Mam=+44.2742 Rep=+42.5373 Aves=+36.5481 | Aves-vs-Mam AUC=0.1063 (p=1.42e-14) -> ONE_SIDED
+    >>> SYNAPSID ISLAND (Mammalia n=69 vs ALL 472 non-mammals): RY_p2 AUC=0.0061 (r_rb=-0.988, p=3.90e-40)
+  [Y12B FIREWALL] STRICT SHARED-EXON INTERSECTION (563 exons present in BOTH Aves & Mammalia):
+    Paired exon (Aves-Mam) d_RY_p1 : 339/562 ( 60.3%) > 0 | med=+0.0109 | Wilcoxon p=4.13e-09
+    Paired exon (Aves-Mam) d_RY_p2 : 320/561 ( 57.0%) > 0 | med=+0.0047 | Wilcoxon p=6.04e-05
+    Paired exon (Aves-Mam) d_RY_p3 : 308/563 ( 54.7%) > 0 | med=+0.0078 | Wilcoxon p=1.01e-02
+    Paired exon (Aves-Mam) d_KM_p2 : 252/562 ( 44.8%) > 0 | med=-0.0061 | Wilcoxon p=2.65e-03
+    Paired exon (Aves-Mam) d_SW_p3 : 255/563 ( 45.3%) > 0 | med=-0.0334 | Wilcoxon p=3.72e-06
+    [TRIADIC SHARED-EXON BIFURCATION] (557 exons shared by Aves + Reptilia + Mammalia):
+      Triadic d_RY_p1_av_rep : 298/557 ( 53.5%) > 0 | med=+0.0026 | p=5.04e-02
+      Triadic d_RY_p1_mm_rep : 232/557 ( 41.7%) > 0 | med=-0.0077 | p=1.05e-07
+      Triadic d_RY_p2_av_rep : 286/555 ( 51.5%) > 0 | med=+0.0003 | p=4.46e-01
+      Triadic d_RY_p2_mm_rep : 233/555 ( 42.0%) > 0 | med=-0.0062 | p=7.07e-06
+      Triadic d_KM_p2_av_rep : 279/557 ( 50.1%) > 0 | med=+0.0000 | p=6.38e-01
+      Triadic d_KM_p2_mm_rep : 312/557 ( 56.0%) > 0 | med=+0.0041 | p=1.18e-03
+    Shared-Exon Species AUC RY_p1  : Aves(60) med=+0.1053 vs Mam(69) med=+0.0801 | AUC=1.0000 (p=1.48e-22)
+    Shared-Exon Species AUC RY_p2  : Aves(60) med=-0.0032 vs Mam(69) med=-0.0161 | AUC=1.0000 (p=1.48e-22)
+    Shared-Exon Species AUC RY_p3  : Aves(60) med=-0.0280 vs Mam(69) med=-0.0393 | AUC=0.9930 (p=5.68e-22)
+    Shared-Exon Species AUC KM_p2  : Aves(60) med=-0.0615 vs Mam(69) med=-0.0542 | AUC=0.0362 (p=1.26e-19)
+  [Y12C] DATA HYGIENE: 1 exact duplicates | 15 low-coverage (<50,000 nt) taxa flagged | Clean derived n=514
+    >>> CLEAN RATES (n=514): Latimeria #1 slowest (d_AA=0.2635) | Neoceratodus #5 slowest | Protopterus #17 fastest (d_AA=0.3462)
+
+  [Y13] ASSEMBLY-COMPLETENESS DROPOUT AUTOPSY & EXON-STANDARDIZATION CURE:
+    Congeneric sister pairs (n=24, d_nt>=15,000):
+      RAW d_AA      : 23/24 higher in more-complete sister (p=2.98e-06)
+      CURED rel_d_AA: 13/24 higher in more-complete sister (p=8.39e-01)
+      RAW RY_p1     : 6/24 >0 (p=2.27e-02) -> CURED RY_p1_adj: 15/24 >0 (p=3.07e-01)
+      RAW KM_p2     : 20/24 >0 (p=1.54e-03) -> CURED KM_p2_adj: 16/24 >0 (p=1.52e-01)
+    Non-identical numeric-suffix duplicate pairs detected in Yale: 2
+      Teleostei:Aulostomus_maculatus (155,623 nt) vs Teleostei:Aulostomus_maculatus2 (108,252 nt) | raw_dAA_diff=+0.0074 -> rel_dAA_diff=+0.0178
+      Teleostei:Cyttopsis_rosea (245,513 nt) vs Teleostei:Cyttopsis_rosea2 (138,429 nt) | raw_dAA_diff=+0.0154 -> rel_dAA_diff=-0.0092
+    Coverage-Bias Cure [Aves        , n= 60]: rho(nt,d_AA) +0.834 -> +0.689 | rho(nt,RY_p1) -0.898 -> -0.832
+    Coverage-Bias Cure [Mammalia    , n= 69]: rho(nt,d_AA) +0.383 -> +0.195 | rho(nt,RY_p1) -0.289 -> -0.007
+    Coverage-Bias Cure [Teleostei   , n=295]: rho(nt,d_AA) +0.635 -> -0.009 | rho(nt,RY_p1) -0.550 -> +0.143
+    Coverage-Bias Cure [Lepidosauria, n= 39]: rho(nt,d_AA) -0.634 -> -0.721 | rho(nt,RY_p1) +0.481 -> +0.531
+    Coverage-Bias Cure [Testudines  , n= 22]: rho(nt,d_AA) -0.089 -> -0.097 | rho(nt,RY_p1) -0.188 -> -0.339
+    >>> DE-BIASED MH RATES (n=514): Latimeria #1 slowest (rel_d_AA=0.8216) | Neoceratodus #2 slowest | Protopterus #27 fastest (rel_d_AA=1.1012)
+    >>> DE-BIASED EXON-CENTERED AUC: Aves vs Mam RY_p1_adj=1.0000, RY_p2_adj=1.0000 | Synapsid Island RY_p2_adj=0.0146 (p=7.81e-39)
+    >>> EXON-CENTERED ANTI-OVERCLAIM CHECK: Mam vs Rep RY_p2_adj AUC=0.0000 (p=1.84e-23), KM_p2_adj AUC=0.9839 (p=4.43e-22) | Aves vs Rep KM_p2_adj AUC=0.5872 (p=9.34e-02 -> NULL_ARTIFACT_FALSIFIED)
+    >>> TWO-STAGE MAMMALIAN ANATOMY: Monotremes RY_p2_adj=-0.0083 (in Synapsid Island!), KM_p2_adj=-0.0018 (ancestral Reptilia=-0.0031) | Theria KM_p2_adj=+0.0045 (Therian innovation!)
+    >>> DUPLICATE-EXCLUDED SENSITIVITY (n=539): SW=97.34% | SW3/KM2=210.3x | Pos-2 shield=33.4x(KM2)/109.4x(RY2)
+    >>> DISTINCT-SPECIES CONGENERIC SENSITIVITY (n=22): Raw d_AA 21/22 (p=1.10e-05) -> Cured 12/22 (p=8.32e-01)
+
+  [Y14] ZERO-NUMEROLOGY & ANTI-OVERCLAIM FIREWALL (EXACT BENJAMINI-HOCHBERG FDR):
+    [PASS                                  ] C1_9ch_distortion_and_pos2_shield: SW=97.35%, Var(SW3)/Var(KM2)=210.6x, Pos-2 shield=32.8x(KM2)/99.5x(RY2)
+    [PASS                                  ] C2_450Myr_keto_amino_diode_clinvar: All r=-0.8403 (p=6.21e-04), Fwd r=-0.8802, Paired=581/785 (p=1.94e-35)
+    [PASS_SCOPED_BETWEEN_CLADE_AND_TELEOST ] C5_Y9_longevity_bridge_scoped: rel_d_RYKM12 Full10 BH-q(rho)=0.086, BH-q(r)=0.0150, LOO p=0.056; TCW_OE Full10 BH-q(rho)=0.086, Non-Teleost p=0.040; CAVEAT: Tetrapods-only clock is between-clade (p=0.011), null within-clade (p=0.819); dicodon_3600D_unb fails BH-FDR (q=0.096)
+    [PARTIAL_AVES_PASS_MAMMALS_GC3_EXPLAINED] C6_Y10_endothermy_3600D_gc3_firewall: OLS ctrl(SW3+CpG+nt): Aves vs Rep beta=+0.667 (p=1.63e-10) | Mam vs Rep beta=+0.059 (p=4.27e-01, FALSIFIED as GC3-independent)
+    [PASS_TWO_LAYER_GC3_PLUS_THERIA        ] C7_Y11_beyond_M2_two_layer_crystal: Layer-1 GC3 rho=-0.8023 (p=8.12e-32); Layer-2 Theria residual AUC=0.9635 (p=1.38e-04)
+    [PASS_SYNAPSID_ISLAND_AVES_KM2_FALSIFIED] C8_Y12B_synapsid_island_vs_aves_km2_artifact: Exon-centered Mam vs Rep RY_p2_adj AUC=0.0000 (p=1.84e-23); Aves vs Rep KM_p2_adj AUC=0.5872 (p=9.34e-02, raw KM2 shift falsified as locus-sampling bias)
+    [PASS_CONGENERIC_AND_TELEOST_CURED     ] C9_Y13_completeness_cure: Congeneric raw 23/24 (p=2.98e-06) -> MH-cured 13/24 (p=8.39e-01); Teleostei rho +0.635 -> -0.009; Aves residual microchromosome dropout & Lepidosauria snake-divergence missingness explicitly flagged
+
+======================================================================================================================
+[TRACK Y4] DIRECT AUDIT OF YALE'S IQ-TREE2 TREES: PARTIAL CONTROLS + SYMMETRIC-ILS VIOLATION
+======================================================================================================================
+  [Y4B] concordance_factors_Feb2_2024 (n=539): SD(SW3) vs sCF rho=-0.4481 (p=5.59e-28) | Partial sCF beta_SW3=-0.169 (p=2.12e-02) | Partial |sDF1-sDF2| beta_SW3=+0.127 (p=1.69e-01) vs beta_KM2=+0.037 (p=4.33e-01) | Anomaly (<38%) ILS-viol=146/177 (82.5%)
+  [Y4B] concordance_factors_dec30_2024 (n=539): SD(SW3) vs sCF rho=-0.4850 (p=3.76e-33) | Partial sCF beta_SW3=-0.225 (p=2.34e-03) | Partial |sDF1-sDF2| beta_SW3=+0.203 (p=2.92e-02) vs beta_KM2=+0.019 (p=6.93e-01) | Anomaly (<38%) ILS-viol=134/167 (80.2%)
+
+======================================================================================================================
+[ALL DONE in 115.3 s] Yale Gnathostome Unified V4 + Longevity + 64x64 Torus v2.3.6 Sealed!
+  Full Log : /Volumes/Мои документы/elsk/results_yale_gnathostomes_v236/YALE_V4_AUDIT_V236_FULL_LOG.txt
+  JSON     : /Volumes/Мои документы/elsk/results_yale_gnathostomes_v236/yale_gnathostome_v4_v236_results.json
+  Report   : /Volumes/Мои документы/elsk/results_yale_gnathostomes_v236/YALE_V4_AUDIT_V236_REPORT.md
+  Figure   : /Volumes/Мои документы/elsk/results_yale_gnathostomes_v236/fig1_yale_v236_distortion_diode.png
+  Figure   : /Volumes/Мои документы/elsk/results_yale_gnathostomes_v236/fig2_yale_v236_iqtree_partial_autopsy.png
+  Figure   : /Volumes/Мои документы/elsk/results_yale_gnathostomes_v236/fig3_yale_v236_longevity_endothermy_torus.png
+  Figure   : /Volumes/Мои документы/elsk/results_yale_gnathostomes_v236/fig4_yale_v236_spillover_bifurcation.png
+  Figure   : /Volumes/Мои документы/elsk/results_yale_gnathostomes_v236/fig5_yale_v236_completeness_cure_theria.png
+======================================================================================================================

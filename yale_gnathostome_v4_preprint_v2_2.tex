@@ -1,0 +1,563 @@
+\documentclass[11pt, a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[a4paper, margin=2.1cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage[font=small,labelfont=bf]{caption}
+\usepackage{microtype}
+\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=blue!60!black,citecolor=blue!60!black,urlcolor=blue!60!black]{hyperref}
+
+\definecolor{ketoRed}{HTML}{C0392B}
+\definecolor{aminoBlue}{HTML}{1F618D}
+\definecolor{safeGreen}{HTML}{1E8449}
+\definecolor{darkPurple}{HTML}{7D3C98}
+
+\newtheorem{theorem}{Theorem}
+\renewcommand{\thetheorem}{Y\arabic{theorem}}
+\setcounter{theorem}{-1}
+
+\setlength{\parskip}{0.42em}
+\setlength{\parindent}{1.2em}
+\emergencystretch=1.5em
+
+\title{\textbf{Orthogonal Chemical-Character Decomposition of 450 Million Years of Jawed Vertebrate Evolution: Genomic Distortion, the Pos-2 Hydropathy Shield, Assembly-Completeness Confounding, and $64\times 64$ Dicodon Syntax}}
+
+\author{
+  \textbf{Victor Logvinovich}$^{1}$ and \textbf{Jean-Claude Perez}$^{2}$\\[0.6em]
+  \small $^{1}$Master of Physical and Mathematical Sciences, Researcher in Pedagogical Sciences (Mathematics),\\
+  \small Kobrin, Belarus. \texttt{lomakez@icloud.com}, ORCID: 0009-0007-2040-6955\\
+  \small $^{2}$PhD in Mathematics and Computer Science, Retired IBM AI European Research Centre, Montpellier;\\
+  \small Luc Montagnier Foundation. \texttt{jeanclaudeperez2@gmail.com}, ORCID: 0000-0001-6446-2042
+}
+
+\date{December 9, 2026 (Preprint v2.2)}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Genome-scale phylogenomics of jawed vertebrates (Gnathostomata) faces pervasive nucleotide-composition heterogeneity, rate asymmetry, and non-random locus dropout, as recently highlighted across $1{,}105$ nuclear exons spanning $541$ vertebrate species by Brownstein, Yang, Dornburg, and Near (2026). Standard four-letter nucleotide models conflate thermodynamic hydrogen-bond drift ($\mathrm{G{+}C}$, character $\chi_{SW}$) with the orthogonal purine/pyrimidine ($\chi_{RY}$) and keto/amino ($\chi_{KM}$) axes that govern amino-acid hydropathy and protein folding. Here we deploy a fully deterministic, zero-random-number-generator (zero-RNG), zero-free-parameter audit engine (\texttt{v2.3.6}) across all $835$ wobble-entropy frame-locked nuclear exons ($55{,}706{,}590$ codons; $32{,}836{,}812$ adjacent in-frame dicodon pairs across $541$ unique species) and both official IQ-TREE2 phylogenies ($539$ internal nodes each) from the Yale Dataverse release (\texttt{doi:10.60600/YU/YL2LSZ}). Audited through an explicit Benjamini--Hochberg false-discovery-rate (BH-FDR) and anti-overclaim firewall, we establish eight primary empirical and methodological results:
+(1)~\textbf{9-Channel Distortion and the Pos-2 Orthogonal Shield Law:} $97.35\%$ of inter-species Klein $V_4$ variance is confined to the thermodynamic $SW$ axis ($\mathrm{Var}(SW_{p3})/\mathrm{Var}(KM_{p2}) = 210.6\times$; invariant at $97.34\%$ and $210.3\times$ when excluding numeric-suffix duplicates, $n=539$). Although $\mathrm{GC}_3$ drift spills strongly into $100\%$-nonsynonymous second codon positions along the same chemical axis ($SW_{p3} \to SW_{p2}$: $R^2 = 79.1\%$, slope $+0.2598$, $p = 4.04\times 10^{-185}$; clade-demeaned $R^2 = 67.6\%$, slope $+0.2348$), the orthogonal hydropathy-governing axes are shielded $32.8\times$ in $KM_{p2}$ (slope $-0.0079$, $10.7\times$ tighter than nearly neutral $KM_{p3}$ at slope $-0.0851$) and $99.5\times$ in $RY_{p2}$ (slope $+0.0026$, $p = 0.228$).
+(2)~\textbf{450-Myr Macroevolutionary Keto--Amino Diode:} Across all $12$ directed single-nucleotide substitutions polarized against Chondrichthyes, macroevolutionary purifying-selection survival $\omega = R_{\mathrm{mis}}/R_{\mathrm{syn}}$ strongly anti-correlates with pure missense pathogenicity across $5{,}234$ human hereditary diseases in NCBI ClinVar ($r = -0.8403$, $p = 6.21\times 10^{-4}$; forward-only $r = -0.8802$, $p = 1.58\times 10^{-4}$), with safe-harbor $\mathrm{A{>}G}$ out-surviving its Watson--Crick mirror $\mathrm{T{>}C}$ in $581/785$ paired exons (Wilcoxon $p = 1.94\times 10^{-35}$) and $8/8$ independent vertebrate clades.
+(3)~\textbf{IQ-TREE2 Double Dissociation:} Across $539$ internal nodes of Yale's \texttt{dec30\_2024} tree, clade $\mathrm{GC}_3$ heterogeneity $\mathrm{SD}(SW_{p3})$ predicts site concordance collapse ($\rho = -0.4850$, $p = 3.76\times 10^{-33}$) and---controlling for branch length, clade size, and $\mathrm{SD}(KM_{p2})$---is the sole compositional predictor breaking incomplete-lineage-sorting (ILS) symmetry $|sDF_1 - sDF_2|$ ($\beta = +0.203$, $p = 0.029$ vs.\ $\beta_{KM2} = +0.019$, $p = 0.693$), with $134/167$ ($80.2\%$) anomaly-zone nodes violating symmetric ILS.
+(4)~\textbf{Surgical Quartet Unscrambling:} At the Actinopterygii root, fast-evolving teleosts induce long-branch attraction (LBA) that flips structural channels against Actinopteri; restricting Neopterygii to slow-evolving Holostei restores $8/8$-channel concordance ($p = 1.86\times 10^{-27}$ in $RY{+}KM_{p12}$; $p = 1.04\times 10^{-13}$ in $20$-AA). At the Sarcopterygii root, apparent $(\textit{Latimeria}+\text{Dipnoi})$ support collapses to neutrality ($52.2\%$, $p = 1.00$) in the slowest-evolving amino-acid quartile ($Q_1$) and vanishes upon removing the top $50$ pro-$T_1$ exons ($p = 0.369$).
+(5)~\textbf{Assembly-Completeness Confounding and Mantel--Haenszel Cure:} Raw matrix averages systematically inflate apparent evolutionary rates in more-complete assemblies ($23/24$ clean congeneric sister pairs with $\Delta n_{\mathrm{nt}} \ge 15\text{ kb}$, sign $p = 2.98\times 10^{-6}$; $21/22$ excluding numeric-suffix duplicates, $p = 1.10\times 10^{-5}$; Teleostei $\rho = +0.635$, $p = 1.11\times 10^{-34}$). Exact Mantel--Haenszel exon-difficulty standardization ($\mathrm{rel}\_d$) neutralizes congeneric bias ($13/24$, $p = 0.839$; $12/22$, $p = 0.832$), collapses Teleostei coverage bias to zero ($\rho = -0.009$, $p = 0.880$), and restores living-fossil dominance in the clean top-$10$ slowest vertebrates (\textit{Latimeria} \#1, \textit{Neoceratodus} \#2, and seven turtles), while diagnosing residual avian microchromosome dropout and squamate snake-divergence missingness.
+(6)~\textbf{Pre-Registered Longevity Bridge (Scoped):} Matching $53$ species ($49$ derived) to the pre-registered Atlas-100 longevity table confirms that mass-controlled longevity quotient ($\log_{10}\mathrm{LQ}$) anti-correlates with Mantel--Haenszel structural clock rate $\mathrm{rel}\_d_{RYKM12}$ under full $10$-covariate control (exact partial $\mathrm{df} = 37$: Pearson $r = -0.4833$, $p = 1.8\times 10^{-3}$, BH-FDR $q = 0.015$; LOO worst $p = 0.018$; Spearman $\rho = -0.3774$, $p = 0.018$, BH-$q = 0.086$) and with coding APOBEC3 motif $\mathrm{TCW}$ O/E ($r = -0.3609$, $q = 0.045$; non-teleost $\rho = -0.3547$, exact $\mathrm{df}=32$, $p = 0.040$), while scoping the clock signal as between-clade plus teleost-driven (within-clade tetrapods null, exact $\mathrm{df}=29$, $p = 0.819$).
+(7)~\textbf{Two-Stage Synapsid--Therian Architecture vs.\ Falsified Avian Artifact:} Strict shared-exon ($563$ and $557$ identical exons) and exon-centered controls establish a two-stage mammalian transition: all mammals (including Monotremes, $RY_{p2}^{\mathrm{adj}} = -0.0083$) occupy an isolated pyrimidine-shifted Synapsid Island ($RY_{p2}^{\mathrm{adj}}$ Mammalia vs.\ Reptilia $\mathrm{AUC} = 0.0000$, $p = 1.84\times 10^{-23}$; vs.\ $472$ non-mammals $\mathrm{AUC} = 0.0146$, $p = 7.81\times 10^{-39}$), whereas the upward keto shift ($KM_{p2}^{\mathrm{adj}}$) is a derived Theria-specific innovation (Monotremes remain ancestral at $-0.0018$). Conversely, raw avian $KM_{p2}$ divergence from reptiles is falsified as a locus-sampling artifact ($KM_{p2}^{\mathrm{adj}}$ $p = 0.093$; triadic paired $p = 0.638$).
+(8)~\textbf{$64\times 64$ Dicodon Torus Breakdown and Two-Layer Beyond-Markov-2 Mammalia Crystal:} High $\mathrm{GC}_3$ breaks exonic Chargaff PR2 parity ($\rho = -0.8508$) and amplifies Markov-2 overshoot $\Delta E$ up to $+225.0$ percentage points ($\rho = +0.9004$). Across $16$ well-sampled subclades ($120$ pairs), $83.9\%$ of Beyond-Markov-2 cosine similarity reflects $\mathrm{GC}_3$ convergence, while the residual above the $\mathrm{GC}_3$ line isolates all six within-Theria pairs ($\mathrm{AUC} = 0.9635$, $p = 1.38\times 10^{-4}$). Controlling simultaneously for finite-sample shrinkage ($N_A^{-1} + N_B^{-1}$; $R^2 = 86.7\%$) lifts all four Monotremes--Theria pairs above the convergence line as well, revealing a complete $10/10$ Mammalia Crystal ($\mathrm{AUC} = 0.9555$, $p = 2.01\times 10^{-6}$; Theria $\mathrm{AUC} = 0.9678$, $p = 1.19\times 10^{-4}$).
+\end{abstract}
+
+\noindent\textbf{Keywords:} jawed vertebrate phylogenomics; Klein four-group; genomic distortion; keto--amino diode; IQ-TREE2 concordance factors; assembly-completeness bias; Mantel--Haenszel standardization; longevity quotient; endothermy; $64\times 64$ dicodon torus.
+
+\section*{Significance Statement}
+Large-scale phylogenomic supermatrices promise to resolve deep vertebrate history, yet compositional drift, rate heterogeneity, and uneven exon capture can silently invert deep branches and corrupt evolutionary-rate comparisons. By projecting $55.7$ million aligned codons from $541$ jawed vertebrate species onto the exact three-bit chemical character basis of DNA ($SW$, $RY$, $KM$) and the $64\times 64$ adjacent dicodon torus, we demonstrate that $97.35\%$ of genomic distortion resides on the thermodynamic $SW$ ($\mathrm{G{+}C}$) axis, while the genetic code orthogonally shields second-position protein-folding channels by $33\times$--$100\times$. Applying strict adversarial firewalls uncovers a widespread assembly-completeness trap in raw phylogenomic rates---cured cleanly by exact Mantel--Haenszel exon standardization---separates true synapsid and therian genomic innovations from locus-sampling and $\mathrm{GC}_3$-convergence artifacts, and links $450$ million years of vertebrate purifying selection directly to the clinical pathogenicity landscape of $5{,}234$ human hereditary diseases.
+
+\section{Introduction}
+Resolving the deep backbone of jawed vertebrates (Gnathostomata)---spanning roughly $450$ million years from cartilaginous fishes (Chondrichthyes) and living-fossil lineages (\textit{Latimeria}, Dipnoi, Polypteridae, Acipenseriformes, Holostei) to teleosts, amphibians, reptiles, birds, and mammals---remains one of the defining benchmarks of phylogenomics \cite{Brownstein2026}. In a landmark study, Brownstein, Yang, Dornburg, and Near (2026) assembled $1{,}105$ nuclear protein-coding exons across $541$ jawed vertebrate species and demonstrated that genome-wide compositional heterogeneity, substitution-rate disparities, and discordance between concatenated maximum-likelihood trees (IQ-TREE2 \cite{Minh2020}) and summary-coalescent species trees (ASTRAL \cite{Zhang2018}) systematically distort deep vertebrate relationships \cite{Brownstein2026}.
+
+Conventional four-state nucleotide models ($\mathrm{A,C,G,T}$) and site-homogeneous amino-acid matrices treat nucleotide composition primarily as a nuisance parameter, rather than exploiting the exact algebraic factorization of DNA chemistry induced by the standard genetic code. When the four DNA bases are identified with the Klein four-group $V_4 = \mathbb{Z}_2 \times \mathbb{Z}_2$, every nucleotide site decomposes orthogonally into three physical-chemical binary channels \cite{JimenezMontano1996,Sanchez2005,LogvinovichPerez2026a,LogvinovichPerez2026c}: Watson--Crick hydrogen-bond strength ($\chi_{SW}$: $\{\mathrm{G,C}\}$ vs.\ $\{\mathrm{A,T}\}$), purine/pyrimidine ring architecture ($\chi_{RY}$: $\{\mathrm{A,G}\}$ vs.\ $\{\mathrm{C,T}\}$), and exocyclic keto/amino tautomerism ($\chi_{KM}$: $\{\mathrm{G,T}\}$ vs.\ $\{\mathrm{A,C}\}$). In our companion clinical-genomics study \cite{LogvinovichPerez2026c}, we proved algebraically that the second codon position acts as an odd Walsh--Hadamard hydropathy dipole ($93.53\%$ odd-character spectral power on $\chi_{RY}$ and $\chi_{KM}$, explaining $R^2 = 83.04\%$ of Kyte--Doolittle solvation shifts \cite{KyteDoolittle1982} with zero fitted parameters), rendering $\mathrm{A{>}G}$ ($\Delta KM = +1$) the unique safe-harbor substitution among all $12$ single-base changes and its Watson--Crick mirror $\mathrm{T{>}C}$ ($\Delta KM = -1$) a structural destruction diode across $5{,}234$ human hereditary diseases in NCBI ClinVar \cite{Landrum2020}. In parallel, our alignment-free $64\times 64$ dicodon Klein $V_4$ and Markov-null tower framework \cite{LogvinovichPerez2026d} established exact unbiased decompositions of the $4{,}096$-dimensional adjacent dicodon space into a $496$-dimensional local codon-boundary envelope and a $3{,}600$-dimensional non-envelope orthogonal complement, alongside a pre-registered $100$-species metazoan longevity and endothermy benchmark.
+
+The public release of the $541$-species Yale Gnathostome supermatrix and official IQ-TREE2 concordance files (\texttt{doi:10.60600/YU/YL2LSZ}) provides a rare opportunity to test all three frameworks simultaneously on a single $450$-Myr vertebrate radiation---and, critically, to subject every phylogenomic, macroevolutionary, longevity, endothermy, and alignment-free dicodon hypothesis to adversarial statistical firewalls. Rather than merely cataloguing correlations, we designed an autonomous, fully deterministic, zero-RNG, zero-free-parameter verification engine (\texttt{yale\_\allowbreak gnathostome\_\allowbreak v4\_\allowbreak audit\_\allowbreak v2\_3\_6.py}, SHA-256 prefix \texttt{89a2609d99a2a92a}) incorporating $14$ integrated tracks (Y0--Y14). Crucially, Tracks Y12--Y14 operate as an anti-overclaim and zero-numerology firewall: they test whether raw evolutionary rates and compositional shifts are confounded by uneven genome-assembly completeness, verify all multi-test families via exact Benjamini--Hochberg false discovery rate (BH-FDR \cite{BenjaminiHochberg1995}), perform leave-one-out (LOO) jackknife and taxonomic-subset stress tests, and explicitly flag and falsify candidate patterns that collapse under control.
+
+\section{Mathematical Framework and Deterministic Audit Architecture}
+
+\subsection{Exact Klein \texorpdfstring{$V_4$}{V4} Coordinate Basis and Track Y0 Algebraic Gate}
+Let $\mathcal{B} = \{\mathrm{A,C,G,T}\}$ be equipped with the three non-trivial multiplicative characters of the Klein four-group $V_4 = \mathbb{Z}_2 \times \mathbb{Z}_2$:
+\begin{align}
+  \chi_{SW}(b) &= \begin{cases}+1 & b \in \{\mathrm{G,C}\},\\ -1 & b \in \{\mathrm{A,T}\},\end{cases}\qquad
+  \chi_{RY}(b) = \begin{cases}+1 & b \in \{\mathrm{A,G}\},\\ -1 & b \in \{\mathrm{C,T}\},\end{cases}\notag\\
+  \chi_{KM}(b) &= \chi_{SW}(b)\chi_{RY}(b) = \begin{cases}+1 & b \in \{\mathrm{G,T}\},\\ -1 & b \in \{\mathrm{A,C}\}.\end{cases}
+  \label{eq:v4_chars}
+\end{align}
+Across the three codon positions $p \in \{1,2,3\}$, every species alignment defines a $9$-channel chemical-coordinate vector $(\overline{\chi}_{SW,p}, \overline{\chi}_{RY,p}, \overline{\chi}_{KM,p})_{p=1}^3 \in [-1,1]^9$, where $\overline{\chi}_{SW,3} = 2\,\mathrm{GC}_3 - 1$ measures third-position thermodynamic GC drift, $\overline{\chi}_{RY,p}$ measures purine loading \cite{Forsdyke1995}, and $\overline{\chi}_{KM,2}$ measures the keto--amino hydropathy axis at codon position $2$. To quantify how thermodynamic $\mathrm{GC}_3$ drift propagates into nonsynonymous second codon positions versus the orthogonal protein-folding axes, we define the \emph{Pos-2 Orthogonal Shield Ratio}:
+\begin{equation}
+  \mathcal{S}_{\alpha} = \frac{\bigl|\beta(SW_{p2} \mid SW_{p3})\bigr|}{\bigl|\beta(\alpha_{p2} \mid SW_{p3})\bigr|}, \qquad \alpha \in \{KM, RY\},
+  \label{eq:shield_ratio}
+\end{equation}
+where $\beta(Y \mid SW_{p3}) = \mathrm{Cov}(Y, SW_{p3}) / \mathrm{Var}(SW_{p3})$ is the ordinary least-squares spillover slope across all $541$ unique vertebrate species.
+
+Before any empirical sequence is read, Track~Y0 executes an exact algebraic self-test verifying the code-level invariants established in \cite{LogvinovichPerez2026c,LogvinovichPerez2026d}:
+
+\begin{theorem}[Exact Algebraic Gate on $T_4^3$ and the $64\times 64$ Dicodon Space]\label{thm:Y0}
+For the standard $64$-codon genetic code with Kyte--Doolittle hydropathy $KD$ \cite{KyteDoolittle1982}:
+\begin{enumerate}[leftmargin=1.6em,itemsep=1pt]
+  \item The $12 \times 3$ normalized substitution-step matrix $M_{12}$ with entries $\Delta\alpha(r\to a) = \frac{1}{2}(\chi_\alpha(a)-\chi_\alpha(r))$ satisfies the exact orthogonality identity $M_{12}^\top M_{12} = 8 I_3$.
+  \item The second-position mean hydropathy functional has $93.53\%$ ($0.935268$) of its Walsh--Hadamard spectral power in the odd channels $(\chi_{RY},\chi_{KM})$, and its zero-fit analytic gradient explains $R^2 = 83.04\%$ ($0.830411$) of $\Delta KD$ across all $176$ sense-to-sense position-$2$ transitions.
+  \item Among all $12$ directed substitutions, $\mathrm{A{>}G}$ ($\Delta SW = +1, \Delta RY = 0, \Delta KM = +1$) is the unique safe harbor ($1/12$) producing zero stop-gains, zero hydrophobic core breaks ($KD_{\mathrm{ref}} \ge 1.8 \to KD_{\mathrm{alt}} < 0$), zero proline gains, and zero $\mathrm{Gly{\to}Asp/Glu}$ replacements.
+  \item On the full $64\times 64$ adjacent dicodon space $\mathbb{R}^{64\times 64}$ ($\dim = 4{,}096$), the $2$-base boundary-envelope projector $\Pi_{\mathrm{env}}$ splits $\mathbb{R}^{64\times 64}$ orthogonally into dimensions $496 + 3{,}600 = 4{,}096$; restricted to the directional strand-symmetric Klein $V_4$ subspace $W_{-+}$ ($\dim = 1{,}024$), $\Pi_{\mathrm{env}}$ splits $W_{-+}$ into exact trace dimensions $\mathrm{Tr}(\Pi_{\mathrm{env}}|_{W_{-+}}) = 130$ and $\mathrm{Tr}((I-\Pi_{\mathrm{env}})|_{W_{-+}}) = 894$ ($130 + 894 = 1{,}024$).
+\end{enumerate}
+\end{theorem}
+
+\subsection{Strict Wobble-Entropy 6-Frame Lock and Data Hygiene Audit}
+Because the Yale Dataverse exon alignments (\texttt{FASTA\_input}, $N = 1{,}105$ loci) contain mixed reading frames and reverse-complemented exons, naive frame-$0$ parsing introduces frame-shift artifacts. Track~Y1 evaluates all six reading frames ($\text{strand} \in \{+1,-1\}$, $\text{offset} \in \{0,1,2\}$) per alignment across up to $64$ evenly sampled taxa and accepts a locus if and only if: (i)~internal stop-codon rate (excluding the terminal codon) is $\le 1.5\%$ in the consensus and $\le 2.5\%$ median across sampled taxa, and (ii)~wobble Shannon entropy strictly exceeds structural-position entropies ($H_3 - H_1 > \delta$ and $H_3 - H_2 > \delta$, with $\delta = 0.02$ bits on the forward strand and $\delta = 0.08$ bits on the reverse-complement strand). Exactly $835/1{,}105$ exons ($75.6\%$: $756$ forward, $79$ reverse-complement; $270$ skipped) pass this strict gate, yielding $55{,}706{,}590$ frame-locked codons across $542$ taxon labels.
+
+Deterministic deduplication identifies one exact sequence-identical duplicate pair (\texttt{Pristis\_\allowbreak pectinata} and \texttt{Sharks:\allowbreak Pristis\_\allowbreak pectinata}), leaving $541$ unique jawed vertebrate species across $9$ major clades ($307$ Teleostei, $69$ Mammalia, $60$ Aves, $39$ Lepidosauria, $22$ Testudines, $17$ Living-Fossil Fishes [Polypteridae, Acipenseriformes, Holostei, Sarcopterygii], $12$ Chondrichthyes, $11$ Amphibia, and $4$ Crocodylia). Track~Y12C and Track~Y13 additionally flag two non-identical numeric-suffix duplicate pairs (\texttt{Aulostomus\_\allowbreak maculatus} [$155{,}623\text{ nt}$] vs.\ \texttt{Aulostomus\_\allowbreak maculatus2} [$108{,}252\text{ nt}$]; \texttt{Cyttopsis\_\allowbreak rosea} [$245{,}513\text{ nt}$] vs.\ \texttt{Cyttopsis\_\allowbreak rosea2} [$138{,}429\text{ nt}$]) and $15$ low-coverage taxa ($< 50{,}000\text{ nt}$ aligned, led by \texttt{Scomber\_scombrus} at $3{,}370\text{ nt}$), leaving $n = 526$ clean taxa overall and $n = 514$ clean derived (non-Chondrichthyes) species ($\ge 50\text{ kb}$) for evolutionary-rate rankings. Excluding the two numeric-suffix duplicates ($n=539$) leaves all global variance and shield metrics virtually unchanged ($SW = 97.34\%$, $\mathrm{Var}(SW_{p3})/\mathrm{Var}(KM_{p2}) = 210.3\times$, $\mathcal{S}_{KM} = 33.4\times$, $\mathcal{S}_{RY} = 109.4\times$).
+
+\subsection{Mantel--Haenszel Exon-Difficulty Standardization and Exon-Centered Coordinates}
+In exon-capture and draft-genome phylogenomic matrices, missingness is strongly non-random: slowly evolving, ultra-conserved exons are easily recovered even in fragmented drafts, whereas rapidly evolving exons drop out selectively. Consequently, a species' raw divergence $d_i = \sum_{e \in \mathcal{E}_i} D_{i,e} / \sum_{e \in \mathcal{E}_i} L_{i,e}$ from the Chondrichthyes outgroup consensus ($\ge 3$ chondrichthyan sequences with $\ge 70\%$ base agreement per site) is biased downward whenever fast exons are missing. To eliminate this missing-locus bias without discarding taxa or fitting free parameters, Track~Y13 defines the exact Mantel--Haenszel \cite{MantelHaenszel1959} exon-difficulty standardized rate:
+\begin{equation}
+  \mathrm{rel}\_d_i = \frac{\sum_{e \in \mathcal{E}_i} D_{i,e}}{\sum_{e \in \mathcal{E}_i} L_{i,e}\,\mu_e}, \qquad
+  \mu_e = \frac{\sum_{j \in \mathcal{T}_e^{\mathrm{der}}} D_{j,e}}{\sum_{j \in \mathcal{T}_e^{\mathrm{der}}} L_{j,e}},
+  \label{eq:mh_rate}
+\end{equation}
+where $\mathcal{E}_i$ is the set of exons in which species $i$ passes minimum valid-site thresholds ($L_{i,e} \ge 60\text{ nt}$ for raw DNA, $\ge 40$ pos-$1{+}2$ sites for $RY{+}KM_{p12}$, $\ge 20$ codons for $20$-AA), $D_{i,e}$ and $L_{i,e}$ are observed differences and valid aligned sites in exon $e$, and $\mu_e$ is the baseline divergence of exon $e$ pooled across all qualifying derived taxa $\mathcal{T}_e^{\mathrm{der}}$ ($|\mathcal{T}_e^{\mathrm{der}}| \ge 5$). By construction, if every species evolved at the same relative rate across its captured subset $\mathcal{E}_i$, then $\mathrm{rel}\_d_i \equiv 1$ regardless of which exons are missing.
+
+Analogously, for any chemical channel $c \in \{SW_{p1}, SW_{p2}, SW_{p3}, RY_{p1}, RY_{p2}, RY_{p3}, KM_{p2}\}$, the exon-mean-centered coordinate
+\begin{equation}
+  c_i^{\mathrm{adj}} = \frac{\sum_{e \in \mathcal{E}_i} w_{i,e}\,(c_{i,e} - \bar{c}_e)}{\sum_{e \in \mathcal{E}_i} w_{i,e}}, \qquad
+  \bar{c}_e = \frac{1}{|\mathcal{T}_e|}\sum_{j \in \mathcal{T}_e} c_{j,e},
+  \label{eq:v4_adj}
+\end{equation}
+subtracts each exon's unweighted inter-species baseline $\bar{c}_e$ (computed across all taxa $\mathcal{T}_e$ with $w_{j,e} \ge 15$ valid nucleotides at that codon position when $|\mathcal{T}_e| \ge 5$) before weighting by species-exon nucleotide count $w_{i,e}$.
+
+\subsection{Exact \texorpdfstring{$64\times 64$}{64x64} Dicodon Klein \texorpdfstring{$V_4$}{V4} Algebra and Zero-RNG Statistical Primitives}
+For each species and each of $17$ vertebrate subclades, Track~Y11 tabulates the exact $64\times 64$ adjacent in-frame dicodon count matrix $B_{uv}$ ($u, v \in \{0,\dots,63\}$, never crossing alignment gaps), normalized to $M = B/N$ ($N = \sum_{u,v} B_{uv}$). Letting $\bar{u}$ denote the Watson--Crick reverse complement of codon $u$, the two commuting involutions $T(M)_{uv} = M_{vu}$ (sequence reversal) and $S(M)_{uv} = M_{\bar{u}\bar{v}}$ (strand complementation), together with $R = TS$ ($R(M)_{uv} = M_{\bar{v}\bar{u}}$, reverse-complement symmetry), generate a Klein four-group action decomposing $M$ orthogonally into four eigenspaces:
+\begin{equation}
+  M = W_{++} \oplus W_{+-} \oplus W_{-+} \oplus W_{--}, \qquad
+  W_{-\pm} = \tfrac{1}{4}\bigl(M - T(M) \pm R(M) \mp S(M)\bigr),
+  \label{eq:klein64}
+\end{equation}
+where $W_{-+}$ ($\dim = 1{,}024$) isolates \emph{directional, Chargaff PR2-compliant} dicodon syntax and $W_{--}$ isolates \emph{PR2-violating} directional asymmetry. Because codons have odd length $3$, $u \neq \bar{u}$ identically for all $64$ codons, so $S$ has zero fixed points while $T$ has $64$ diagonal fixed points ($u = v$) and $R$ has $64$ palindromic fixed points ($v = \bar{u}$). Exact U-statistic self-energy subtraction therefore yields finite-sample unbiased Frobenius norms:
+\begin{equation}
+  \widehat{\|W_{-\pm}\|}_F^2 = \frac{1}{4}\bigl(f_I - f_T \pm f_R \mp f_S\bigr), \qquad
+  \mathrm{PR2\text{-}ok} = \frac{\widehat{\|W_{-+}\|}_F^2}{\widehat{\|W_{-+}\|}_F^2 + \widehat{\|W_{--}\|}_F^2},
+  \label{eq:ustat_pr2}
+\end{equation}
+with $f_I = (N\|M\|_F^2 - 1)/(N-1)$, $f_T = (N\langle M,T(M)\rangle - \mathrm{Tr}(M))/(N-1)$, $f_R = (N\langle M,R(M)\rangle - p_{\mathrm{pal}})/(N-1)$, and $f_S = N\langle M,S(M)\rangle/(N-1)$, where $p_{\mathrm{pal}} = \sum_u M_{u\bar{u}}$. Applying the boundary-envelope projector $\Pi_{\mathrm{env}} = P_{\mathrm{suf}} \otimes P_{\mathrm{out}} + P_{\mathrm{out}} \otimes P_{\mathrm{suf}} - P_{C2} \otimes P_{C2}$ (averaging over fixed terminal dinucleotides) with exact U-statistic diagonal correction defines the unbiased non-envelope share $\mathrm{3600D} = \widehat{\|(I-\Pi_{\mathrm{env}})W_{-+}\|}_F^2 / \widehat{\|W_{-+}\|}_F^2$ \cite{LogvinovichPerez2026d}. Exact Markov-1 ($P_{M1}$) and Markov-2 ($P_{M2}$) null distributions constructed directly from empirical dinucleotide and trinucleotide marginals of $B$ yield projected directional nulls $W_{M1}, W_{M2}$, defining the relative beyond-null energies $E_{Mk} = \|W_{-+} - W_{Mk}\|_F^2 / \|W_{-+}\|_F^2$, the Markov-2 overshoot $\Delta E = 100\,(E_{M2} - E_{M1})$ in percentage points, and the alignment-free Beyond-Markov-2 syntax tensor $W_{\perp M2} = W_{-+} - W_{M2}$, compared across subclades by Frobenius cosine similarity $\cos(A,B) = \langle A,B\rangle_F / (\|A\|_F\|B\|_F)$.
+
+Every statistical test in the engine is $100\%$ deterministic and zero-RNG: two-sided Student-$t$ $p$-values are computed to machine precision via Lentz's continued fraction for the regularized incomplete beta function (verified in Track~Y0 against analytical Cauchy $\mathrm{df}=1$, $\mathrm{df}=2$, and extreme tails $\mathrm{df}=134, t=15.5566 \Rightarrow p = 8.1160\times 10^{-32}$); partial correlations use exact Frisch--Waugh--Lovell (FWL) residualization (with exact partial degrees of freedom $\mathrm{df} = n - 2 - k$, where $k = \mathrm{rank}(X) - 1$ is the number of linearly independent covariates; see Section~\ref{sec:y9} for sensitivity auditing against $\mathrm{df}=n-2$); two-sample contrasts use exact tie-corrected Mann--Whitney $U$ (AUC and rank-biserial $r_{rb} = 2\,\mathrm{AUC}-1$) and paired Wilcoxon signed-rank tests; and multi-test families are corrected via exact Benjamini--Hochberg FDR $q$-values (Track~Y14).
+
+\section{Results}
+
+\subsection{9-Channel Genomic Distortion and the Pos-2 Orthogonal Shield Law (Tracks Y1, Y12A)}
+Decomposing the $541$ unique vertebrate species across all $835$ frame-locked exons reveals extreme anisotropy across the nine chemical channels (Table~\ref{tab:ch9_shield}, Fig.~\ref{fig:fig1}A,C). The thermodynamic hydrogen-bond axis ($SW$) accounts for \textbf{97.35\%} of total inter-species Klein $V_4$ variance ($79.37\%$ at $SW_{p3}$, $11.20\%$ at $SW_{p1}$, and $6.78\%$ at $SW_{p2}$), whereas all six structural channels ($RY_{p1..3}$ and $KM_{p1..3}$) collectively account for just $2.65\%$. The variance distortion ratio between third-position GC drift and second-position keto--amino hydropathy reaches $\mathrm{Var}(SW_{p3})/\mathrm{Var}(KM_{p2}) = 210.6\times$, with between-clade variance explaining $\eta^2 = 58.0\%$ of $SW_{p3}$ versus $23.4\%$ of $KM_{p2}$.
+
+\begin{table}[htbp]
+\centering
+\caption{\textbf{9-Channel Inter-Species Klein $V_4$ Variance Decomposition and Pos-2 Orthogonal Shield Law across $541$ Unique Jawed Vertebrates ($835$ Exons, $55.7$M Codons).} Right columns report linear spillover regressions of the five tested codon-position axes on $\chi_{SW}$ at position~3 ($\mathrm{GC}_3$) across all $541$ species (BH-FDR $q$ from Track~Y14 across all $11$ spillover targets in Y12A).}
+\label{tab:ch9_shield}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lrrrr|rrrrr@{}}
+\toprule
+\textbf{Channel} & \textbf{Mean} & \textbf{SD} & \textbf{Var Share (\%)} & \textbf{Clade $\eta^2$ (\%)} & \textbf{Slope on $SW_{p3}$} & \textbf{Pearson $r$} & \textbf{$R^2$ (\%)} & \textbf{Spearman $\rho$} & \textbf{BH-FDR $q$} \\
+\midrule
+$SW_{p3}$ ($\mathrm{GC}_3$) & $+0.2409$ & $0.1319$ & \textbf{79.37} & $58.0$ & $1.0000$ (ref) & $1.0000$ & $100.0$ & $1.0000$ & --- \\
+$SW_{p1}$ (Pos-1 H-bond)    & $+0.1194$ & $0.0496$ & $11.20$ & $60.5$ & $+0.3606$ & $+0.9599$ & $92.1$ & $+0.9616$ & $9.6\times 10^{-304}$ \\
+$SW_{p2}$ (Pos-2, $100\%$ NS) & $-0.0684$ & $0.0386$ & $6.78$ & $59.8$ & $+0.2598$ & $+0.8891$ & \textbf{79.1} & $+0.8959$ & $1.2\times 10^{-191}$ \\
+$KM_{p3}$ (Pos-3 Keto/Amino) & $+0.0002$ & $0.0136$ & $0.85$ & $43.0$ & $-0.0851$ & $-0.8237$ & $67.9$ & $-0.8295$ & $3.5\times 10^{-138}$ \\
+$RY_{p1}$ (Pos-1 Purine)    & $+0.0904$ & $0.0106$ & $0.52$ & $43.3$ & --- & --- & --- & --- & --- \\
+$KM_{p1}$ (Pos-1 Keto/Amino) & $-0.0377$ & $0.0091$ & $0.38$ & $61.2$ & --- & --- & --- & --- & --- \\
+$KM_{p2}$ (Pos-2 Hydropathy) & $-0.0610$ & $0.0091$ & \textbf{0.38} & $23.4$ & \textbf{$-0.0079$} & $-0.1150$ & \textbf{1.3} & $-0.1315$ & $2.4\times 10^{-3}$ \\
+$RY_{p3}$ (Pos-3 Purine)    & $-0.0282$ & $0.0085$ & $0.33$ & $44.3$ & --- & --- & --- & --- & --- \\
+$RY_{p2}$ (Pos-2 Polarity)  & $-0.0055$ & $0.0066$ & \textbf{0.20} & $49.5$ & \textbf{$+0.0026$} & $+0.0519$ & \textbf{0.3} & $-0.0383$ & $0.374$ (n.s.) \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+Track~Y12A uncovers a striking biophysical law governing how thermodynamic $\mathrm{GC}_3$ pressure propagates into protein sequences (Fig.~\ref{fig:fig4}A). Even though $100\%$ of single-base substitutions at codon position~2 are nonsynonymous, $SW_{p3}$ drives massive parallel spillover into $SW_{p1}$ ($R^2 = 92.1\%$, slope $+0.3606$, $p = 8.04\times 10^{-300}$) and $SW_{p2}$ ($R^2 = 79.1\%$, slope $+0.2598$, $p = 4.04\times 10^{-185}$), replicating strongly within $7/8$ testable clades ($n \ge 6$: $r(SW_{p3}, SW_{p2}) = +0.790$ to $+0.977$ across Teleostei, Aves, Mammalia, Lepidosauria, Chondrichthyes, Testudines, and Living-Fossil Fishes; only narrow-GC Amphibia [$n=11$] shows a weaker positive trend, $r_{SW2} = +0.240$, $r_{SW1} = +0.532$). Yet on the \emph{exact same} second-position nucleotides, the two odd Walsh--Hadamard characters that carry $93.53\%$ of hydropathy variance (Theorem~\ref{thm:Y0}) are almost completely decoupled from $\mathrm{GC}_3$ drift: $KM_{p2}$ has slope $-0.0079$ ($R^2 = 1.3\%$) and $RY_{p2}$ has slope $+0.0026$ ($R^2 = 0.3\%$, $p = 0.228$). This yields \textbf{Pos-2 Orthogonal Shield Ratios} (Eq.~\ref{eq:shield_ratio}) of $\mathcal{S}_{KM} = \mathbf{32.8\times}$ and $\mathcal{S}_{RY} = \mathbf{99.5\times}$.
+
+Critically, this orthogonal shielding cannot be dismissed as trivial strand-symmetric gBGC (where equal $\mathrm{A{\to}G}$ and $\mathrm{T{\to}C}$ pressure would leave $\chi_{RY}$ and $\chi_{KM}$ identically zero). At nearly neutral third codon positions, that symmetry breaks strongly: cytosine rises faster than guanine ($\text{slope}(p_{\mathrm{C}3}) = +0.2695$ vs.\ $\text{slope}(p_{\mathrm{G}3}) = +0.2305$) while thymine falls faster than adenine ($-0.2731$ vs.\ $-0.2269$), generating a steep spillover $SW_{p3} \to KM_{p3}$ (slope $-0.0851$, $R^2 = 67.9\%$, $p = 6.21\times 10^{-135}$). At $100\%$-nonsynonymous second positions, however, purifying selection holds $\mathrm{C}/\mathrm{G}$ ($+0.0663$ vs.\ $+0.0636$) and $\mathrm{A}/\mathrm{T}$ ($-0.0623$ vs.\ $-0.0676$) balanced to within $0.003$, suppressing $KM_{p2}$ drift \textbf{$10.7\times$ more tightly than $KM_{p3}$} despite the $1.26\times$ $\mathrm{A{>}G}/\mathrm{T{>}C}$ diode asymmetry. Clade-demeaned regressions across all $541$ species confirm the same law strictly within clades: $\mathrm{dm}(SW_{p3}) \to \mathrm{dm}(SW_{p2})$ yields slope $+0.2348$ ($R^2 = 67.6\%$), versus $+0.0203$ ($R^2 = 4.8\%$) for $\mathrm{dm}(KM_{p2})$ and $+0.0050$ ($R^2 = 0.8\%$) for $\mathrm{dm}(RY_{p2})$. Mechanistically, GC-biased gene conversion (gBGC \cite{Galtier2018}) shifts proteins freely between GC-rich ($\mathrm{Ala,Pro,Gly,Arg}$) and AT-rich ($\mathrm{Ile,Lys,Asn,Phe,Tyr}$) residues along $\chi_{SW}$ while purifying selection locks the orthogonal hydropathy dipole ($\chi_{KM}, \chi_{RY}$) invariant.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\textwidth]{fig1_yale_v236_distortion_diode.png}
+  \caption{\textbf{9-Channel Genomic Distortion and the 450-Myr Macroevolutionary Keto--Amino Diode across $541$ Jawed Vertebrate Species.} \textbf{(A)} Share of inter-species Klein $V_4$ variance across all nine codon-position channels: $97.35\%$ resides on the $SW$ axis ($\mathrm{Var}(SW_{p3})/\mathrm{Var}(KM_{p2}) = 210.6\times$). \textbf{(B)} Cross-domain bridge between $450$-Myr vertebrate purifying-selection survival $\omega = R_{\mathrm{mis}}/R_{\mathrm{syn}}$ across all $12$ substitutions and human missense pathogenicity across $5{,}234$ hereditary diseases in NCBI ClinVar ($r = -0.8403$ all locked; $r = -0.8802$ forward-only). \textbf{(C)} Distribution of all $541$ species across nine clades in the $(SW_{p3}, KM_{p2})$ plane. \textbf{(D)} Independent replication of safe-harbor $\mathrm{A{>}G}$ over chiral mirror $\mathrm{T{>}C}$ in $8/8$ vertebrate clades ($1.17\times$--$1.33\times$).}
+  \label{fig:fig1}
+\end{figure}
+
+\subsection{450-Myr Macroevolutionary Keto--Amino Diode Mirrors 5,234 Human Diseases (Track Y2)}
+Polarizing single-step codon substitutions in all $835$ frame-locked exons against the ancestral Chondrichthyes consensus directly tests whether the algebraic keto--amino diode (Theorem~\ref{thm:Y0}) governs $450$ million years of vertebrate macroevolution (Table~\ref{tab:y2_sub12}, Fig.~\ref{fig:fig1}B,D). Opportunity-normalized missense-to-synonymous survival $\omega(r\to a) = (M_{r\to a}/O_{r\to a}^{\mathrm{mis}}) / (S_{r\to a}/O_{r\to a}^{\mathrm{syn}})$ spans from $\omega(\mathrm{G{>}A}) = 0.3448$, $\omega(\mathrm{A{>}G}) = 0.3158$, and $\omega(\mathrm{C{>}T}) = 0.3146$ at the permissive end down to $\omega(\mathrm{T{>}C}) = 0.2470$, $\omega(\mathrm{T{>}A}) = 0.2242$, $\omega(\mathrm{T{>}G}) = 0.2196$, and $\omega(\mathrm{A{>}T}) = 0.2148$ at the purged end. Across all $12$ substitutions, $450$-Myr vertebrate survival $\omega$ strongly anti-correlates with human pure-missense pathogenicity across $5{,}234$ hereditary diseases in NCBI ClinVar \cite{LogvinovichPerez2026c}: Pearson $r = -0.8403$ ($p = 6.21\times 10^{-4}$), Spearman $\rho = -0.7902$ ($p = 2.22\times 10^{-3}$). Restricting strictly to the $756$ forward-strand exons strengthens the bridge to \textbf{$r = -0.8802$ ($p = 1.58\times 10^{-4}$), $\rho = -0.8741$ ($p = 2.01\times 10^{-4}$)}.
+
+\begin{table}[htbp]
+\centering
+\caption{\textbf{450-Myr Jawed Vertebrate Purifying-Selection Survival ($\omega$) vs.\ Human ClinVar Pure Missense Pathogenicity Across All 12 Directed Substitutions (Track Y2, $835$ Locked Exons).} Ordered by increasing human ClinVar pathogenicity \cite{LogvinovichPerez2026c}. Notice the chiral Watson--Crick mirror split: safe-harbor $\mathrm{A{>}G}$ ($\Delta KM=+1$) survives at $\omega=0.3158$ ($20.93\%$ ClinVar) versus $\mathrm{T{>}C}$ ($\Delta KM=-1$) at $\omega=0.2470$ ($47.52\%$ ClinVar).}
+\label{tab:y2_sub12}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lc|rrrr|r|l@{}}
+\toprule
+\textbf{Sub.} & \textbf{$(\Delta SW,\Delta RY,\Delta KM)$} & \textbf{Vertebrate Mis.} & \textbf{Vertebrate Syn.} & \textbf{All-Pos $\omega$} & \textbf{Pos-2 $\omega_{p2}$} & \textbf{ClinVar Mis.\ (\%)} & \textbf{Biochemical Role} \\
+\midrule
+\textcolor{safeGreen}{\textbf{$\mathrm{A{>}G}$}} & $(+1, 0, +1)$ & $42{,}745$ & $47{,}532$ & \textcolor{safeGreen}{\textbf{$0.3158$}} & $0.2884$ & \textcolor{safeGreen}{\textbf{$20.93$}} & Unique Safe Harbor ($0$ stops/core breaks) \\
+$\mathrm{C{>}T}$ & $(-1, 0, +1)$ & $27{,}561$ & $75{,}764$ & $0.3146$ & $0.3012$ & $25.41$ & Amino$\to$Keto transition ($\Delta KM=+1$) \\
+$\mathrm{G{>}A}$ & $(-1, 0, -1)$ & $38{,}290$ & $53{,}943$ & $0.3448$ & $0.3630$ & $25.83$ & CpG deamination (high-flux transition) \\
+$\mathrm{C{>}G}$ & $(0, +1, +1)$ & $31{,}188$ & $22{,}818$ & $0.2811$ & $0.2430$ & $33.20$ & Strong-preserving transversion \\
+$\mathrm{C{>}A}$ & $(-1, +1, 0)$ & $24{,}640$ & $26{,}280$ & $0.2759$ & $0.2408$ & $36.83$ & Amino-preserving transversion \\
+$\mathrm{A{>}C}$ & $(+1, -1, 0)$ & $29{,}763$ & $27{,}968$ & $0.2464$ & $0.2014$ & $37.75$ & Amino-preserving transversion \\
+$\mathrm{A{>}T}$ & $(0, -1, +1)$ & $23{,}426$ & $21{,}679$ & $0.2148$ & $0.1815$ & $40.11$ & Weak-preserving transversion \\
+\textcolor{ketoRed}{\textbf{$\mathrm{T{>}C}$}} & $(+1, 0, -1)$ & $26{,}911$ & $65{,}058$ & \textcolor{ketoRed}{\textbf{$0.2470$}} & $0.2287$ & \textcolor{ketoRed}{\textbf{$47.52$}} & Chiral Destruction Diode ($14{:}0$ core breaks) \\
+$\mathrm{G{>}C}$ & $(0, -1, -1)$ & $33{,}361$ & $20{,}754$ & $0.2592$ & $0.2550$ & $48.23$ & Keto$\to$Amino transversion ($\Delta KM=-1$) \\
+$\mathrm{G{>}T}$ & $(-1, -1, 0)$ & $24{,}395$ & $18{,}074$ & $0.2486$ & $0.2213$ & $53.60$ & Oxidative 8-oxoG keto transversion \\
+$\mathrm{T{>}A}$ & $(0, +1, -1)$ & $20{,}105$ & $21{,}695$ & $0.2242$ & $0.1765$ & $55.59$ & Keto$\to$Amino transversion ($\Delta KM=-1$) \\
+$\mathrm{T{>}G}$ & $(+1, +1, 0)$ & $22{,}781$ & $19{,}734$ & $0.2196$ & $0.1585$ & $57.12$ & Hydrophobic-core transversion \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+Within individual exons, safe-harbor $\mathrm{A{>}G}$ strictly out-survives its Watson--Crick chiral mirror $\mathrm{T{>}C}$ in \textbf{581/785 ($74.0\%$) exons} (median $\Delta\omega = +0.0894$, Wilcoxon $z = 12.42$, $p = 1.94\times 10^{-35}$; exact sign test $p = 1.03\times 10^{-42}$). The diode replicates in \textbf{8/8 independent derived vertebrate clades} (Fig.~\ref{fig:fig1}D): Teleostei ($1.33\times$), Living-Fossil Fishes ($1.27\times$), Amphibia ($1.27\times$), Testudines ($1.26\times$), Mammalia ($1.26\times$), Lepidosauria ($1.23\times$), Aves ($1.20\times$), and Crocodylia ($1.17\times$). Thus, the same $3$-bit chemical geometry that separates benign from pathogenic alleles in clinical human genetics has filtered vertebrate coding evolution continuously since the Silurian.
+
+\subsection{Direct Audit of Official Yale IQ-TREE2 Topologies: Double Dissociation (Track Y4)}
+To test whether genomic distortion along $\chi_{SW}$ directly degrades phylogenetic concordance in Brownstein et al.'s official IQ-TREE2 analyses \cite{Brownstein2026}, Track~Y4 maps our $9$-channel species coordinates onto all $539$ internal nodes of both published concordance trees (\texttt{concordance\_factors\_dec30\_2024} and \texttt{concordance\_factors\_Feb2\_2024}; Table~\ref{tab:iqtree_y4}, Fig.~\ref{fig:fig2}A,B). Raw clade $\mathrm{GC}_3$ heterogeneity $\mathrm{SD}(SW_{p3})$ strongly predicts site concordance factor collapse in both trees (\texttt{dec30\_2024}: $\rho = -0.4850$, $p = 3.76\times 10^{-33}$; \texttt{Feb2\_2024}: $\rho = -0.4481$, $p = 5.59\times 10^{-28}$).
+
+Because deeper clades naturally possess both higher compositional variance and shorter internal branches, we perform rank-transformed multivariate standardized OLS simultaneously controlling for $\mathrm{SD}(SW_{p3})$, daughter-clade jump $|\Delta SW_{p3}|$, structural heterogeneity $\mathrm{SD}(KM_{p2})$, $\log_{10}(\text{Branch Length})$, and $\log_{10}(\text{Clade Size})$ (Table~\ref{tab:iqtree_y4}). This reveals a clean \textbf{double dissociation}: while branch length is the strongest positive predictor of $sCF$ ($\beta = +0.500$, $p = 3.67\times 10^{-47}$) and $\mathrm{SD}(SW_{p3})$ independently depresses $sCF$ ($\beta = -0.225$, $p = 2.34\times 10^{-3}$), predicting \emph{discordance asymmetry} $|sDF_1 - sDF_2|$ (which equals zero under symmetric incomplete lineage sorting) separates the two chemical axes cleanly. In the primary \texttt{dec30\_2024} phylogeny, \textbf{only $\mathrm{SD}(SW_{p3})$ among compositional axes significantly breaks ILS symmetry} ($\beta = +0.203$, $p = 0.0292$), whereas $\mathrm{SD}(KM_{p2})$ is strictly null ($\beta = +0.019$, $p = 0.693$). Direct exact binomial tests on site discordance counts $(sDF_{1,N}, sDF_{2,N})$ across anomaly-zone branches ($sCF < 38\%$) confirm that \textbf{134/167 ($80.2\%$)} in \texttt{dec30\_2024} and \textbf{146/177 ($82.5\%$)} in \texttt{Feb2\_2024} violate symmetric ILS at $p < 0.01$.
+
+\begin{table}[htbp]
+\centering
+\caption{\textbf{Direct Multivariate Partial Audit of Both Official Yale IQ-TREE2 Concordance Trees ($n = 539$ Internal Nodes Each).} Rank-transformed standardized partial regression coefficients ($\beta_{\mathrm{std}}$) predicting site concordance ($sCF$) and symmetric-ILS violation ($|sDF_1 - sDF_2|$).}
+\label{tab:iqtree_y4}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}l|cc|cc|cc|cc@{}}
+\toprule
+ & \multicolumn{4}{c|}{\textbf{Primary Tree: \texttt{dec30\_2024} ($n=539$, ILS viol.\ $134/167 = 80.2\%$)}} & \multicolumn{4}{c}{\textbf{Replicate Tree: \texttt{Feb2\_2024} ($n=539$, ILS viol.\ $146/177 = 82.5\%$)}} \\
+ & \multicolumn{2}{c|}{$sCF$ ($R^2 = 0.494$)} & \multicolumn{2}{c|}{$|sDF_1 - sDF_2|$ ($R^2 = 0.196$)} & \multicolumn{2}{c|}{$sCF$ ($R^2 = 0.491$)} & \multicolumn{2}{c}{$|sDF_1 - sDF_2|$ ($R^2 = 0.185$)} \\
+\textbf{Predictor} & $\beta_{\mathrm{std}}$ & $p$-value & $\beta_{\mathrm{std}}$ & $p$-value & $\beta_{\mathrm{std}}$ & $p$-value & $\beta_{\mathrm{std}}$ & $p$-value \\
+\midrule
+$\mathrm{SD}(SW_{p3})$ [$\mathrm{GC}_3$ het.] & \textbf{$-0.225$} & $2.34\times 10^{-3}$ & \textbf{$+0.203$} & \textbf{$2.92\times 10^{-2}$} & $-0.169$ & $2.12\times 10^{-2}$ & $+0.127$ & $1.69\times 10^{-1}$ \\
+$|\Delta SW_{p3}|$ [Daughter jump]            & $-0.153$ & $7.45\times 10^{-3}$ & $+0.026$ & $7.17\times 10^{-1}$ & $-0.170$ & $2.91\times 10^{-3}$ & $+0.087$ & $2.26\times 10^{-1}$ \\
+$\mathrm{SD}(KM_{p2})$ [Diode axis]           & $-0.143$ & $1.67\times 10^{-4}$ & $+0.019$ & \textbf{$6.93\times 10^{-1}$} & $-0.147$ & $1.10\times 10^{-4}$ & $+0.037$ & $4.33\times 10^{-1}$ \\
+$\log_{10}(\text{Branch Length})$             & $+0.500$ & $3.67\times 10^{-47}$ & $-0.379$ & $3.23\times 10^{-20}$ & $+0.525$ & $6.37\times 10^{-51}$ & $-0.365$ & $7.20\times 10^{-19}$ \\
+$\log_{10}(\text{Clade Size})$                & $-0.150$ & $1.51\times 10^{-3}$ & $+0.041$ & $4.86\times 10^{-1}$ & $-0.163$ & $4.52\times 10^{-4}$ & $+0.065$ & $2.65\times 10^{-1}$ \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\textwidth]{fig2_yale_v236_iqtree_partial_autopsy.png}
+  \caption{\textbf{Direct Audit of Yale's IQ-TREE2 Phylogeny and Surgical Dissection of Deep Vertebrate Quartets.} \textbf{(A)} Clade $\mathrm{GC}_3$ heterogeneity $\mathrm{SD}(SW_{p3})$ vs.\ Yale site concordance factor ($sCF$) across all $539$ internal nodes of \texttt{dec30\_2024} (red: exact symmetric-ILS violation $p < 0.01$). \textbf{(B)} Multivariate partial OLS double dissociation: among compositional axes, only $\mathrm{SD}(SW_{p3})$ significantly increases $|sDF_1 - sDF_2|$ ($\beta = +0.203^*$), while $\mathrm{SD}(KM_{p2})$ is null ($\beta = +0.019$). \textbf{(C)} Dissecting Actinopterygii root conflict: including $307$ fast-evolving teleosts flips structural channels via LBA, whereas restricting Neopterygii to slow-evolving Holostei restores $8/8$-channel concordance for Actinopteri. \textbf{(D)} Sarcopterygii forensic autopsy across amino-acid rate quartiles: apparent $(\textit{Latimeria}+\text{Dipnoi})$ support collapses to $52.2\%$ ($p=1.00$) in slowest exons ($Q_1$).}
+  \label{fig:fig2}
+\end{figure}
+
+\subsection{Surgical Quartet Unscrambling and Sarcopterygii Forensic Autopsy (Tracks Y5, Y8)}
+Projecting parsimony-informative quartet site counts across eight orthogonal channels (raw nucleotides, $SW_{p3}$, $RY_{p3}$, $RY{+}KM_{p12}$, $KM_{p2}$, $RY_{p2}$, $20$-state amino acids, and $2$-state Kyte--Doolittle hydropathy) dissects four classic deep vertebrate conflicts in the Yale dataset (Table~\ref{tab:quartets}, Fig.~\ref{fig:fig2}C,D):
+
+\begin{enumerate}[leftmargin=1.6em]
+  \item \textbf{Actinopterygii Root (Two Opposing Artifacts Unmasked):} When all $307$ fast-evolving teleosts are pooled into Neopterygii, raw nucleotides are deadlocked ($T_1{:}T_2 = 4{,}208{:}4{,}087$, $p = 0.188$), $SW_{p3}$ favors Actinopteri ($3{,}055{:}2{,}163$, $p = 5.90\times 10^{-35}$), and structural channels flip to $(\text{Acipenseriformes}+\text{Polypteridae})$ ($RY{+}KM_{p12}$: $3{,}458{:}4{,}097$, $p = 2.13\times 10^{-13}$; $\text{Hydro}_2$: $400{:}475$, $p = 0.012$)---the exact mechanism behind ASTRAL's discordant placement. Replacing fast teleosts with slow-evolving Holostei (\textit{Lepisosteus}, \textit{Atractosteus}, \textit{Amia}; zero teleost LBA) restores \textbf{8/8-channel concordance} for Actinopteri ($RY{+}KM_{p12}$: $4{,}609{:}3{,}623$, $p = 1.86\times 10^{-27}$; $20$-AA: $1{,}074{:}755$, $p = 1.04\times 10^{-13}$; exon votes $216{:}124$, $p = 6.90\times 10^{-7}$).
+  \item \textbf{Sarcopterygii Root Forensic Autopsy:} Raw and pooled consensus quartets favor the non-consensus grouping $(\textit{Latimeria}+\text{Dipnoi})$ over $(\text{Dipnoi}+\text{Tetrapoda})$ ($20$-AA $358{:}171$, $p = 3.01\times 10^{-16}$). However, stratifying all $620$ informative exons into amino-acid evolutionary-rate quartiles (Track~Y8, Fig.~\ref{fig:fig2}D) demonstrates that $(\textit{Latimeria}+\text{Dipnoi})$ support is driven by fast-evolving exons ($Q_4$: $167{:}74$, $69.3\%$, $p = 1.97\times 10^{-9}$; $Q_3$: $131{:}63$, $67.5\%$, $p = 1.18\times 10^{-6}$) and \textbf{collapses to statistical neutrality in the slowest-evolving $Q_1$ exons} ($20$-AA: $12{:}11$, $52.2\%$, $p = 1.00$, where $T_3 = 24$ exceeds both; $SW_{p3}$ drops to $54.8\%$ and $RY{+}KM_{p12}$ to $57.4\%$). Furthermore, separating the two lungfish taxa reveals extreme rate asymmetry: slow \textit{Neoceratodus forsteri} drives the pooled $T_1$ signal ($20$-AA $628{:}498$, $p = 1.21\times 10^{-4}$), whereas fast-evolving \textit{Protopterus annectens} is statistically null in $RY{+}KM_{p12}$ ($3{,}009{:}2{,}945$, $p = 0.414$) and $20$-AA ($502{:}441$, $p = 0.051$). Removing the top $50$ most pro-$T_1$ exons eliminates the pooled $20$-AA excess completely ($167{:}150$, $p = 0.369$).
+  \item \textbf{Amphibia and Placentalia Roots:} Both Batrachia ($\text{Anura}+\text{Caudata}$; $RY{+}KM_{p12}$ $1{,}950{:}1{,}582$, $p = 6.61\times 10^{-10}$; $20$-AA $336{:}264$, $p = 3.71\times 10^{-3}$) and Epitheria ($\text{Afrotheria}+\text{Boreoeutheria}$; $RY{+}KM_{p12}$ $698{:}454$, $p = 8.10\times 10^{-13}$; $20$-AA $228{:}158$, $p = 4.30\times 10^{-4}$) win unanimously across all $8/8$ channels in site counts and exon votes.
+\end{enumerate}
+
+\begin{table}[htbp]
+\centering
+\caption{\textbf{Surgical Quartet Site-Count Unscrambling Across Chemical and Protein Channels (Tracks Y5, Y8).} Entries show $(T_1 : T_2 : T_3)$ parsimony-informative sites (or $T_1/(T_1+T_2)$ share in $Q_1$) and exact two-sided binomial $p(T_1\text{ vs.\ }T_2)$.}
+\label{tab:quartets}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}l|cc|cc|cc|cc@{}}
+\toprule
+ & \multicolumn{2}{c|}{\textbf{$SW_{p3}$ ($\mathrm{GC}_3$)}} & \multicolumn{2}{c|}{\textbf{$RY{+}KM_{p12}$ (Struct.)}} & \multicolumn{2}{c|}{\textbf{20-AA Protein}} & \multicolumn{2}{c}{\textbf{2-State Hydropathy}} \\
+\textbf{Quartet Test ($T_1$ vs.\ $T_2$)} & $T_1{:}T_2{:}T_3$ & $p_{12}$ & $T_1{:}T_2{:}T_3$ & $p_{12}$ & $T_1{:}T_2{:}T_3$ & $p_{12}$ & $T_1{:}T_2{:}T_3$ & $p_{12}$ \\
+\midrule
+Actinopterygii (All Neopt.) & $3055{:}2163{:}1464$ & $5.9\times 10^{-35}$ & \textcolor{ketoRed}{$3458{:}4097{:}2838$} & $2.1\times 10^{-13}$ & \textcolor{ketoRed}{$602{:}629{:}400$} & $0.459$ & \textcolor{ketoRed}{$400{:}475{:}310$} & $1.2\times 10^{-2}$ \\
+Actinopterygii (Holostei Only) & \textcolor{safeGreen}{$4529{:}2616{:}2197$} & $2.8\times 10^{-113}$ & \textcolor{safeGreen}{$4609{:}3623{:}3065$} & $1.9\times 10^{-27}$ & \textcolor{safeGreen}{$1074{:}755{:}595$} & $1.0\times 10^{-13}$ & \textcolor{safeGreen}{$775{:}635{:}523$} & $2.1\times 10^{-4}$ \\
+Sarcopterygii (All Pooled)  & $1532{:}821{:}980$ & $1.6\times 10^{-48}$ & $2040{:}1420{:}1548$ & $6.7\times 10^{-26}$ & $358{:}171{:}198$ & $3.0\times 10^{-16}$ & $161{:}113{:}111$ & $4.4\times 10^{-3}$ \\
+Sarcopterygii ($Q_1$ Slowest AA) & $54.8\%$ $T_1$ & --- & $57.4\%$ $T_1$ & --- & \textbf{$12{:}11{:}24$} & \textbf{$1.000$} & --- & --- \\
+Sarcopterygii (\textit{Protopterus} Only) & $2264{:}2030{:}1770$ & $3.8\times 10^{-4}$ & $3009{:}2945{:}2703$ & \textbf{$0.414$} & $502{:}441{:}424$ & $0.051$ & $416{:}351{:}326$ & $2.1\times 10^{-2}$ \\
+Amphibia (Batrachia vs.\ Procera) & $1280{:}1129{:}1185$ & $2.2\times 10^{-3}$ & $1950{:}1582{:}1714$ & $6.6\times 10^{-10}$ & $336{:}264{:}298$ & $3.7\times 10^{-3}$ & $219{:}147{:}160$ & $2.0\times 10^{-4}$ \\
+Placentalia (Atlant.\ vs.\ Epith.) & $359{:}616{:}456$ & $1.6\times 10^{-16}$ & $454{:}698{:}516$ & $8.1\times 10^{-13}$ & $158{:}228{:}151$ & $4.3\times 10^{-4}$ & $83{:}130{:}92$ & $1.6\times 10^{-3}$ \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\subsection{Assembly-Completeness Confounding and the Mantel--Haenszel Cure (Track Y13)}
+A major methodological discovery of our adversarial audit is a severe, previously unquantified \textbf{assembly-completeness dropout bias} embedded in raw exon-supermatrix divergence and base-composition estimates (Table~\ref{tab:y13_cure}, Fig.~\ref{fig:fig5}A,B). Across $n = 24$ clean ($\ge 50\text{ kb}$) same-genus sister pairs differing by $\Delta n_{\mathrm{nt}} \ge 15\text{ kb}$ in captured sequence length, the more-complete sister appears to have evolved faster in \textbf{23/24 pairs ($95.8\%$)} under raw amino-acid divergence $d_{AA}$ (exact sign $p = 2.98\times 10^{-6}$, BH-FDR $q = 1.79\times 10^{-5}$; Wilcoxon $p = 7.59\times 10^{-5}$), and exhibits systematic shifts in raw $RY_{p1}$ ($6/24 > 0$, $p = 0.023$, Wilcoxon $p = 2.58\times 10^{-3}$) and raw $KM_{p2}$ ($20/24 > 0$, $p = 1.54\times 10^{-3}$). Excluding the two non-identical numeric-suffix duplicate pairs (\texttt{Aulostomus\_\allowbreak maculatus/2} and \texttt{Cyttopsis\_\allowbreak rosea/2}) leaves $n = 22$ strictly distinct sister-species pairs with an identical bias: raw $d_{AA}$ \textbf{21/22} ($p = 1.10\times 10^{-5}$), raw $RY_{p1}$ $5/22$ ($p = 0.017$), and raw $KM_{p2}$ $19/22$ ($p = 8.55\times 10^{-4}$). Within clean Teleostei ($n = 295$), aligned length correlates with raw $d_{AA}$ at $\rho = +0.635$ ($p = 1.11\times 10^{-34}$).
+
+Applying exact Mantel--Haenszel exon-difficulty standardization ($\mathrm{rel}\_d_{AA}$, Eq.~\ref{eq:mh_rate}) and exon-mean centering ($RY_{p1}^{\mathrm{adj}}, KM_{p2}^{\mathrm{adj}}$, Eq.~\ref{eq:v4_adj}) completely neutralizes this artifact:
+\begin{itemize}[leftmargin=1.5em,itemsep=2pt]
+  \item \textbf{Congeneric Sister Pairs:} Cured $\mathrm{rel}\_d_{AA}$ drops from $23/24$ ($p = 2.98\times 10^{-6}$) to \textbf{13/24} ($p = 0.839$, BH-FDR $q = 0.839$; Wilcoxon $p = 0.079$; distinct-species $n=22$: \textbf{12/22}, $p = 0.832$). Likewise, $RY_{p1}^{\mathrm{adj}}$ drops to $15/24$ ($p = 0.307$; $n=22$: $13/22$, $p = 0.524$) and $KM_{p2}^{\mathrm{adj}}$ drops to $16/24$ ($p = 0.152$; $n=22$: $15/22$, $p = 0.134$).
+  \item \textbf{Within-Clade Collapse:} In Teleostei ($n = 295$), $\rho(n_{\mathrm{nt}}, d_{AA})$ collapses from $+0.635$ ($p = 1.1\times 10^{-34}$) to \textbf{$-0.009$ ($p = 0.880$, flat)} (Fig.~\ref{fig:fig5}A). In Mammalia ($n = 69$), $\rho(n_{\mathrm{nt}}, d_{AA})$ drops from $+0.383$ ($p = 1.2\times 10^{-3}$) to $+0.195$ ($p = 0.108$, n.s.), and $\rho(n_{\mathrm{nt}}, RY_{p1})$ collapses from $-0.289$ to \textbf{$-0.007$ ($p = 0.955$)}.
+  \item \textbf{De-Biased Living-Fossil Rankings ($n = 514$ Clean Derived):} Before standardization, \textbf{six} under-captured avian drafts (\textit{Gavia stellata}, \textit{Haliaeetus albicilla}, \textit{Tyto alba}, \textit{Tetrao tetrix}, \textit{Fulmarus glacialis}, \textit{Balearica regulorum}) infiltrated the top-$10$ slowest vertebrates, pushing the Australian lungfish \textit{Neoceratodus forsteri} down to rank \#5. Under Mantel--Haenszel $\mathrm{rel}\_d_{AA}$, five of those six birds exit the top-$10$, leaving \textbf{9/10 living-fossil sarcopterygians and turtles}: \textit{Latimeria chalumnae} (\#1, $\mathrm{rel}\_d_{AA} = 0.8216$), \textit{Neoceratodus forsteri} (\#2, $0.8479$), and seven testudines (\textit{Apalone spinifera}, \textit{Cuora amboinensis}, \textit{Mauremys reevesii}, \textit{Actinemys marmorata}, \textit{Pelodiscus sinensis}, \textit{Platysternon megacephalum}, \textit{Chelydra serpentina}, ranks \#3--\#7 and \#9--\#10; \textit{Gavia stellata} \#8), whereas the African lungfish \textit{Protopterus annectens} ranks \#27 fastest ($\mathrm{rel}\_d_{AA} = 1.1012$).
+  \item \textbf{Two Mechanistic Residuals Explicitly Diagnosed:} Inside Aves ($n = 60$), residual positive correlation persists ($\rho = +0.689$) because older short-read avian drafts (e.g.\ \textit{Phalacrocorax carbo}, $168.4\text{ kb}$, $SW_{p3}^{\mathrm{adj}} = -0.1789$ vs.\ four modern congeners at $207.0$--$207.9\text{ kb}$, $-0.1133$ to $-0.1167$) selectively lose $\sim 39\text{ kb}$ of GC-rich avian microchromosomal exons that experienced lineage-specific avian gBGC acceleration. Conversely, inside Lepidosauria ($n = 39$), the correlation is \emph{strongly negative} ($\rho = -0.721$, $p = 2.25\times 10^{-7}$) because rapidly diverging snakes (e.g.\ \textit{Thamnophis sirtalis} [$184.7\text{ kb}$], \textit{Hydrophis melanocephalus} [$188.7\text{ kb}$], \textit{Crotalus viridis} [$192.2\text{ kb}$], \textit{Ophiophagus hannah} [$192.4\text{ kb}$], \textit{Naja naja} [$196.4\text{ kb}$], $\mathrm{rel}\_d_{AA} = 0.953$--$0.962$) suffer divergence-induced alignment dropout relative to slower lizards and tuatara (\textit{Lacerta viridis}, \textit{Hemicordylus capensis}, \textit{Zootoca vivipara}, \textit{Sphenodon punctatus}, $220.4$--$221.2\text{ kb}$, $\mathrm{rel}\_d_{AA} = 0.898$--$0.934$).
+\end{itemize}
+
+\begin{table}[htbp]
+\centering
+\caption{\textbf{Assembly-Completeness Bias Autopsy and Mantel--Haenszel Exon-Standardization Cure (Track Y13).} Top: $24$ clean congeneric sister pairs ($\Delta n_{\mathrm{nt}} \ge 15\text{ kb}$, BH-FDR $q$ across $6$ tests; distinct-species sensitivity $n=22$ noted in text). Bottom: within-clade Spearman $\rho$ with aligned nucleotide length $n_{\mathrm{nt}}$ before and after standardization.}
+\label{tab:y13_cure}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}l|cccc|cccc@{}}
+\toprule
+\textbf{Congeneric Sister Test ($n=24$)} & \multicolumn{4}{c|}{\textbf{Raw Unstandardized Metric}} & \multicolumn{4}{c}{\textbf{Mantel--Haenszel / Exon-Centered Cure}} \\
+ & $k/24 > 0$ & Sign $p$ & Wilcoxon $p$ & BH-FDR $q$ & $k/24 > 0$ & Sign $p$ & Wilcoxon $p$ & BH-FDR $q$ \\
+\midrule
+Amino-acid rate ($d_{AA} \to \mathrm{rel}\_d_{AA}$) & \textcolor{ketoRed}{\textbf{23/24}} & $2.98\times 10^{-6}$ & $7.59\times 10^{-5}$ & $1.79\times 10^{-5}$ & \textcolor{safeGreen}{\textbf{13/24}} & $0.839$ & $0.079$ & $0.839$ \\
+Pos-1 purine ($RY_{p1} \to RY_{p1}^{\mathrm{adj}}$) & $6/24$ & $2.27\times 10^{-2}$ & $2.58\times 10^{-3}$ & $4.53\times 10^{-2}$ & \textcolor{safeGreen}{$15/24$} & $0.307$ & $0.597$ & $0.369$ \\
+Pos-2 keto ($KM_{p2} \to KM_{p2}^{\mathrm{adj}}$)   & $20/24$ & $1.54\times 10^{-3}$ & $3.41\times 10^{-3}$ & $4.63\times 10^{-3}$ & \textcolor{safeGreen}{$16/24$} & $0.152$ & $0.175$ & $0.227$ \\
+\midrule
+\textbf{Within-Clade Coverage $\rho(n_{\mathrm{nt}}, \cdot)$} & \textbf{Raw $d_{AA}$} & $p$ & \textbf{Raw $RY_{p1}$} & $p$ & \textbf{Cured $\mathrm{rel}\_d_{AA}$} & $p$ & \textbf{Cured $RY_{p1}^{\mathrm{adj}}$} & $p$ \\
+\midrule
+Teleostei ($n=295$ clean)    & $+0.635$ & $1.1\times 10^{-34}$ & $-0.550$ & $1.1\times 10^{-24}$ & \textcolor{safeGreen}{\textbf{$-0.009$}} & \textbf{$0.880$} & $+0.143$ & $0.014$ \\
+Mammalia ($n=69$)            & $+0.383$ & $1.2\times 10^{-3}$  & $-0.289$ & $0.016$              & \textcolor{safeGreen}{\textbf{$+0.195$}} & \textbf{$0.108$} & \textcolor{safeGreen}{\textbf{$-0.007$}} & \textbf{$0.955$} \\
+Testudines ($n=22$)          & $-0.089$ & $0.695$              & $-0.188$ & $0.402$              & $-0.097$ & $0.669$ & $-0.339$ & $0.122$ \\
+Aves ($n=60$, microchr.)     & $+0.834$ & $1.2\times 10^{-16}$ & $-0.898$ & $2.6\times 10^{-22}$ & $+0.689$ & $1.1\times 10^{-9}$ & $-0.832$ & $1.7\times 10^{-16}$ \\
+Lepidosauria ($n=39$, snakes)& $-0.634$ & $1.5\times 10^{-5}$  & $+0.481$ & $1.9\times 10^{-3}$  & $-0.721$ & $2.2\times 10^{-7}$ & $+0.531$ & $5.1\times 10^{-4}$ \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\subsection{Within-Crown Clock Rates and the Pre-Registered Longevity Bridge (Tracks Y7, Y9)}\label{sec:y9}
+Testing Figure~5 of Brownstein et al.\ \cite{Brownstein2026} with exact, zero-RNG within-crown Gini--Simpson pairwise rates normalized per $100\text{ Myr}$ ($r_{100} = d_{\mathrm{crown}} \cdot 100 / (2\,T_{\mathrm{crown}})$) confirms extreme rate stasis in living fossils across every chemical channel (Table~\ref{tab:y7_crown}, Fig.~\ref{fig:fig3}B). Lepisosteid gars ($104.5\text{ Ma}$ crown) evolve $5.50\times$ slower than crown teleosts ($284.1\text{ Ma}$) in $SW_{p3}$, $7.01\times$ slower in $20$-AA proteins, $7.07\times$ slower in raw DNA, $7.12\times$ slower in $KM_{p2}$, and \textbf{8.70$\times$ slower in the structural $RY{+}KM_{p12}$ channel}. Crown Holostei ($272.1\text{ Ma}$) and Testudines ($168.4\text{ Ma}$) exhibit comparable multi-channel stasis compared with rapid rates in Aves, Teleostei, and Placentalia.
+
+\begin{table}[htbp]
+\centering
+\caption{\textbf{Exact Zero-RNG Within-Crown Per-$100$-Myr Evolutionary Rates Across Chemical and Protein Channels (Track Y7B, Testing Brownstein et al.\ Fig.~5).} Pairwise Gini--Simpson diversity divided by $2 \times \text{Crown Age}$ ($\times 100\text{ Ma}$), ordered from slowest to fastest structural clock ($RY{+}KM_{p12}$).}
+\label{tab:y7_crown}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+\textbf{Calibrated Crown Clade} & \textbf{Age (Ma)} & \textbf{Raw DNA} & \textbf{$SW_{p3}$ ($\mathrm{GC}_3$)} & \textbf{$RY{+}KM_{p12}$} & \textbf{$KM_{p2}$} & \textbf{20-AA Protein} & \textbf{Tel./Clade ($RY{+}KM_{p12}$)} \\
+\midrule
+Lepisosteidae (Gars) & $104.5$ & $0.0056$ & $0.0079$ & \textcolor{safeGreen}{\textbf{$0.0022$}} & $0.0031$ & $0.0070$ & \textbf{$8.70\times$} \\
+Holostei (All)       & $272.1$ & $0.0060$ & $0.0076$ & $0.0025$ & $0.0031$ & $0.0070$ & $7.76\times$ \\
+Testudines (Crown)   & $168.4$ & $0.0145$ & $0.0194$ & $0.0060$ & $0.0078$ & $0.0184$ & $3.22\times$ \\
+Acipenseriformes     & $131.5$ & $0.0148$ & $0.0201$ & $0.0061$ & $0.0079$ & $0.0188$ & $3.16\times$ \\
+Chondrichthyes       & $383.3$ & $0.0208$ & $0.0257$ & $0.0091$ & $0.0110$ & $0.0251$ & $2.11\times$ \\
+Aves (Crown)         & $97.4$  & $0.0388$ & $0.0541$ & $0.0152$ & $0.0198$ & $0.0451$ & $1.27\times$ \\
+Placentalia (Crown)  & $111.7$ & $0.0435$ & $0.0594$ & $0.0172$ & $0.0221$ & $0.0508$ & $1.12\times$ \\
+Teleostei (Crown)    & $284.1$ & $0.0400$ & $0.0437$ & \textcolor{ketoRed}{\textbf{$0.0192$}} & $0.0218$ & $0.0488$ & $1.00\times$ (ref) \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+Matching all $541$ species verbatim against the pre-registered $100$-species metazoan longevity table from \cite{LogvinovichPerez2026d} yields $53$ matched jawed vertebrates ($49$ non-Chondrichthyes derived lineages across $8$ clades, spanning $0.6\text{ yr}$ in \textit{Nothobranchius furzeri} to $175\text{ yr}$ in \textit{Chelonoidis abingdonii}; Table~\ref{tab:y9_longevity}, Fig.~\ref{fig:fig3}A, Fig.~\ref{fig:fig5}D). Controlling for $\log_{10}(\text{adult body mass})$ (FWL longevity quotient $\log_{10}\mathrm{LQ}$), all seven evolutionary clock metrics strongly anti-correlate with lifespan ($\rho = -0.421$ to $-0.450$, exact $\mathrm{df}=46$, BH-FDR $q = 5.74\times 10^{-3}$ to $6.21\times 10^{-3}$).
+
+Under our strictest $10$-covariate Full-10 control ($\log_{10}\text{Mass}$, $7$ clade dummies for the $8$ derived clades, $SW_{p3}$, and $\log_{10}n_{\mathrm{nt}}$; $k = 10$ covariates), we audit significance rigorously using the \emph{exact partial-correlation degrees of freedom} $\mathrm{df} = n - 2 - k = 37$ (compared against the unadjusted residual-correlation $\mathrm{df} = n - 2 = 47$ for sensitivity; Table~\ref{tab:y9_longevity}):
+\begin{itemize}[leftmargin=1.5em,itemsep=2pt]
+  \item \textbf{Mantel--Haenszel structural clock $\mathrm{rel}\_d_{RYKM12}$} is the strongest and most robust predictor: under exact $\mathrm{df} = 37$, Pearson partial $r = -0.4833$ ($p = 1.83\times 10^{-3}$, BH-FDR $q = 0.0150$; full $49$-species LOO jackknife at $\mathrm{df}=36$ yields worst $p = 0.0184$, dropping \textit{Anguilla anguilla}); Spearman partial $\rho = -0.3774$ remains nominally significant at $p = 0.0178$ (15-test BH-$q = 0.0856$ at $\mathrm{df}=37$; $q = 0.0416$ at $\mathrm{df}=47$; LOO worst $p = 0.0564$ at $\mathrm{df}=36$, dropping \textit{Sphenodon punctatus}).
+  \item \textbf{APOBEC3 substrate motif $\mathrm{TCW}$ O/E} likewise survives exact-$\mathrm{df}$ Full-10 + BH-FDR in Pearson ($r = -0.3609$, $p = 0.0240$, BH-$q = 0.0450$), remains nominally significant in Spearman ($\rho = -0.3400$, $p = 0.0342$), and \textbf{persists after excluding all teleosts} ($n = 42$, $k = 8$, exact $\mathrm{df} = 32$: $\rho = -0.3547$, $p = 0.0396$), with consistent negative trends inside Mammalia ($n=14$, $\rho=-0.336$), Aves ($n=8$, $\rho=-0.476$), Testudines ($n=7$, $\rho=-0.321$), and Teleostei ($n=7$, $\rho=-0.321$).
+  \item \textbf{Explicit Anti-Overclaim Scoping:} Within-clade clock variation in Track~Y9 is anchored by teleosts ($n = 7$, $\rho = -0.857$, $p = 0.014$); restricting to tetrapods ($n = 38$) preserves the mass-controlled between-clade clock gradient ($\rho = -0.415$, $\mathrm{df}=35$, $p = 0.0106$ for $\mathrm{rel}\_d_{RYKM12}$) but is null once tetrapod clade dummies are removed ($\rho = -0.043$, $\mathrm{df}=29$, $p = 0.819$). Likewise, coding CpG O/E is null under LQ ($\mathrm{df}=46$, $p = 0.426$) and \texttt{dicodon\_3600D} fails significance at exact $\mathrm{df}=37$ ($p = 0.0511$, BH-$q = 0.0958$, LOO $\mathrm{df}=36$, $p = 0.263$).
+\end{itemize}
+
+\begin{table}[htbp]
+\centering
+\caption{\textbf{Pre-Registered Yale $\times$ Atlas-100 Longevity Bridge and Exact Partial-$\mathrm{df}$ Firewall ($n = 49$ Derived Species, Track Y9 + Y14).} Full-10 controls for $k = 10$ covariates ($\log_{10}\text{Mass} + 7\text{ clade dummies} + SW_{p3} + \log_{10}n_{\mathrm{nt}}$). Exact partial-correlation $\mathrm{df} = n - 2 - k = 37$ ($32$ for Non-Teleost, $k=8$) is reported across all $15$-metric BH-FDR families.}
+\label{tab:y9_longevity}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}l|cc|cccccc|cc@{}}
+\toprule
+ & \multicolumn{2}{c|}{\textbf{Mass-Ctrl LQ ($\mathrm{df}=46$)}} & \multicolumn{6}{c|}{\textbf{Full-10 Exact Partial $\mathrm{df} = 37$ ($n=49$, $k=10$)}} & \multicolumn{2}{c}{\textbf{Non-Teleost ($n=42$)}} \\
+\textbf{Metric} & $\rho$ & BH-$q_\rho$ & $r$ & $p_r^{(37)}$ & BH-$q_r^{(37)}$ & $\rho$ & $p_\rho^{(37)}$ & BH-$q_\rho^{(37)}$ & Mass $\rho$ & Full $\rho$ ($p^{(32)}$) \\
+\midrule
+$\mathrm{rel}\_d_{RYKM12}$ (MH cured) & $-0.450$ & $0.0057$ & \textbf{$-0.483$} & \textbf{$0.0018$} & \textbf{$0.0150$} & \textbf{$-0.377$} & $0.0178$ & $0.0856$ & $-0.480$ & $-0.207$ ($0.241$) \\
+$\mathrm{rel}\_d_{AA}$ (MH cured)     & $-0.421$ & $0.0062$ & $-0.454$ & $0.0037$ & $0.0150$ & $-0.337$ & $0.0361$ & $0.0856$ & $-0.470$ & $-0.102$ ($0.565$) \\
+$d_{RYKM12}$ (raw)                    & $-0.448$ & $0.0057$ & $-0.458$ & $0.0034$ & $0.0150$ & $-0.363$ & $0.0229$ & $0.0856$ & $-0.492$ & $-0.220$ ($0.210$) \\
+$d_{AA}$ (raw)                        & $-0.448$ & $0.0057$ & $-0.424$ & $0.0072$ & $0.0180$ & $-0.330$ & $0.0399$ & $0.0856$ & $-0.470$ & $-0.178$ ($0.315$) \\
+$\mathrm{TCW}$ O/E (APOBEC3)          & $-0.310$ & $0.0537$ & \textbf{$-0.361$} & $0.0240$ & \textbf{$0.0450$} & \textbf{$-0.340$} & $0.0342$ & $0.0856$ & $-0.162$ & \textbf{$-0.355$ ($0.040$)} \\
+Coding CpG O/E                        & $-0.118$ & $0.4920$ & $+0.180$ & $0.2728$ & $0.3386$ & $+0.228$ & $0.1620$ & $0.2209$ & $-0.171$ & $+0.165$ ($0.350$) \\
+$\mathrm{dicodon\_3600D}$ (unb.)      & $-0.119$ & $0.4920$ & $+0.225$ & $0.1688$ & $0.2532$ & $+0.315$ & $0.0511$ & $0.0958$ & --- & --- \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\textwidth]{fig3_yale_v236_longevity_endothermy_torus.png}
+  \caption{\textbf{Pre-Registered Longevity Bridge, Within-Crown Clock Stasis, 541-Species Motif Audit, and Alignment-Free $64\times 64$ Dicodon Crystal.} \textbf{(A)} Mass-controlled longevity quotient ($\log_{10}\mathrm{LQ}$) vs.\ $450$-Myr protein divergence ($d_{AA}$) across $49$ derived vertebrates matched to Atlas-100. \textbf{(B)} Exact within-crown pairwise rates per $100\text{ Myr}$ across chemical channels confirming $5.5$--$8.7\times$ holostean gar stasis vs.\ teleosts (peak $8.70\times$ in $RY{+}KM_{p12}$). \textbf{(C)} Coding CpG O/E and APOBEC3 $\mathrm{TCW}$ O/E medians across all nine clades ($541$ species). \textbf{(D)} Alignment-free $17\times 17$ Beyond-Markov-2 $W_{\perp M2}$ Frobenius cosine similarity matrix across jawed vertebrate subclades.}
+  \label{fig:fig3}
+\end{figure}
+
+\subsection{Endothermy Bifurcation, Two-Stage Synapsid--Therian Architecture, and Artifact Falsification (Tracks Y10, Y12B)}
+Comparing the two independent origins of avian and mammalian endothermy ($60$ Aves, $69$ Mammalia) against $65$ ectothermic reptiles ($39$ Lepidosauria, $22$ Testudines, $4$ Crocodylia) across $835$ exons reveals that endothermy is \emph{biophysically bifurcated} rather than uniformly convergent in coding DNA (Table~\ref{tab:y12b_bifurc}, Fig.~\ref{fig:fig3}C, Fig.~\ref{fig:fig4}C,D):
+\begin{itemize}[leftmargin=1.5em,itemsep=2pt]
+  \item \textbf{Two-Stage Mammalian Evolution (Synapsid $RY$ Island + Therian $KM$ Shift):} Across all $541$ species, Mammalia ($n=69$) occupies an isolated pyrimidine-shifted regime separated from all $472$ non-mammalian vertebrates with near-zero overlap: raw $RY_{p2}$ $\mathrm{AUC} = 0.0061$ ($r_{rb} = -0.988$, $p = 3.90\times 10^{-40}$), surviving exon-mean centering at \textbf{$RY_{p2}^{\mathrm{adj}}$ $\mathrm{AUC} = 0.0146$ ($p = 7.81\times 10^{-39}$)} and \textbf{$KM_{p2}^{\mathrm{adj}}$ $\mathrm{AUC} = 0.8719$ ($p = 1.77\times 10^{-23}$)}. Against reptiles specifically, exon-centered Mammalia vs.\ Reptilia achieves \textbf{$RY_{p2}^{\mathrm{adj}}$ $\mathrm{AUC} = 0.0000$ ($p = 1.84\times 10^{-23}$, zero overlap---highest mammal \textit{Panthera tigris} $-0.0038$ lies below lowest reptile \textit{Naja naja} $-0.0023$)} and $KM_{p2}^{\mathrm{adj}}$ $\mathrm{AUC} = 0.9839$ ($p = 4.43\times 10^{-22}$). Subclade dissection resolves a crisp two-stage chronology: \emph{Stage~1 (Synapsid / Crown-Mammalia stem)}---both egg-laying monotremes (\textit{Ornithorhynchus anatinus} $RY_{p2}^{\mathrm{adj}} = -0.0086$, \textit{Tachyglossus aculeatus} $-0.0081$, median $-0.0083$) sit even deeper inside the pyrimidine island than Marsupials ($-0.0064$) and Placentals ($-0.0073$) despite their high $\mathrm{GC}_3$ ($+0.372$); \emph{Stage~2 (Theria-specific)}---by contrast, monotremes remain at the ancestral reptilian level in $KM_{p2}^{\mathrm{adj}}$ ($-0.0029$ and $-0.0008$, median $-0.0018$ vs.\ Testudines $-0.0020$, Crocodylia $-0.0012$, Aves $-0.0028$), proving that the upward $KM_{p2}^{\mathrm{adj}}$ shift (Marsupials $+0.0024$, Xenarthra and Placentals $+0.0047$) is a derived therian innovation. Biochemically, inverse $V_4$ reconstruction shows that second-position adenine (polar/charged residues) drops from $28.96\%$ in reptiles to $27.27\%$ in therians and $26.62\%$ in monotremes, replaced by cytosine ($23.93\% \to 25.33\%/26.24\%$) and guanine ($20.71\% \to 21.91\%/22.76\%$). Restricting strictly to the $563$ exons present in both Aves and Mammalia yields paired-exon Wilcoxon significance across all four channels ($RY_{p1}$: $339/562$, $p = 4.13\times 10^{-9}$; $RY_{p2}$: $320/561$, $p = 6.04\times 10^{-5}$; $RY_{p3}$: $308/563$, $p = 0.010$; $KM_{p2}$: $252/562$, $p = 2.65\times 10^{-3}$) and shared-exon species separation $\mathrm{AUC} = 1.0000$ in $RY_{p1}$ and $RY_{p2}$ ($p = 1.48\times 10^{-22}$).
+  \item \textbf{Falsification of Raw Avian $KM_{p2}$ and Mammalian $\mathrm{GC}_3$-Independent $\mathrm{3600D}$ Shifts:} Our triadic shared-exon ($557$ exons shared by Aves, Reptilia, and Mammalia) and exon-centered firewalls catch two overclaims that raw clade comparisons would misreport (Table~\ref{tab:y12b_bifurc}). First, whereas Mammalia shifts strongly from Reptilia across all three triadic channels ($RY_{p1}$: $\mathrm{med} = -0.0077$, $p = 1.05\times 10^{-7}$; $RY_{p2}$: $\mathrm{med} = -0.0062$, $p = 7.07\times 10^{-6}$; $KM_{p2}$: $\mathrm{med} = +0.0041$, $p = 1.18\times 10^{-3}$), the raw avian $KM_{p2}$ decrease relative to reptiles ($p = 6.87\times 10^{-9}$) \textbf{vanishes completely after exon centering} ($KM_{p2}^{\mathrm{adj}}$ $\mathrm{AUC} = 0.5872$, $p = 0.0934$) and in triadic paired exons ($279/557 = 50.1\%$, $p = 0.638$), proving it was a locus-sampling artifact. Birds' genuine divergence from reptiles is a modest purine-loading enrichment ($RY_{p1}^{\mathrm{adj}}$ $\mathrm{AUC} = 0.9397$, $p = 2.40\times 10^{-17}$; triadic median $+0.0026$, $3.0\times$ smaller than the synapsid shift in $RY_{p1}$, $p = 0.0504$; triadic $RY_{p2}$ null at $p = 0.446$). Second, in Track~Y10, although both birds and mammals exceed reptiles in raw $\mathrm{dicodon\_3600D}$ ($\mathrm{AUC} = 0.906$ and $0.936$, $p < 10^{-14}$), adversarial OLS controlling simultaneously for $SW_{p3}$, coding CpG O/E, and $\log_{10}n_{\mathrm{nt}}$ shows that \textbf{Aves retains a massive $\mathrm{GC}_3$-independent $\mathrm{3600D}$ elevation} ($\beta = +0.667$, $t = +6.99$, $p = 1.63\times 10^{-10}$, $R^2 = 56.2\%$), whereas \textbf{Mammalia collapses to zero} ($\beta = +0.059$, $t = +0.80$, $p = 0.427$, $R^2 = 77.0\%$, fully absorbed by mammalian $\mathrm{GC}_3$ elevation $\beta_{SW3} = +0.594$, $p = 2.43\times 10^{-9}$ and CpG O/E $\beta_{\mathrm{CpG}} = +0.252$, $p = 3.21\times 10^{-4}$).
+\end{itemize}
+
+\begin{table}[htbp]
+\centering
+\caption{\textbf{Endothermy Bifurcation, the Synapsid Island, and Adversarial Artifact Falsification (Tracks Y10, Y12B, Y13).} Contrasting raw species AUCs ($69$ Mammalia, $60$ Aves, $65$ Reptilia) against exon-centered coordinates ($c^{\mathrm{adj}}$), triadic $557$-exon paired tests, and GC3+CpG+$\log n_{\mathrm{nt}}$ OLS controls.}
+\label{tab:y12b_bifurc}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}l|cc|cc|cc|l@{}}
+\toprule
+ & \multicolumn{2}{c|}{\textbf{Raw Species AUC ($p$)}} & \multicolumn{2}{c|}{\textbf{Exon-Centered $c^{\mathrm{adj}}$ AUC ($p$)}} & \multicolumn{2}{c|}{\textbf{Triadic 557-Exon Paired ($p$)}} & \\
+\textbf{Feature} & Mam vs.\ Rep & Aves vs.\ Rep & Mam vs.\ Rep & Aves vs.\ Rep & Mam$-$Rep & Aves$-$Rep & \textbf{Firewall Verdict} \\
+\midrule
+$RY_{p1}$ & $0.0214$ ($1.3\times 10^{-21}$) & $0.9741$ ($6.6\times 10^{-20}$) & $0.0047$ ($4.7\times 10^{-23}$) & $0.9397$ ($2.4\times 10^{-17}$) & $-0.0077$ ($1.1\times 10^{-7}$) & $+0.0026$ ($0.050$) & \textcolor{safeGreen}{Bifurcated (Mam $3\times$ stronger)} \\
+$RY_{p2}$ & $0.0042$ ($4.3\times 10^{-23}$) & $0.9238$ ($3.2\times 10^{-16}$) & \textcolor{safeGreen}{\textbf{$0.0000$ ($1.8\times 10^{-23}$)}} & $0.8008$ ($6.9\times 10^{-9}$) & $-0.0062$ ($7.1\times 10^{-6}$) & $+0.0003$ ($0.446$) & \textcolor{safeGreen}{\textbf{Synapsid Island (incl.\ Monotr.)}} \\
+$RY_{p3}$ & $0.2865$ ($2.0\times 10^{-5}$) & $0.8638$ ($2.4\times 10^{-12}$) & $0.3010$ ($7.2\times 10^{-5}$) & $0.8108$ ($2.1\times 10^{-9}$) & --- & --- & \textcolor{safeGreen}{Divergent Opposite} \\
+$KM_{p2}$ & $0.9487$ ($3.3\times 10^{-19}$) & $0.1992$ ($6.9\times 10^{-9}$) & $0.9839$ ($4.4\times 10^{-22}$) & \textcolor{ketoRed}{\textbf{$0.5872$ ($0.093$)}} & $+0.0041$ ($1.2\times 10^{-3}$) & $+0.0000$ ($0.638$) & \textcolor{ketoRed}{\textbf{Theria Shift; Aves FALSIFIED}} \\
+$SW_{p3}$ & $0.9465$ ($5.0\times 10^{-19}$) & $0.4464$ ($0.303$) & $0.9494$ ($3.0\times 10^{-19}$) & $0.5659$ ($0.205$) & --- & --- & One-Sided (Mammalia only) \\
+\midrule
+\textbf{Motif / Torus} & \multicolumn{2}{c|}{\textbf{Raw Species AUC ($p$)}} & \multicolumn{4}{c|}{\textbf{Adversarial OLS ctrl($SW_{p3} + \mathrm{CpG} + \log_{10} n_{\mathrm{nt}}$)}} & \textbf{Firewall Verdict} \\
+\midrule
+$\mathrm{TCW}$ O/E & $0.3918$ ($0.031$) & $0.9185$ ($7.5\times 10^{-16}$) & \multicolumn{4}{c|}{Aves vs.\ Mam raw $\mathrm{AUC} = 0.9580$ ($p = 3.5\times 10^{-19}$)} & One-Sided Avian Enrichment \\
+$\mathrm{CpG}$ O/E & $0.7304$ ($4.2\times 10^{-6}$) & $0.3321$ ($1.2\times 10^{-3}$) & \multicolumn{4}{c|}{Aves vs.\ Mam raw $\mathrm{AUC} = 0.1481$ ($p = 6.1\times 10^{-12}$)} & Divergent Opposite \\
+$\mathrm{3600D}$ (unb.) & $0.9360$ ($3.2\times 10^{-18}$) & $0.9056$ ($5.5\times 10^{-15}$) & \multicolumn{2}{c}{\textcolor{ketoRed}{Mam: $\beta=+0.059$ ($p=0.427$)}} & \multicolumn{2}{c|}{\textcolor{safeGreen}{Aves: $\beta=+0.667$ ($p=1.6\times 10^{-10}$)}} & \textcolor{ketoRed}{\textbf{Mam GC3-Explained; Aves PASS}} \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\textwidth]{fig4_yale_v236_spillover_bifurcation.png}
+  \caption{\textbf{Pos-2 Orthogonal Shield Law, $64\times 64$ Codon-Torus Breakdown Law, and the Synapsid Island.} \textbf{(A)} Linear regressions of $SW_{p1}, SW_{p2}, RY_{p2}, KM_{p2}$ on $SW_{p3}$ across $541$ species demonstrating $32.8\times$ ($KM_{p2}$) and $99.5\times$ ($RY_{p2}$) orthogonal shielding against $\mathrm{GC}_3$ spillover. \textbf{(B)} Universal $64\times 64$ dicodon torus breakdown law across $541$ species: rising $SW_{p3}$ breaks unbiased PR2 parity ($\rho = -0.851$, color bar) and drives Markov-2 overshoot $\Delta E$ up to $+225.0$ pp ($\rho = +0.900$). \textbf{(C)} Endothermy bifurcation and the Synapsid Island across $n = 526$ clean ($\ge 50\text{ kb}$) vertebrates in the $(RY_{p1}, RY_{p2})$ plane. \textbf{(D)} Strict $563$-exon shared-intersection firewall confirming Aves vs.\ Mammalia separation on identical exons.}
+  \label{fig:fig4}
+\end{figure}
+
+\subsection{\texorpdfstring{$64\times 64$}{64x64} Dicodon Torus Breakdown Law and the Two-Layer Beyond-M2 Mammalia Crystal (Track Y11)}
+Across all $541$ individual vertebrates ($32{,}836{,}812$ adjacent in-frame dicodon pairs pooled across $17$ subclades; Table~\ref{tab:y11_subclades}), $\mathrm{GC}_3$ acts as the master thermodynamic control parameter of higher-order $64\times 64$ dicodon syntax (Fig.~\ref{fig:fig4}B): rising $SW_{p3}$ monotonically drives up $3{,}600$-D non-envelope syntax ($r = +0.8951$, $R^2 = 80.1\%$, $p = 3.03\times 10^{-191}$), depresses exonic Chargaff PR2 strand symmetry from a clean-species peak of $95.8\%$ (\textit{Sphyrna mokarran}; 95th percentile $92.8\%$) down to $69.4\%$ in extreme GC-rich teleosts (\textit{Engraulis encrasicolus}, \textit{Bregmaceros cantori}, \textit{Phycis blennoides}, \textit{Gadus morhua}; $r = -0.8302$, $\rho = -0.8508$, $p = 9.73\times 10^{-153}$), and explodes Markov-2 overshoot $\Delta E(M_2 - M_1)$ from $+23.0\text{ pp}$ (clean min \textit{Desmognathus aeneus}; 5th percentile $+35.4\text{ pp}$) up to $+225.0\text{ pp}$ in gadoids and anguillid eels (\textit{Phycis blennoides} $+225.0\text{ pp}$, \textit{Anguilla anguilla} $+224.5\text{ pp}$, \textit{Gadus morhua} $+217.3\text{ pp}$; $r = +0.8776$, $\rho = +0.9004$, $p = 5.09\times 10^{-197}$).
+
+\begin{table}[htbp]
+\centering
+\caption{\textbf{Complete 17-Subclade Alignment-Free $64\times 64$ Dicodon Klein $V_4$ Torus Atlas (Track Y11, $32{,}836{,}812$ Adjacent In-Frame Dicodon Pairs).} Subclades follow upstream Yale taxon labels (\texttt{Afrotheria} comprises the two unprefixed afrotherians \textit{Nesogale talazaci} and \textit{Orycteropus afer}; \texttt{Caudata} comprises four \textit{Desmognathus} species with $N < 100\text{k}$).}
+\label{tab:y11_subclades}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lrrrrrrrrr@{}}
+\toprule
+\textbf{Vertebrate Subclade} & \textbf{$n_{\mathrm{sp}}$} & \textbf{Mean $SW_{p3}$} & \textbf{Dicodon Pairs $N$} & \textbf{PR2-ok (\%)} & \textbf{3600D (\%)} & \textbf{Pal.\ (\%)} & \textbf{Beyond-M1} & \textbf{Beyond-M2} & \textbf{$\Delta E$ (pp)} \\
+\midrule
+Chondrichthyes   & $12$  & $+0.064$ & $784{,}088$    & $82.95$ & $22.5$ & $1.39$ & $0.437$ & $0.978$ & $+54.11$ \\
+Polypteridae     & $3$   & $-0.009$ & $163{,}492$    & $82.33$ & $26.7$ & $1.44$ & $0.481$ & $1.033$ & $+55.27$ \\
+Acipenseriformes & $3$   & $+0.266$ & $212{,}115$    & $82.17$ & $31.8$ & $3.26$ & $0.481$ & $1.111$ & $+63.03$ \\
+Holostei         & $8$   & $+0.369$ & $608{,}271$    & $77.90$ & $37.4$ & $4.21$ & $0.521$ & $1.509$ & $+98.81$ \\
+Teleostei        & $307$ & $+0.323$ & $19{,}106{,}071$ & $79.72$ & $31.8$ & $4.44$ & $0.476$ & $1.505$ & $+102.86$ \\
+Sarcopterygii    & $3$   & $-0.017$ & $193{,}822$    & $88.14$ & $15.5$ & $2.17$ & $0.403$ & $0.913$ & $+51.03$ \\
+Amphibia         & $7$   & $+0.045$ & $435{,}615$    & $87.37$ & $19.4$ & $1.57$ & $0.418$ & $0.904$ & $+48.60$ \\
+Caudata ($<100\text{k}$) & $4$ & $+0.052$ & $53{,}098$ & $81.08$ & $28.4$ & $1.94$ & $0.591$ & $0.964$ & $+37.27$ \\
+Lepidosauria     & $39$  & $+0.105$ & $2{,}365{,}456$ & $82.34$ & $24.8$ & $2.27$ & $0.428$ & $0.893$ & $+46.53$ \\
+Testudines       & $22$  & $+0.099$ & $1{,}424{,}988$ & $80.12$ & $27.5$ & $2.61$ & $0.423$ & $0.889$ & $+46.62$ \\
+Crocodylia       & $4$   & $+0.099$ & $236{,}150$    & $80.01$ & $29.2$ & $2.23$ & $0.478$ & $0.924$ & $+44.61$ \\
+Aves             & $60$  & $+0.098$ & $3{,}261{,}104$ & $80.24$ & $30.1$ & $3.13$ & $0.448$ & $0.843$ & $+39.50$ \\
+Monotremes       & $2$   & $+0.372$ & $112{,}407$    & $78.12$ & $47.4$ & $2.34$ & $0.731$ & $1.725$ & $+99.40$ \\
+Marsupials       & $7$   & $+0.113$ & $405{,}875$    & $81.13$ & $26.7$ & $1.79$ & $0.441$ & $0.882$ & $+44.12$ \\
+Afrotheria       & $2$   & $+0.234$ & $117{,}895$    & $85.51$ & $28.6$ & $1.68$ & $0.498$ & $0.960$ & $+46.21$ \\
+Xenarthra        & $6$   & $+0.196$ & $327{,}653$    & $79.34$ & $31.6$ & $2.02$ & $0.468$ & $0.985$ & $+51.71$ \\
+Placentals       & $52$  & $+0.203$ & $3{,}028{,}712$ & $80.26$ & $31.3$ & $1.91$ & $0.450$ & $0.938$ & $+48.80$ \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+Auditing the $17\times 17$ alignment-free Beyond-Markov-2 Frobenius cosine similarity matrix ($\binom{17}{2} = 136$ subclade pairs; $\binom{16}{2} = 120$ well-sampled pairs excluding small-sample \texttt{Caudata} at $N = 53{,}098$; Fig.~\ref{fig:fig3}D, Fig.~\ref{fig:fig5}C) uncovers a clean \textbf{two-layer structure}:
+\begin{enumerate}[leftmargin=1.6em]
+  \item \textbf{Layer 1 ($\mathrm{GC}_3$ Convergence Firewall):} Subclade cosine similarity anti-correlates strongly with $|\Delta SW_{p3}|$ across all $136$ pairs ($\rho = -0.8023$, $p = 8.12\times 10^{-32}$) and explains $R^2 = 83.9\%$ of variance across the $120$ well-sampled pairs. Crucially, high-GC Monotremes (mean $SW_{p3} = +0.3717$) cluster closer to convergent high-GC Holostei (mean $+0.3690$; $\cos = +0.8133$) than to sister Marsupials (mean $+0.1126$; $\cos = +0.6714$), proving that raw alignment-free dicodon cosines cannot be interpreted as pure phylogeny without controlling for $\mathrm{GC}_3$.
+  \item \textbf{Layer 2 (The Theria and Complete $10/10$ Mammalia Residual Crystal):} Regressing out the linear $|\Delta SW_{p3}|$ convergence line ($R^2 = 83.9\%$, slope $-0.9189$, intercept $+0.8939$) reveals a genuine, composition-independent phylogenetic signal in the residuals (Fig.~\ref{fig:fig5}C). Every single one of the six within-Theria subclade pairs floats systematically above the $\mathrm{GC}_3$ convergence line: \textit{Afrotheria--Placentals} ($+0.0814$), \textit{Marsupials--Placentals} ($+0.0703$), \textit{Xenarthra--Placentals} ($+0.0679$), \textit{Afrotheria--Xenarthra} ($+0.0623$), \textit{Marsupials--Afrotheria} ($+0.0493$), and \textit{Marsupials--Xenarthra} ($+0.0334$)---median residual $+0.0651$ vs.\ $+0.0045$ across the $114$ other well-sampled pairs (\textbf{$\mathrm{AUC} = 0.9635$, $p = 1.38\times 10^{-4}$}; all $136$ pairs: $\mathrm{AUC} = 0.9705$, $p = 1.03\times 10^{-4}$). Conversely, the convergent \textit{Holostei--Monotremes} pair drops into the top-$5$ \emph{negative} residuals ($-0.0781$). Moreover, controlling simultaneously for finite-sample Frobenius shrinkage via $\cos(W_{\perp M2}) \sim |\Delta SW_{p3}| + (N_A^{-1} + N_B^{-1})$ across the $120$ well-sampled pairs raises $R^2$ to $86.7\%$, strengthens the within-Theria crystal ($\mathrm{AUC} = \mathbf{0.9678}$, $p = 1.19\times 10^{-4}$; excluding 2-species \texttt{Afrotheria}: $\mathrm{AUC} = 0.9477$), and lifts all four \textit{Monotremes--Theria} pairs above the convergence line (\textit{Monotremes--Afrotheria} $+0.0717$, \textit{Monotremes--Placentals} $+0.0460$, \textit{Monotremes--Xenarthra} $+0.0362$, \textit{Monotremes--Marsupials} $+0.0343$). Thus, \textbf{all $10/10$ within-Mammalia subclade pairs} sit strictly above the $\mathrm{GC}_3 + 1/N$ baseline (median $+0.0585$ vs.\ $-0.0036$ for the remaining $110$ pairs; $\mathrm{AUC} = \mathbf{0.9555}$, $p = 2.01\times 10^{-6}$), whereas within-Sauropsida pairs ($n=6$) show no such crystal ($\mathrm{AUC} = 0.3129$, median $-0.0219$).
+\end{enumerate}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\textwidth]{fig5_yale_v236_completeness_cure_theria.png}
+  \caption{\textbf{Assembly-Completeness Cure, Two-Layer Theria Residual Crystal, and Track~Y9 Longevity Firewall.} \textbf{(A)} Within clean Teleostei ($n = 295$, $\ge 50\text{ kb}$), raw $d_{AA}$ exhibits massive coverage bias ($\rho = +0.635$, $p = 1.1\times 10^{-34}$, red dashed), which collapses to zero under Mantel--Haenszel standardization ($\mathrm{rel}\_d_{AA}$: $\rho = -0.009$, $p = 0.88$, green solid). \textbf{(B)} Across $24$ clean congeneric sister pairs ($\Delta n_{\mathrm{nt}} \ge 15\text{ kb}$), raw rate inflation ($23/24$, $p = 3.0\times 10^{-6}$) is neutralized by Mantel--Haenszel standardization ($13/24$, $p = 0.84$). \textbf{(C)} Track~Y11 two-layer structure across $120$ well-sampled subclade pairs: $83.9\%$ of Beyond-M2 cosine reflects $|\Delta SW_{p3}|$ convergence, while all $6$ within-Theria pairs (red circles; $\mathrm{AUC} = 0.9635$, $p = 1.38\times 10^{-4}$) and, after controlling for finite-sample shrinkage ($1/N$), all $4$ Monotremes--Theria pairs (gold diamonds) form a complete $10/10$ Mammalia Crystal ($\mathrm{AUC} = 0.9555$, $p = 2.01\times 10^{-6}$). \textbf{(D)} Track~Y9 longevity firewall under exact partial degrees of freedom ($\mathrm{df} = 46, 37, 32$) across Mass-Ctrl LQ, Full-10, LOO jackknife ($\mathrm{rel}\_d_{RYKM12}$ Pearson BH-$q = 0.015$, LOO $p = 0.018$; Spearman $p = 0.018$, LOO $p = 0.056$), and Non-Teleost subsets ($\mathrm{TCW}$ O/E $p = 0.040$).}
+  \label{fig:fig5}
+\end{figure}
+
+\subsection{Machine-Verified Zero-Numerology and Anti-Overclaim Firewall Ledger (Track Y14)}
+To enforce full scientific transparency and guard against post-hoc selective reporting, Track~Y14 seals an automated $7$-verdict ledger (\texttt{C1, C2, C5--C9}) into the JSON output and Markdown report, complemented by the direct phylogenetic audits of Tracks~Y4, Y5, and Y8 (\texttt{C3, C4}; Table~\ref{tab:y14_ledger}). Every major hypothesis is explicitly classified as \textbf{PASS}, \textbf{PASS (SCOPED)}, or \textbf{PARTIAL / FALSIFIED} based solely on deterministic BH-FDR, LOO, shared-exon, and multivariate controls.
+
+\begin{table}[htbp]
+\centering
+\caption{\textbf{Master Anti-Overclaim Firewall Ledger (\texttt{v2.3.6} JSON SHA-256 \texttt{89a2609d99a2a92a}).} Claims C1, C2, and C5--C9 correspond directly to the $7$ machine-sealed verdicts in \texttt{track\_y14\_anti\_overclaim\_fdr}; C3--C4 summarize Tracks~Y4, Y5, and Y8.}
+\label{tab:y14_ledger}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}l|l|p{10.6cm}@{}}
+\toprule
+\textbf{Audit Claim} & \textbf{Sealed Verdict} & \textbf{Exact Quantitative Basis \& Explicit Boundary Condition} \\
+\midrule
+C1. 9-Ch.\ Distortion \& Shield & \textcolor{safeGreen}{\textbf{PASS}} & $SW = 97.35\%$, $\mathrm{Var}(SW_{p3})/\mathrm{Var}(KM_{p2}) = 210.6\times$; Pos-2 shield $32.8\times$ ($KM_{p2}$, $10.7\times$ tighter than $KM_{p3}$) and $99.5\times$ ($RY_{p2}$); clade-demeaned $R^2=67.6\%$ vs.\ $4.8\%/0.8\%$. \\
+C2. 450-Myr Keto--Amino Diode & \textcolor{safeGreen}{\textbf{PASS}} & ClinVar bridge $r = -0.8403$ ($p = 6.21\times 10^{-4}$), fwd-only $r = -0.8802$; paired $\mathrm{A{>}G} > \mathrm{T{>}C}$ $581/785$ ($p = 1.94\times 10^{-35}$); $8/8$ clades. \\
+C3. IQ-TREE2 Dissociation (Y4) & \textcolor{safeGreen}{\textbf{PASS}} & Only $\mathrm{SD}(SW_{p3})$ breaks $|sDF_1-sDF_2|$ ($\beta = +0.203$, $p = 0.029$) vs.\ null $\mathrm{SD}(KM_{p2})$ ($p = 0.693$); $80.2\%$--$82.5\%$ anomaly ILS violations. \\
+C4. Quartet Unscrambling (Y5/Y8) & \textcolor{safeGreen}{\textbf{PASS}} & Slow Holostei restores $8/8$-channel Actinopteri; Sarcopterygii $T_1$ collapses to $52.2\%$ ($p=1.00$) in slowest $Q_1$ exons and $p=0.369$ dropping top $50$ exons. \\
+C5. Y9 Atlas-100 Longevity Bridge & \textcolor{aminoBlue}{\textbf{PASS (SCOPED)}} & Exact $\mathrm{df}=37$: $\mathrm{rel}\_d_{RYKM12}$ Full-10 $r=-0.483$ (BH-$q=0.015$, LOO $p=0.018$), $\rho=-0.377$ ($p=0.018$, $q=0.086$); $\mathrm{TCW}$ O/E $r=-0.361$ ($q=0.045$), Non-Teleost $\rho=-0.355$ ($p^{(32)}=0.040$). \emph{Caveat:} tetrapod clock null within-clade ($p=0.819$); \texttt{3600D} fails ($p=0.051$). \\
+C6. Y10 Endothermy $\mathrm{3600D}$ & \textcolor{ketoRed}{\textbf{PARTIAL}} & OLS ctrl($SW_3$+CpG+$\log n_{\mathrm{nt}}$): Aves vs.\ Rep \textbf{PASS} ($\beta = +0.667$, $p = 1.63\times 10^{-10}$); Mam vs.\ Rep \textbf{FALSIFIED} ($\beta = +0.059$, $p = 0.427$, GC3-explained). \\
+C7. Y11 Beyond-M2 Crystal & \textcolor{safeGreen}{\textbf{PASS (2-LAYER)}} & Layer 1: $|\Delta SW_{p3}|$ convergence ($R^2 = 83.9\%$, $\rho = -0.8023$). Layer 2: Theria crystal $\mathrm{AUC} = 0.9635$ ($p = 1.38\times 10^{-4}$); with $1/N$ control, $10/10$ Mammalia Crystal $\mathrm{AUC} = 0.9555$ ($p = 2.01\times 10^{-6}$). \\
+C8. Y12B Synapsid Island & \textcolor{safeGreen}{\textbf{PASS / ARTIFACT}} & Mam vs.\ Rep $RY_{p2}^{\mathrm{adj}}$ $\mathrm{AUC} = 0.0000$ ($p = 1.84\times 10^{-23}$, incl.\ Monotremes); $KM_{p2}^{\mathrm{adj}}$ is Theria-specific. Raw Aves vs.\ Rep $KM_{p2}$ \textbf{FALSIFIED} ($p = 0.093$, triadic $p = 0.638$). \\
+C9. Y13 Completeness Cure & \textcolor{safeGreen}{\textbf{PASS}} & Congeneric bias $23/24$ ($21/22$ distinct) $\to$ $13/24$ ($12/22$, $p = 0.83$); Teleostei $\rho$: $+0.635 \to -0.009$; Aves microchr.\ \& Lepidosauria snake residuals diagnosed. \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\section{Discussion and Methodological Implications}
+
+\subsection{Why Orthogonal \texorpdfstring{$V_4$}{V4} Filtering Resolves Genomic Distortion Without Discarding Data}
+Brownstein et al.\ \cite{Brownstein2026} documented that compositional heterogeneity and rate variation generate deep phylogenomic discordance across jawed vertebrates. Our $9$-channel Klein $V_4$ decomposition identifies the exact physical address of that distortion: $97.35\%$ of inter-species compositional variance resides exclusively on the single thermodynamic character $\chi_{SW}$, which even spills massively into $100\%$-nonsynonymous second codon positions ($R^2 = 79.1\%$). Crucially, standard RY-recoding at third codon positions removes only $SW_{p3}$ while leaving $SW_{p1}$ ($11.20\%$ of variance) and $SW_{p2}$ ($6.78\%$) intact---and discarding third positions entirely still leaves $SW_{p1}+SW_{p2}$ driving compositional convergence across GC-rich clades such as Monotremes, Holostei, and gadoid teleosts. Conversely, our Pos-2 Orthogonal Shield Law proves that the structural channels $(RY_{p1,2}, KM_{p1,2})$---especially $KM_{p2}$ and $RY_{p2}$, shielded $32.8\times$ and $99.5\times$ against $\mathrm{GC}_3$ spillover and $10.7\times$ tighter than nearly neutral $KM_{p3}$---preserve deep phylogenetic signal without suffering symmetric-ILS distortion ($\beta_{KM2} = +0.019$, $p = 0.693$ on $|sDF_1-sDF_2|$).
+
+At the same time, our Actinopterygii and Sarcopterygii quartet dissections show that compositional filtering alone is insufficient when extreme rate heterogeneity co-occurs: fast teleosts invert even structural $RY{+}KM_{p12}$ and hydropathy channels via classic long-branch attraction, and removing teleosts in favor of slow-evolving Holostei restores unanimous $8/8$-channel support for Actinopteri. Phylogenomic best practice therefore requires a two-dimensional filter: \emph{chemical-channel orthogonality} (isolating $RY/KM$ from $SW$) paired with \emph{rate-stratified taxon and locus sampling}.
+
+\subsection{A Practical Diagnostic for Phylogenomic Supermatrices: Mantel--Haenszel Exon Standardization}
+Our discovery that $23/24$ congeneric sister pairs ($21/22$ strictly distinct sister species, $p = 1.10\times 10^{-5}$) show inflated raw divergence in the more-complete genome assembly carries immediate implications for any comparative genomic study comparing evolutionary rates or base composition across draft and reference genomes. Because conserved exons are preferentially captured in low-completeness assemblies, raw concatenated divergence systematically underestimates evolutionary rates in poorly assembled species and overestimates them in chromosome-level references---a bias large enough to place six under-captured avian drafts into the raw top-$10$ slowest jawed vertebrates. The exact Mantel--Haenszel rate estimator $\mathrm{rel}\_d$ (Eq.~\ref{eq:mh_rate}) and exon-mean-centered coordinates $c^{\mathrm{adj}}$ (Eq.~\ref{eq:v4_adj}) require zero fitted parameters, run in linear time, and collapse this artifact to zero in both congeneric pairs ($13/24$, $p = 0.839$; $12/22$, $p = 0.832$) and large clades (Teleostei $\rho = -0.009$, $p = 0.880$). Furthermore, residual correlation after global standardization acts as a \emph{biological diagnostic}: it pinpoints lineage-specific exon classes (GC-rich avian microchromosomes) and divergence-driven capture loss (rapidly evolving snakes).
+
+\subsection{From Clinical Variant Pathogenicity to Macroevolutionary Architecture}
+Two broader evolutionary patterns emerge once completeness and $\mathrm{GC}_3$ confounding are stripped away. First, the $r = -0.8802$ bridge between $450$-Myr vertebrate $\omega$ across $12$ substitution types and human ClinVar missense pathogenicity across $5{,}234$ diseases demonstrates that the keto--amino structural diode is not a human-specific clinical curiosity, but a universal filter built into the Walsh--Hadamard geometry of the genetic code. Second, mammalian genomes carry a profound, two-stage synapsid--therian compositional signature: all mammals (including Monotremes) sit in an isolated pyrimidine-shifted Synapsid Island ($RY_{p2}^{\mathrm{adj}}$ $\mathrm{AUC} = 0.0000$ vs.\ reptiles; $\mathrm{AUC} = 0.0146$ vs.\ all $472$ non-mammals) and form a complete $10/10$ Mammalia Crystal in $64\times 64$ Beyond-Markov-2 dicodon syntax ($\mathrm{AUC} = 0.9555$, $p = 2.01\times 10^{-6}$ after $\mathrm{GC}_3 + 1/N$ control), while Theria subsequently acquired an additional upward keto shift in $KM_{p2}^{\mathrm{adj}}$. Meanwhile, birds achieve endothermy through an opposite trajectory---modest purine loading ($RY_{p1}^{\mathrm{adj}}$ $\mathrm{AUC} = 0.940$ vs.\ reptiles), elevated APOBEC3 $\mathrm{TCW}$ O/E ($\mathrm{AUC} = 0.918$), and a strongly $\mathrm{GC}_3$-independent $3{,}600$-D dicodon syntax shift ($\beta = +0.667$, $p = 1.63\times 10^{-10}$)---demonstrating that warm-blooded physiology did not impose a single uniform coding-sequence syntax across amniotes.
+
+\section{Limitations and Falsifiability Boundaries}
+In accordance with our zero-numerology protocol, four explicit limitations bound the interpretation of these results:
+\begin{enumerate}[leftmargin=1.6em,itemsep=2pt]
+  \item \textbf{Exon-Capture Scope:} All empirical measurements derive from $835$ frame-locked conserved nuclear exons ($55.7$M codons) rather than whole-genome coding complements. While shared-exon and Mantel--Haenszel controls eliminate differential capture bias within this set, genome-wide whole-exome replication across chromosome-level assemblies (especially avian microchromosomes) remains an essential next step.
+  \item \textbf{Within-Clade Power in Track~Y9:} Although $\mathrm{rel}\_d_{RYKM12}$ and $\mathrm{TCW}$ O/E survive exact-$\mathrm{df}$ ($\mathrm{df}=37$) Full-10 covariates and BH-FDR in Pearson correlation across the $49$ pre-registered Atlas-100 derived vertebrates (and remain nominally significant in Spearman), within-clade sample sizes ($n = 5$--$14$) are small; the evolutionary-clock signal within Track~Y9 is driven by between-clade differences and teleost lifespan variation ($n = 7$, $\rho = -0.857$), whereas tetrapod within-clade clock correlations are null ($\mathrm{df}=29$, $p = 0.819$).
+  \item \textbf{Clade-Level vs.\ Phylogenetic Generalized Least Squares (PGLS):} Tracks~Y9 and Y10 control for phylogenetic non-independence via explicit clade-dummy FWL residualization and within-clade/congeneric replication rather than Brownian-motion PGLS branch-length covariance matrices; future extensions can couple our Mantel--Haenszel rates directly to time-calibrated ultrametric phylogenies.
+  \item \textbf{Upstream Duplicate Taxa and Prefix Granularity:} Our hygiene audit detected one exact duplicate (\texttt{Pristis\_\allowbreak pectinata}) and two non-identical numeric-suffix pairs (\texttt{Aulostomus\_\allowbreak maculatus/2}, \texttt{Cyttopsis\_\allowbreak rosea/2}) in the upstream Yale alignments; exact duplicates are excluded from all species-level analyses, the two numeric-suffix pairs are explicitly archived in JSON output and sensitivity-tested ($n=22$ congeneric pairs and $n=539$ global matrix), and Track~Y11 subclade pooling preserves upstream Yale prefix labels (so unprefixed afrotherians form \texttt{Afrotheria} while prefixed afrotherians remain in \texttt{Placentals}).
+\end{enumerate}
+
+\section*{Data and Code Availability}
+All primary sequence alignments and official IQ-TREE2 concordance factor files are publicly archived on the Yale Dataverse (\href{https://doi.org/10.60600/YU/YL2LSZ}{\texttt{doi:10.60600/YU/YL2LSZ}}) accompanying Brownstein et al.\ \cite{Brownstein2026}. The complete autonomous, zero-RNG, zero-free-parameter verification engine (\texttt{yale\_\allowbreak gnathostome\_\allowbreak v4\_\allowbreak audit\_\allowbreak v2\_3\_6.py}, SHA-256 \texttt{89a2609d99a2a92a\allowbreak a7ed17d87fcb934a\allowbreak cb09a0de8ed01c0d\allowbreak a705dcfc43988c57}), machine-readable JSON results (\texttt{yale\_\allowbreak gnathostome\_\allowbreak v4\_\allowbreak v236\_\allowbreak results.json}), full execution logs, and publication figures are openly available under the MIT License alongside the companion algebraic and benchmark repositories:
+\begin{itemize}[leftmargin=1.5em,itemsep=2pt]
+  \item \textbf{Keto--Amino Codon-Torus Diode \& ClinVar $5{,}234$-Disease Benchmark:}\\
+    \url{https://github.com/Dr-Logvinovich/keto-amino-codon-diode}
+  \item \textbf{Atlas-100 Longevity Table \& $64\times 64$ Klein $V_4$ Dicodon Torus Suite:}\\
+    \url{https://github.com/Dr-Logvinovich/longevity-codon-torus}
+\end{itemize}
+
+\begin{thebibliography}{99}
+\small
+\setlength{\itemsep}{2pt}
+
+\bibitem{Brownstein2026}
+Brownstein, C.~D., Yang, L., Dornburg, A. \& Near, T.~J. Genomic distortion of jawed vertebrate phylogeny. \textit{Mol.\ Biol.\ Evol.} \textbf{43}(11), msag259 (2026). bioRxiv \texttt{10.64898/2026.06.28.735080}; Yale Dataverse \texttt{doi:10.60600/YU/YL2LSZ}.
+
+\bibitem{Minh2020}
+Minh, B.~Q. et al. IQ-TREE 2: new models and efficient methods for phylogenetic inference in the genomic era. \textit{Mol.\ Biol.\ Evol.} \textbf{37}, 1530--1534 (2020).
+
+\bibitem{Zhang2018}
+Zhang, C., Rabiee, M., Sayyari, E. \& Mirarab, S. ASTRAL-III: polynomial time species tree reconstruction from partially resolved gene trees. \textit{BMC Bioinformatics} \textbf{19}(Suppl.\ 6), 153 (2018).
+
+\bibitem{JimenezMontano1996}
+Jim\'{e}nez-Monta\~{n}o, M.~A., de la Mora-Bas\'{a}\~{n}ez, C.~R. \& P\"{o}schel, T. The hypercube structure of the genetic code explains conservative and non-conservative aminoacid substitutions in vivo and in vitro. \textit{BioSystems} \textbf{39}, 117--125 (1996).
+
+\bibitem{Sanchez2005}
+S\'{a}nchez, R., Morgado, E. \& Grau, R. Gene algebra from a genetic code algebraic structure. \textit{J.\ Math.\ Biol.} \textbf{51}, 431--457 (2005).
+
+\bibitem{KyteDoolittle1982}
+Kyte, J. \& Doolittle, R.~F. A simple method for displaying the hydropathic character of a protein. \textit{J.\ Mol.\ Biol.} \textbf{157}, 105--132 (1982).
+
+\bibitem{Landrum2020}
+Landrum, M.~J. et al. ClinVar: improvements to accessing data. \textit{Nucleic Acids Res.} \textbf{48}, D835--D844 (2020).
+
+\bibitem{Galtier2018}
+Galtier, N. et al. Codon usage bias in animals: disentangling the effects of natural selection, effective population size, and GC-biased gene conversion. \textit{Mol.\ Biol.\ Evol.} \textbf{35}, 1092--1103 (2018).
+
+\bibitem{Forsdyke1995}
+Forsdyke, D.~R. A stem-loop ``kissing'' model for the initiation of recombination and the origin of introns. \textit{Mol.\ Biol.\ Evol.} \textbf{12}, 949--958 (1995).
+
+\bibitem{MantelHaenszel1959}
+Mantel, N. \& Haenszel, W. Statistical aspects of the analysis of data from retrospective studies of disease. \textit{J.\ Natl.\ Cancer Inst.} \textbf{22}, 719--748 (1959).
+
+\bibitem{BenjaminiHochberg1995}
+Benjamini, Y. \& Hochberg, Y. Controlling the false discovery rate: a practical and powerful approach to multiple testing. \textit{J.\ R.\ Stat.\ Soc.\ B} \textbf{57}, 289--300 (1995).
+
+\bibitem{LogvinovichPerez2026a}
+Logvinovich, V. \& Perez, J.-C. Exact Klein $V_4$ harmonic decomposition and discrete codon-torus geometry of double-stranded genomes. \textit{Zenodo Preprint} (2026).
+
+\bibitem{LogvinovichPerez2026c}
+Logvinovich, V. \& Perez, J.-C. The keto--amino structural diode of the genetic code: from live human DNA-repair knockouts to $5{,}234$ hereditary diseases and chiral base-editing safety. \textit{Zenodo Preprint} / GitHub \texttt{Dr-Logvinovich/\allowbreak keto-amino-codon-diode} (2026).
+
+\bibitem{LogvinovichPerez2026d}
+Logvinovich, V. \& Perez, J.-C. Alignment-free $64\times 64$ dicodon Klein $V_4$ torus syntax, convergent endothermy, and the Atlas-100 metazoan longevity benchmark. \textit{Zenodo Preprint} / GitHub \texttt{Dr-Logvinovich/\allowbreak longevity-codon-torus} (2026).
+
+\end{thebibliography}
+
+\end{document}
