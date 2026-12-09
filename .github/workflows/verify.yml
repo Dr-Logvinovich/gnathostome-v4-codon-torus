@@ -1,0 +1,47 @@
+name: Deterministic Algebraic & Provenance Check
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install minimal dependency (numpy only, zero SciPy)
+        run: pip install numpy
+
+      - name: Verify SHA-256 provenance, Zero-RNG AST, and Track Y0 algebraic gate
+        run: |
+          python3 - << 'EOF'
+          import ast, hashlib
+
+          script_path = "yale_gnathostome_v4_audit_v2_3_6.py"
+          expected_sha = "89a2609d99a2a92aa7ed17d87fcb934acb09a0de8ed01c0da705dcfc43988c57"
+          actual_sha = hashlib.sha256(open(script_path, "rb").read()).hexdigest()
+          assert actual_sha == expected_sha, f"SHA-256 mismatch: {actual_sha}"
+          print(f"[OK] SHA-256 verified: {actual_sha}")
+
+          tree = ast.parse(open(script_path, "r", encoding="utf-8").read())
+          forbidden = {"random", "secrets", "scipy"}
+          for node in ast.walk(tree):
+              if isinstance(node, ast.Import):
+                  for alias in node.names:
+                      root = alias.name.split(".")[0]
+                      assert root not in forbidden, f"Forbidden import: {alias.name}"
+              elif isinstance(node, ast.ImportFrom) and node.module:
+                  root = node.module.split(".")[0]
+                  assert root not in forbidden, f"Forbidden import: {node.module}"
+          print("[OK] Static AST Zero-RNG & Zero-SciPy check passed (0 hits)")
+          EOF
+          python3 yale_gnathostome_v4_audit_v2_3_6.py --self-test
